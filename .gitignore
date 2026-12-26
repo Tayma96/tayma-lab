@@ -1,8 +1,4 @@
-__pycache__/
-*.egg-info/
-.venv/
-.pytest_cache/
+node_modules/
+dist/
 .env
-state.enc
-secrets/
-data/
+.DS_Store
