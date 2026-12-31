@@ -1,0 +1,76 @@
+#!/opt/blender/bin/python
+"""`blender` command on top of the official bpy package (headless only).
+
+Handles the arguments used for background work, in order, like the real binary:
+  blender -b [file.blend] [--factory-startup] [-P x.py] [--python-expr CODE]
+          [-o PATH] [-s N] [-e N] [-f N[,N..]] [-a] [-- script args]
+"""
+import os
+import runpy
+import sys
+import traceback
+
+import bpy
+
+
+def main():
+    end = sys.argv.index("--") if "--" in sys.argv else len(sys.argv)
+    args = sys.argv[1:end]
+    bpy.app.binary_path = os.path.realpath(__file__)
+    if "--version" in args or "-v" in args:
+        print("Blender", bpy.app.version_string)
+        return 0
+    bpy.ops.wm.read_factory_settings()
+    error_code = 0
+
+    def python(run):
+        try:
+            run()
+        except SystemExit as exc:
+            code = exc.code if isinstance(exc.code, int) else int(exc.code is not None)
+            sys.stdout.flush()
+            sys.exit(code)
+        except Exception:
+            traceback.print_exc()
+            if error_code:
+                sys.exit(error_code)
+
+    it = iter(args)
+    for a in it:
+        scene = bpy.context.scene
+        if a in ("-b", "--background", "--factory-startup", "-noaudio"):
+            continue
+        if a == "--python-exit-code":
+            error_code = int(next(it))
+        elif a in ("-P", "--python"):
+            path = os.path.abspath(next(it))
+            # Blender does not add the script's folder to sys.path; the scripts do it themselves.
+            python(lambda: runpy.run_path(path, run_name="__main__"))
+        elif a == "--python-expr":
+            code = next(it)
+            python(lambda: exec(code, {"__name__": "__main__"}))
+        elif a in ("-o", "--render-output"):
+            scene.render.filepath = next(it)
+        elif a in ("-s", "--frame-start"):
+            scene.frame_start = int(next(it))
+        elif a in ("-e", "--frame-end"):
+            scene.frame_end = int(next(it))
+        elif a in ("-f", "--render-frame"):
+            base = scene.render.filepath
+            for n in map(int, next(it).split(",")):
+                scene.frame_set(n)
+                scene.render.filepath = scene.render.frame_path(frame=n)
+                bpy.ops.render.render(write_still=True)
+                scene.render.filepath = base
+        elif a in ("-a", "--render-anim"):
+            bpy.ops.render.render(animation=True)
+        elif a.startswith("-"):
+            print(f"blender: unsupported argument {a}", file=sys.stderr)
+            return 2
+        else:
+            bpy.ops.wm.open_mainfile(filepath=os.path.abspath(a))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
