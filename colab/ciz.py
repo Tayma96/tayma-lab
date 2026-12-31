@@ -1,6 +1,7 @@
 import bpy, os, sys, time
 a = sys.argv[sys.argv.index("--") + 1:]
 out, start, end, width, samples = a[0], int(a[1]), int(a[2]), int(a[3]), int(a[4])
+if not bpy.data.filepath: raise SystemExit("SAHNE YOK: sahne.blend acilamadi, GokturkDizi klasorunu kontrol et.")
 s = bpy.context.scene; r = s.render; c = s.cycles; r.engine = "CYCLES"
 p = bpy.context.preferences.addons["cycles"].preferences; found = "CPU"
 for t in ("OPTIX", "CUDA"):
