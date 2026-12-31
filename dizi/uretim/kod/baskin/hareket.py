@@ -115,15 +115,15 @@ def P2(f):
     if f<=100: 
         yol=iz((-6,v3(-1.26,-4.15,0)[:2]),(8,v3(-1.22,-3.40,0)[:2]),(17,v3(-1.06,-2.55,0)[:2]),(30,v3(-.05,-2.12,0)[:2]),(44,v3(.62,-1.72,0)[:2]),(60,v3(.92,-1.45,0)[:2]),(100,v3(.95,-1.45,0)[:2]))
         yn=iz((1,v3(.1,1,0)[:2]),(14,v3(.45,.9,0)[:2]),(28,v3(.95,.35,0)[:2]),(46,v3(-.25,1,0)[:2]),(60,v3(-.55,.85,0)[:2]))
-        hedef=iz((1,v3(-.6,0,1.35)),(10,v3(-1.3,.6,1.2)),(18,v3(.75,1.0,1.42)),(26,v3(.35,.9,1.36)),(34,v3(.12,.4,1.42)),(44,v3(.05,.2,1.36)),(58,v3(.02,.05,1.34)),(76,v3(.08,.08,1.36)),(100,v3(.7,-.1,.55)))
+        hedef=iz((1,v3(-.2,.9,1.40)),(9,v3(.10,1.15,1.44)),(15,v3(-.9,.9,1.30)),(20,v3(.55,1.05,1.42)),(26,v3(.35,.9,1.36)),(34,v3(.12,.4,1.42)),(44,v3(.05,.2,1.36)),(58,v3(.02,.05,1.34)),(76,v3(.08,.08,1.36)),(100,v3(.7,-.1,.55)))
         aim=lambda t:hedef(t)-np.r_[yol(t),1.38]+gur(61,4,.05,3)(t); ay=adimlar(yol,yn,2,8,.05)
         return nisanci(f,yol,yn,aim,.80,ay,s)
     dur=lambda x,y,hx,hy:(lambda t:v3(x,y),lambda t:v3(hx,hy))
     yol,yn=dur(-.55,-1.32,1.,.35); ay=adimlar(yol,yn,2,8,.05)
     return nisanci(f,yol,yn,lambda t:v3(1.1,-.5,.45)-v3(-.55,-1.32,1.35)+gur(62,7,.03,3)(t),.82,ay,s)
 def P3(f):
-    s=.985; yol=iz((-6,v3(-.35,-3.75)),(8,v3(-.55,-3.70)),(21,v3(-1.16,-3.42)),(33,v3(-1.20,-2.42)),(43,v3(-1.24,-1.92)),(100,v3(-1.20,-1.84))); yn=iz((1,v3(.05,1)),(30,v3(-.1,1)),(44,v3(.45,.9)))
-    hedef=iz((1,v3(-1.0,0,1.4)),(20,v3(-.6,.6,1.38)),(30,v3(-1.6,1.2,1.15)),(37,v3(.0,1.1,1.42)),(44,v3(-.05,1.0,1.36)),(70,v3(.05,0,1.3)),(100,v3(.7,-.2,.5)))
+    s=.985; yol=iz((-6,v3(-.35,-3.75)),(8,v3(-.55,-3.70)),(21,v3(-1.16,-3.62)),(33,v3(-1.20,-2.50)),(43,v3(-1.24,-1.92)),(100,v3(-1.20,-1.84))); yn=iz((1,v3(.05,1)),(30,v3(-.1,1)),(44,v3(.45,.9)))
+    hedef=iz((1,v3(-1.0,0,1.4)),(16,v3(-.9,.6,1.38)),(24,v3(.05,1.1,1.44)),(31,v3(-1.5,1.2,1.2)),(38,v3(.08,1.15,1.43)),(44,v3(-.05,1.0,1.36)),(70,v3(.05,0,1.3)),(100,v3(.7,-.2,.5)))
     return nisanci(f,yol,yn,lambda t:hedef(t)-np.r_[yol(t),1.36]+gur(63,5,.04,3)(t),.79,adimlar(yol,yn,6,8,.05),s)
 _G={}
 def G_(f):
@@ -134,7 +134,7 @@ def P1(f):
     s=1.
     g=G_(f); C=g.zincir('Spine2'); c=lambda x,y,z:(C@v3(x,y,z,1))[:3]
     if f<=100:
-        yol=iz((-6,v3(-1.18,-3.20)),(5,v3(-1.15,-2.62)),(14,v3(-1.02,-1.75)),(24,v3(-.90,-.80)),(34,v3(-.80,-.02)),(44,v3(-.70,.20)),(62,v3(-.60,.27)),(74,v3(-.56,.30)),(84,v3(-.42,.30)),(92,v3(-.12,.34)),(100,v3(.12,.36)))
+        yol=iz((-6,v3(-1.18,-3.20)),(5,v3(-1.15,-2.62)),(14,v3(-1.02,-1.75)),(24,v3(-.90,-.80)),(34,v3(-.80,-.02)),(44,v3(-.70,.20)),(62,v3(-.60,.27)),(74,v3(-.60,.30)),(84,v3(-.48,.31)),(92,v3(-.12,.34)),(100,v3(.12,.36)))
         yn=iz((1,v3(.05,1)),(20,v3(.15,1)),(34,v3(.55,.8)),(46,v3(1,-.05)),(80,v3(1,-.18)),(100,v3(.9,-.5))); ay=adimlar(yol,yn,3,7 if f<44 else 9,.04)
         d=nrm(np.r_[yn(f),0]); l=v3(-d[1],d[0],0); eg=iz((1,.55),(24,.45),(40,.35),(60,.32),(84,.45),(100,1.0))(f); hz=iz((1,.79),(40,.82),(84,.80),(100,.62))(f)
         hed=c(0,0,1.45); hp=np.r_[yol(f),hz+.02*np.cos(f*2*np.pi/7)*(f<44)]
@@ -148,7 +148,7 @@ def P1(f):
         ua=(g.zincir('RightArm')@np.r_[H[I['RightArm']]*.45+H[I['RightForeArm']]*.55,1])[:3]; axu=nrm(g.j('RightForeArm')-g.j('RightArm'))
         dL=nrm(C[:3,:3]@v3(.35,-.75,-.05)); dL=nrm(dL-(dL@axu)*axu*.8); aL=nrm(-axu); nL=np.cross(dL,aL)
         TL=ua-dL*.085-nL*.062; TR=c(-.105,.125,1.44)+nrm(k(0,-.1,1.4)-c(-.105,.125,1.44))*(.060+.075*cekm)-d*.09
-        wL=wL*(1-t)+TL*t; wR=wR*(1-t)+TR*t; dR=nrm(d*1.+Zv*-.10); aR=nrm(Zv+l*.35)
+        bw=np.sin(np.pi*t); wL=wL*(1-t)+TL*t-d*.13*bw; wR=wR*(1-t)+TR*t-d*.17*bw+l*.07*bw; dR=nrm(d*1.+Zv*-.10); aR=nrm(Zv+l*.35)
         kol=dict(Left=dict(w=wL,pole=nrm(-Zv+l*.8),hd=nrm(kd(-.1,-1,.25)*(1-t)+dL*t),ha=nrm(kd(-.5,0,1)*(1-t)+aL*t)),Right=dict(w=wR,pole=nrm(-Zv-l*.8),hd=nrm(kd(.1,-1,.25)*(1-t)+dR*t),ha=nrm(kd(.5,0,1)*(1-t)+aR*t)))
         F={q:ay(q,f) for q in('Left','Right')}; bac={q:dict(w=p+Zv*(.089+TABAN+z+e),pole=nrm(dd+l*(.12 if q=='Left' else -.12)),toe=rot(np.cross(Zv,dd),pit)@dd,up=rot(np.cross(Zv,dd),pit)@Zv) for q,(p,dd,z,pit,e) in F.items()}
         P=coz(hp,hG,cG,kG,kol,bac); parmak(P,'Left',tuple(np.array((18,24,14))*(1-t)+np.array((46,52,34))*t),(10+14*t,0,10,20*t)); parmak(P,'Right',tuple(np.array((18,24,14))*(1-t)+np.array((70,82,52))*t),(12+20*t,20*t,20*t,30*t))
@@ -156,26 +156,32 @@ def P1(f):
         # kneeling over him: right knee on the lower back, left foot on the floor at his left side
         B=g.zincir('Spine'); b=lambda x,y,z:(B@v3(x,y,z,1))[:3]; Bd=lambda x,y,z:B[:3,:3]@v3(x,y,z)
         geri=iz((101,0.),(196,0.),(206,.15),(222,1.),(240,1.15))(f) if f>=159 else 0            # he notices: weight comes off, he leans down to look
-        base=YAT*[1,1,0]; hp=(iz((101,base-h_*.42-sol_*.12+[0,0,.70]),(109,base-h_*.36-sol_*.06+[0,0,.50]),(116,base-h_*.36-sol_*.06+[0,0,.47]))(f) if f<159 else base-h_*.08-sol_*.02+[0,0,.48])+h_*.05*geri+Zv*.006*gur(71,9,1.)(f)
+        base=YAT*[1,1,0]; hp=(iz((101,base-h_*.42-sol_*.12+[0,0,.70]),(109,base-h_*.36-sol_*.06+[0,0,.55]),(116,base-h_*.36-sol_*.06+[0,0,.53]))(f) if f<159 else base-h_*.08-sol_*.02+[0,0,.53])+h_*.05*geri+Zv*.006*gur(71,9,1.)(f)
         ileri=iz((101,.9),(109,1.15),(130,1.0),(158,1.0))(f) if f<159 else 2.0; d=h_; l=sol_
         hG=yon(Zv+d*(.55 if f<159 else 1.0+1.0*geri),d+l*.05-Zv*.3*(f>=159)); cG=yon(Zv+d*(ileri+1.3*geri)+l*(.05+.10*geri),d+l*(.05+.18*geri)); Kh=iz((101,b(0,.1,1.2)),(196,b(0,.1,1.1)),(206,g.j('Head')),(240,g.j('Head')))(f) if f>=159 else b(0,.1,1.12)
         P=coz(hp,hG,cG,cG); kj=P.j('Head'); kG=yon(Zv+d*.9+l*.05,Kh-kj); K=P.zincir('Spine2'); k=lambda x,y,z:(K@v3(x,y,z,1))[:3]
         hl,hr=g.j('LeftHand'),g.j('RightHand'); kol={}
         # hands: hold both wrists; the right one works the cuffs; at the end the left glove goes to his shoulder
         fa=lambda s:nrm(g.j(s+'ForeArm')-g.j(s+'Hand'))
-        up=iz((101,.10),(112,.03),(120,0.))(f); el=iz((106,0.),(119,1.))(f); gl=hl+fa('Left')*.075; gr=hr+fa('Right')*.070
+        up=iz((101,.10),(112,.03),(120,0.))(f); el=iz((106,0.),(119,1.))(f); ac=iz((101,.075),(131,.125),(158,.125))(f); gl=hl+fa('Left')*ac; gr=hr+fa('Right')*ac
         dl_=nrm(d*.6-l*.35-Zv*.7); al_=nrm(-l*1.+Zv*.1-d*.2)
-        TL=gl-dl_*.088+Zv*(.050+up); dr_=nrm(d*.75+l*.30-Zv*.62); ar_=nrm(l*1.+Zv*.1); kl=iz((131,0.),(139,1.),(147,1.),(158,.3))(f) if 131<=f<=158 else 0
-        TR=gr-dr_*.090+Zv*(.050+up)+(gl-gr)*.50*kl+Zv*.035*kl
+        TL=gl-dl_*.088+Zv*(.070+up); dr_=nrm(d*.75+l*.30-Zv*.62); ar_=nrm(l*1.+Zv*.1); kl=iz((131,0.),(139,1.),(147,1.),(158,.3))(f) if 131<=f<=158 else 0
+        TR=gr-dr_*.090+Zv*(.070+up)+(gl-gr)*.50*kl+Zv*.035*kl
         SL,SR=b(.09,.17,1.24),b(-.09,.17,1.24); TL=TL*el+(1-el)*(SL-dl_*.09+Zv*.06); TR=TR*el+(1-el)*(SR-dr_*.09+Zv*.06)
         if f>=159: KU=c(.115,.140,1.37); db=nrm(d*.70+l*.12-Zv*.40); TL=KU-db*.085+Zv*.045; dl_=db; al_=nrm(-l+Zv*.05)
-        if geri>0: hs=(g.zincir('Neck')@v3(.052,-.012,1.565,1))[:3]; ds=nrm(d*.62+l*.02-Zv*.62); q=np.clip(geri,0,1); q=q*q*(3-2*q); TL=TL*(1-q)+(hs-ds*.172+Zv*.022-d*.01)*q+Zv*.09*np.sin(np.pi*q); dl_=nrm(dl_*(1-q)+ds*q); al_=nrm(al_*(1-q)+nrm(l*.9+.15*Zv)*q)
+        if geri>0: hs=(g.zincir('Neck')@v3(.064,-.018,1.587,1))[:3]; ds=nrm(-d*.10+l*.02-Zv*.95); q=np.clip(geri,0,1); q=q*q*(3-2*q); TL=TL*(1-q)+(hs-ds*.172+Zv*.022-d*.01)*q+Zv*.17*np.sin(np.pi*q)+d*.14*np.sin(np.pi*q); dl_=nrm(dl_*(1-q)+ds*q); al_=nrm(al_*(1-q)+nrm(l*.9+.15*Zv)*q)
         kol=dict(Left=dict(w=TL,pole=nrm(l*1.+Zv*.1-d*.3),hd=dl_,ha=al_),Right=dict(w=TR,pole=nrm(-l*1.+Zv*.1-d*.3),hd=dr_,ha=ar_))
         diz=b(-.03,.165,.96)         # knee point on his back
         ayR=base-h_*(.64-(.14 if f>=159 else 0)-.10*geri)-sol_*.20+Zv*.235; ayL=base-h_*(.12-(.12 if f>=159 else 0)-.15*geri)+sol_*.40+Zv*(.089+TABAN)
         ayL=iz((101,ayL-h_*.30+sol_*.05+Zv*.1),(108,ayL))(f)
-        bac=dict(Left=dict(w=ayL,pole=nrm(d*1.+l*.45+Zv*.6),toe=nrm(d+l*.35),up=Zv),Right=dict(w=ayR,pole=nrm(d*1.-Zv*.45),toe=nrm(-d*.25-Zv*.95),up=nrm(-d*.95+Zv*.25)))
-        P=coz(hp,hG,cG,kG,kol,bac); gq=min(geri,1); parmak(P,'Left',dict(Index=(44-34*gq,50-34*gq,32-22*gq),Middle=(44-30*gq,50-34*gq,32-22*gq),Ring=(44+10*gq,50+10*gq,32),Pinky=(44+16*gq,50+14*gq,32)),(22+10*gq,8,12,20)); parmak(P,'Right',(46,52,34),(24,8,12,20))
+        bac=dict(Left=dict(w=ayL,pole=nrm(d*1.+l*.45+Zv*.6),toe=nrm(d+l*.35),up=Zv),Right=dict(w=ayR,pole=nrm(d*1.-Zv*.12),toe=nrm(-d*.25-Zv*.95),up=nrm(-d*.95+Zv*.25)))
+        gq=min(geri,1); P=coz(hp,hG,cG,kG,kol,bac)
+        if geri>0:              # index and middle finger tips really touch the side of his neck
+            hed=(g.zincir('Neck')@v3(.064,-.018,1.587,1))[:3]+Zv*.012+d*.012+v3(.004,0,0)
+            for _ in range(5):
+                parmak(P,'Left',dict(Index=(44-34*gq,50-34*gq,32-22*gq),Middle=(44-30*gq,50-34*gq,32-22*gq),Ring=(44+10*gq,50+10*gq,32),Pinky=(44+16*gq,50+14*gq,32)),(22+10*gq,8,12,20)); uc=np.mean([(P.zincir(f'LeftHand{n_}3')@np.r_[H[I[f'LeftHand{n_}3']]*2-H[I[f'LeftHand{n_}2']],1])[:3] for n_ in ('Index','Middle')],0)
+                kol['Left']['w']=kol['Left']['w']+(hed-uc)*(q if _==0 else 0) if q<1 else kol['Left']['w']+(hed-uc); P=coz(hp,hG,cG,kG,kol,bac)
+        parmak(P,'Left',dict(Index=(44-34*gq,50-34*gq,32-22*gq),Middle=(44-30*gq,50-34*gq,32-22*gq),Ring=(44+10*gq,50+10*gq,32),Pinky=(44+16*gq,50+14*gq,32)),(22+10*gq,8,12,20)); parmak(P,'Right',(46,52,34),(24,8,12,20))
     K=P.zincir('Spine2'); Gm=np.eye(4); sall=gur(77,6,4.)(f); A=rot(K[:3,:3]@v3(0,-1,0),sall)
     Gm[:3,:3]=A@K[:3,:3]@np.stack([nrm(v3(.50,-.10,-.90)),nrm(np.cross(nrm(v3(-.12,-1.,0.)),nrm(v3(.50,-.10,-.90)))),nrm(v3(-.12,-1,0.))],1)@rot(X,180); Gm[:3,3]=(K@v3(.02,-.285,1.10,1))[:3]
     return P,Gm

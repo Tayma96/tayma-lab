@@ -32,7 +32,7 @@ def grid(n,x0,x1,y0,y1,nx,ny,f=lambda t:t):
     x=np.linspace(x0,x1,nx); y=y0+(y1-y0)*f(np.linspace(0,1,ny)); X,Y=np.meshgrid(x,y); 
     if n=='Uzak': X=X*(.12+.88*(Y-y0)/(y1-y0)); 
     V=np.stack([X,Y,hgt(X,Y)-(.05 if n=='Uzak' else 0)],-1).reshape(-1,3); i=np.arange(nx*ny).reshape(ny,nx); return link(mesh(n,V,np.stack([i[:-1,:-1],i[:-1,1:],i[1:,1:],i[1:,:-1]],-1).reshape(-1,4),GR))
-g1=grid('Yakin',-17,17,-1,20,620,420); g2=grid('Uzak',-620,620,17,900,400,300,lambda t:t**2.2)
+YER1=grid('Yakin',-17,17,-1,20,620,420); YER2=grid('Uzak',-620,620,17,900,400,300,lambda t:t**2.2)
 m,N,L,b=mat('Su'); b.inputs['Base Color'].default_value=(.012,.014,.012,1); b.inputs['Roughness'].default_value=.015; b.inputs['IOR'].default_value=1.33; b.inputs['Transmission Weight'].default_value=.0; nt=N.new('ShaderNodeTexNoise'); nt.noise_dimensions='4D'; nt.inputs['Scale'].default_value=9; dr=nt.inputs['W'].driver_add('default_value').driver; dr.expression='frame*0.02'; bp=N.new('ShaderNodeBump'); bp.inputs['Strength'].default_value=.05; bp.inputs['Distance'].default_value=.02; L.new(nt.outputs[0],bp.inputs['Height']); L.new(bp.outputs[0],b.inputs['Normal'])
 link(mesh('Su',[(-16,1,-.125),(16,1,-.125),(16,19,-.125),(-16,19,-.125)],[(0,1,2,3)],m))
 # --- balbal ---
@@ -73,7 +73,7 @@ def scat(n,y0,y1,pw,types,sc0,sc1,dens):
 scat(26000,1.1,9,.75,[0,1,2,3],.45,1.15,.72); scat(4200,1.5,11,.7,[4,5,6,7],.50,1.0,.34); scat(520,2.2,12,.7,[8,9,10],.75,1.15,.32); scat(60000,8,30,.70,[0,1,2,3],.8,1.5,.72); scat(9000,8,34,.70,[4,5,6,7],.7,1.2,.36); scat(2200,10,40,.7,[8,9,10],.9,1.3,.30); scat(42000,24,85,.72,[11,12,13],.55,1.3,.80)
 P=np.concatenate(P); ROT=[np.concatenate(ROT)]; SC=[np.concatenate(SC)]; TY=[np.concatenate(TY)]
 from mathutils.bvhtree import BVHTree
-B_=[BVHTree.FromPolygons([v.co[:] for v in g.data.vertices],[p.vertices[:] for p in g.data.polygons]) for g in(g1,g2)]; ok=np.zeros(len(P),bool)      # every tuft stands on the ground that is really drawn
+B_=[BVHTree.FromPolygons([v.co[:] for v in g.data.vertices],[p.vertices[:] for p in g.data.polygons]) for g in(YER1,YER2)]; ok=np.zeros(len(P),bool)      # every tuft stands on the ground that is really drawn
 for i,p_ in enumerate(P):
     z_=[h[0].z for h in(b_.ray_cast(Vector((p_[0],p_[1],60)),Vector((0,0,-1))) for b_ in B_) if h[0]]
     if z_: P[i,2]=max(z_)-.012*(1+p_[1]/20); ok[i]=True
@@ -94,7 +94,7 @@ def ma(op,a,b=None):
         if isinstance(v,(int,float)): x.inputs[i].default_value=v
         else: L.new(v,x.inputs[i])
     return x.outputs[0]
-g=ma('MULTIPLY',ma('MAXIMUM',ma('SUBTRACT',n1.outputs[0],.36),0.),.95); fl=ma('MULTIPLY',ma('SUBTRACT',n2.outputs[0],.5),.42); cb2=N.new('ShaderNodeCombineXYZ'); L.new(ma('MULTIPLY',ma('ADD',g,fl),-.35),cb2.inputs[0]); L.new(ma('ADD',g,fl),cb2.inputs[1]); ri=N.new('GeometryNodeRotateInstances'); L.new(ip.outputs[0],ri.inputs[0]); e3=N.new('FunctionNodeEulerToRotation'); L.new(cb2.outputs[0],e3.inputs[0]); L.new(e3.outputs[0],ri.inputs['Rotation']); ri.inputs['Local Space'].default_value=False; L.new(ri.outputs[0],go.inputs[0]); po.modifiers.new('Ruzgar','NODES').node_group=t
+g=ma('MULTIPLY',ma('MAXIMUM',ma('SUBTRACT',n1.outputs[0],.36),0.),.95); fl=ma('MULTIPLY',ma('SUBTRACT',n2.outputs[0],.5),.42); cb2=N.new('ShaderNodeCombineXYZ'); L.new(ma('MULTIPLY',ma('ADD',g,fl),-.35),cb2.inputs[0]); L.new(ma('ADD',g,fl),cb2.inputs[1]); ri=N.new('GeometryNodeRotateInstances'); L.new(ip.outputs[0],ri.inputs[0]); e3=N.new('FunctionNodeEulerToRotation'); L.new(cb2.outputs[0],e3.inputs[0]); L.new(e3.outputs[0],ri.inputs['Rotation']); ri.inputs['Local Space'].default_value=False; L.new(N.new('GeometryNodeInputPosition').outputs[0],ri.inputs['Pivot Point']); L.new(ri.outputs[0],go.inputs[0]); po.modifiers.new('Ruzgar','NODES').node_group=t
 # --- sky, light, camera ---
 im=img(PH+'sky4k.hdr'); W_,H_=im.size; px=np.empty(W_*H_*4,np.float32); im.pixels.foreach_get(px); px=px.reshape(H_,W_,4)[...,:3]; bnd=px[int(H_*.505):int(H_*.56)].mean((0,2)); k=np.ones(121)/121; bnd=np.convolve(np.r_[bnd[-60:],bnd,bnd[:60]],k,'valid'); uu=(np.argmax(bnd)+.5)/W_; print('PARLAK u',uu,'ort',px[H_//2:].mean((0,1)))
 w=bpy.data.worlds.new('W'); sc.world=w; w.use_nodes=True; N=w.node_tree.nodes; L=w.node_tree.links; te=N.new('ShaderNodeTexEnvironment'); te.image=im; tc=N.new('ShaderNodeTexCoord'); mp=N.new('ShaderNodeMapping'); L.new(tc.outputs[0],mp.inputs[0]); L.new(mp.outputs[0],te.inputs[0]); L.new(te.outputs[0],N['Background'].inputs[0])

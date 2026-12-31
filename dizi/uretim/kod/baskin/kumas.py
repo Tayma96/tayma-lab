@@ -31,8 +31,8 @@ pin=np.zeros(n); pin[manset]=1.; pin[boyun]=.10 if MOD=='A' else .30
 if MOD=='A':
     P66=hk.goktug(66); V66=tgt[66]; q0=(P66.zincir('Spine2')@v3(-.105,.125,1.44,1))[:3]; d=np.linalg.norm(V66-q0,axis=1); yama=d<.060; pin[boyun&(R0[:,0]<.03)]=.03; pin[yama]=np.clip(1.25-d[yama]/.060,.3,1.); print('tutulan nokta',yama.sum())
     for f in KARE:
-        if f<62: continue
-        P,_=hk.P1(f); a=P.zincir('RightHand'); mid=P.zincir('RightHandMiddle1'); el=(mid@np.r_[H[I['RightHandMiddle1']],1])[:3]; pn=a[:3,:3]@HR['Right'][2]; av=el+pn*.030; t=np.clip((f-62)/5,0,1); t=t*t*(3-2*t)
+        if f<64: continue
+        P,_=hk.P1(f); a=P.zincir('RightHand'); mid=P.zincir('RightHandMiddle1'); el=(mid@np.r_[H[I['RightHandMiddle1']],1])[:3]; pn=a[:3,:3]@HR['Right'][2]; av=el+pn*.030; t=np.clip((f-64)/4,0,1); t=t*t*(3-2*t)
         # the cloth is bunched into the fist: patch shrinks and turns with the hand
         V=tgt[f]; ce=(PZ[f][I['Spine2']]@np.r_[v3(-.105,.125,1.44),1])[:3]; off=V[yama]-ce; tgt[f]=V.copy(); tgt[f][yama]=V[yama]*(1-t)+(av+off*.42)*t
 def mesh(nm,v,f): m=bpy.data.meshes.new(nm); m.from_pydata(v.tolist(),[],f.tolist()); o=bpy.data.objects.new(nm,m); sc.collection.objects.link(o); return o

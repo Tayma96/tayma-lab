@@ -1,6 +1,8 @@
 # SES.md: sound list for "Baskin" (240 frames, 24 fps, 10.0 s). Strength 0-10
 Frame 1 follows picture 240 of the approved scene. Shots: 1 = 1-44, 2 = 45-100, 3a = 101-130, 3b = 131-158, 4 = 159-240.
 
+Before frame 1 (over the last pictures of the previous scene, so the ear knows it first): from about 36 frames before: two or three fast boots on the stairs (3); 20 before: cloth and a short whispered command at the door (2); 6 before: everything silent; 0: the blow.
+
 | Frame | Event | Strength |
 |---|---|---|
 | 1 | tail of the door blow: wood cracks, lock plate and splinters fly (door swings 38 -> 112 degrees) | 10 |

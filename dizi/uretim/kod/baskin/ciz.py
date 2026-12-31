@@ -2,7 +2,7 @@
 import bpy,sys,os,time
 S='/tmp/claude-0/s/112814600807/scratchpad'; sys.path.insert(0,S+'/s1'); import common as c
 A=sys.argv[sys.argv.index('--')+1:]; out,lst,W,H,Nn=A[0],A[1],*map(int,A[2:5]); bl=A[5] if len(A)>5 else 'baskin.blend'
-bpy.ops.wm.open_mainfile(filepath=S+'/s1/baskin/'+bl); sc=bpy.context.scene; r=sc.render; y=sc.cycles; r.engine='CYCLES'; r.use_persistent_data=True; y.device='GPU' if c.gpu() else 'CPU'; y.denoising_use_gpu=y.device=='GPU'; y.samples=Nn; r.resolution_x=W; r.resolution_y=H; r.resolution_percentage=100; r.use_border=False; y.use_denoising=True; y.max_bounces=6; y.transparent_max_bounces=20; y.use_adaptive_sampling=True; y.adaptive_threshold=.03; r.motion_blur_shutter=.5; r.image_settings.file_format='PNG'
+bpy.ops.wm.open_mainfile(filepath=S+'/s1/baskin/'+bl); sc=bpy.context.scene; r=sc.render; y=sc.cycles; r.engine='CYCLES'; r.use_persistent_data=W<900; y.device='GPU' if c.gpu() else 'CPU'; y.denoising_use_gpu=y.device=='GPU'; y.samples=Nn; r.resolution_x=W; r.resolution_y=H; r.resolution_percentage=100; r.use_border=False; y.use_denoising=True; y.max_bounces=6; y.transparent_max_bounces=20; y.use_adaptive_sampling=True; y.adaptive_threshold=.03; r.motion_blur_shutter=.5; r.image_settings.file_format='PNG'
 D=S+'/s1/baskin/'+out; os.makedirs(D,exist_ok=True); mk=sorted(sc.timeline_markers,key=lambda m:m.frame); hizli=W>=900
 KIM={'Kazak':(1,44),'Kazak_A':(45,100),'Kazak_B':(101,158),'Kazak_4':(159,240),'P3':(1,44),'P2':(1,130),'P2b':(159,240),'Kiymik':(1,44),'Toz Kapi':(1,60),'Toz Yer':(101,240),'Cam':(101,240),'Viski Damla':(101,240),'Kelepce':(110,240),'Gozyasi Damla':(159,240)}; durum={}
 def sahnele(f):          # objects a shot never shows are switched off completely: much less to update per frame

@@ -52,12 +52,12 @@ def splat(d,f,P,cam,L,shut,PU,BF):
     tq=((PU[0,0]-y-.10)/.55).clamp(0,1); tq=(tq*tq*(3-2*tq))[:,None]
     zc=D+cam[2]-p[:,2]; sc=240.*D/zc.clamp(min=.5)*cam[3]; px=W/2+(p[:,0]-cam[0])*sc; py=H/2-(p[:,1]-cam[1])*sc; r2=(p*p).sum(1); r=r2.sqrt()
     fade=(age*6).clamp(max=1)*((life-age)/(life*.45)).clamp(max=1); w=wt*fade
-    base=torch.where(k0[:,None],tt(.30,.335,.385)*(1-tq)+tt(.020,.200,.225)*tq,tt(.07,.21,.23).expand(len(rn),3)); base=torch.where((kind==4)[:,None],tt(.10,.20,.25),base)
+    base=torch.where(k0[:,None],tt(.30,.335,.385)*(1-tq)+tt(.020,.200,.225)*tq,tt(.07,.21,.23).expand(len(rn),3)); base=torch.where((kind==4)[:,None],tt(.10,.20,.25),base); base=torch.where((kind==2)[:,None],tt(.085,.030,.012),base)
     gs=(gold&(kind==1))[:,None]; base=torch.where(gs,tt(.30,.17,.055),base)
     hf=((y+1.5)/2.6).clamp(0,1); w=torch.where(k0,w*(1-.45*hf),w); amb=torch.where(k0,L[0]+.40*tq[:,0]*L[4]+1.3*pul,torch.where(kind==4,(.35+.55*(float(f)>30))*L[0]*torch.ones_like(rn),.5*L[0]+torch.zeros_like(rn)))
     li=L[1]/(r2+.012); C=base*amb[:,None]+tt(.62,.345,.105)*li[:,None]+base*(li*.55)[:,None]
     T=torch.zeros_like(rn); T=torch.where(kind==1,heat*torch.exp(-age/(.08+.34*rn*rn))+.12*torch.exp(-age/.9),T)
-    a2=age*24; TG=heat*(1-.42*(a2/12).clamp(max=1))*(a2/5).clamp(max=1); TG=torch.where(free<=f,TG*torch.exp(-(f-free)/24./(.10+.45*rn)),TG)*L[5]*(.88+.12*torch.sin(f*(.9+rt*.5)+rt*40)); T=torch.where(kind==2,TG,T); T=torch.where(kind==3,heat*torch.exp(-age/(.07+.30*rn)),T)
+    a2=age*24; TG=heat*(1-.42*(a2/12).clamp(max=1))*(a2/5).clamp(max=1); TG=torch.where(free<=f,TG*torch.exp(-(f-free)/24./(.10+.45*rn)),TG)*L[5]*(.80+.13*torch.sin(f*(.9+rt*.5)+rt*40)+.10*torch.sin(f*.47+X[:,0]*21+X[:,1]*17)); T=torch.where(kind==2,TG,T); T=torch.where(kind==3,heat*torch.exp(-age/(.07+.30*rn)),T)
     C+=torch.where(gold[:,None],ramp(T,GX,GC),ramp(T,TX,TC)); C*=w[:,None]
     coc=6.2*(p[:,2]-cam[4]).abs()*D/zc.clamp(min=.5)*cam[3]; coc=torch.where(kind==4,coc+15.,coc); cr=tt(*CR); l=(torch.searchsorted(cr,coc.contiguous(),right=True)-1).clamp(0,NL-2); fr=((coc-cr[l])/(cr[l+1]-cr[l])).clamp(0,1); l=l+(((rn*3571.)%1)<fr).long()
     ix=torch.floor(px-.5); iy=torch.floor(py-.5); ax=px-.5-ix; ay=py-.5-iy; ix=ix.long()+PD; iy=iy.long()+PD; o=(ix>=0)&(iy>=0)&(ix<WW-1)&(iy<HH-1)&(zc>.6); C=torch.cat([C,w[:,None]],1)[o]; ix,iy,ax,ay,l=ix[o],iy[o],ax[o],ay[o],l[o]; j=(l*HH+iy)*WW+ix
@@ -97,20 +97,20 @@ def glyph(ch,n):
 QUT=[0x10C34,0x10C06,0x10C43]; LET=[0x10C45,0x10C07,0x10C3C,0x10C1C,0x10C2D,0x10C03,0x10C1A,0x10C0B,0x10C23,0x10C36,0x10C1E,0x10C10]
 glist=[]
 for i,ch in enumerate(LET):
-    a=[2.7,.35,3.7,5.7,1.2,4.4,2.1,.15,3.0,.75,2.5,1.55][i]; r=rng.uniform(.62,1.45); z=rng.uniform(-.55,.45); glist.append((ch,(np.cos(a)*r*1.18,np.sin(a)*r*.62,z),rng.uniform(.19,.32),99+i*3.3+rng.uniform(-1.5,1.5),rng.uniform(13,19),rng.uniform(-.55,.55),rng.uniform(-.22,.22),i%4!=2))
+    PX=[(-.95,.24),(.82,.40),(-.88,-.40),(1.08,-.20),(.22,.56),(-.40,-.56),(-.60,.56),(1.34,.26),(-1.36,-.10),(.74,.58),(-1.16,.50),(1.28,-.46)][i]; z=rng.uniform(-.40,.35); glist.append((ch,(PX[0],PX[1],z),rng.uniform(.19,.32),99+i*3.3+rng.uniform(-1.5,1.5),rng.uniform(13,19),rng.uniform(-.55,.55),rng.uniform(-.22,.22),i%4!=2))
 for i,ch in enumerate(QUT): glist.append((ch,(.66-.66*i,-.50+.10*abs(i-1),.10),.36,134+i*3.,60,-.18+.18*i,0,True))
 gc=[]
 for (ch,p,sz,fa,hold,yaw,rol,gd) in glist:
     n=int(52000*Q); x,y,e=glyph(chr(ch),n); nx=np.clip(.5+.30*np.sin(x*9+fa)*np.cos(y*7+fa*2)+.28*np.sin(x*23+y*17+fa*3)*np.sin(y*29-x*11+fa),0,1); on=fa+7*(.55*(1-(x+.6))+.45*nx)+rng.random(n)*3; X=np.stack([x*np.cos(rol)-y*np.sin(rol),x*np.sin(rol)+y*np.cos(rol),rng.normal(size=n)*.012],1)*sz; X=np.stack([X[:,0]*np.cos(yaw)+X[:,2]*np.sin(yaw),X[:,1],-X[:,0]*np.sin(yaw)+X[:,2]*np.cos(yaw)],1)+p
-    fr=on+hold+rng.random(n)**.6*9+4*nx; el=rng.random(n)<.30; fr=np.where(el,on+2+rng.random(n)*hold,fr); m0=sum(len(q['kind']) for q in part); gc.append((m0,m0+n,np.array(p,float),.05 if sz>.35 else .42)); add(n,X=X+rng.normal(size=(n,3))*.0016,birth=on,kind=np.full(n,2),life=(fr-on)/24+rng.uniform(.5,1.3,n),free=fr,gold=np.full(n,gd),heat=np.clip(.20+.56*e**1.4+.50*(nx-.42)+rng.normal(size=n)*.07,.06,1),wt=np.full(n,(.34 if sz<.36 else .40)/Q))
+    fr=on+hold+rng.random(n)**.6*9+4*nx; el=rng.random(n)<.30; fr=np.where(el,on+2+rng.random(n)*hold,fr); m0=sum(len(q['kind']) for q in part); gc.append((m0,m0+n,np.array(p,float),.05 if sz>.35 else .42)); add(n,X=X+rng.normal(size=(n,3))*.0016,birth=on,kind=np.full(n,2),life=(fr-on)/24+rng.uniform(.5,1.3,n),free=fr,gold=np.full(n,gd),heat=np.clip(.10+.34*e**1.3+.95*np.clip(nx-.34,0,1)+rng.normal(size=n)*.09,.05,.92),wt=np.where(nx<.30,.35,1.)*(.34 if sz<.36 else .42)/Q)
 # burst: torn smoke, lobed and combed into filaments, never a perfect ball
 n=int(2.6e6*Q); NF=1500; fd=rng.normal(size=(NF,3)); fw=rng.pareto(1.6,NF)+.25; fw/=fw.sum(); fi=rng.choice(NF,n,p=fw); d=rng.normal(size=(n,3)); q=rng.random(n)<.70; d[q]=fd[fi[q]]/np.linalg.norm(fd[fi[q]],axis=1)[:,None]+rng.normal(size=(q.sum(),3))*(.004+.030*rng.random(q.sum())**3)[:,None]; d/=np.linalg.norm(d,axis=1)[:,None]; lob=np.zeros(n)
 for z_ in range(26):
     c=rng.normal(size=3);c/=np.linalg.norm(c); lob+=rng.uniform(.4,1.)*np.exp((d@c-1)*rng.uniform(9,70))
 fs=np.where(q,rng.uniform(.45,1.35,NF)[fi],.75); sp=(.35+1.5*np.clip(lob,0,1.6))*(rng.random(n)**.55)*8.2*fs; fg=np.where(q,(rng.random(NF)<.60)[fi],rng.random(n)<.6)
 add(n,X=d*.012*rng.random((n,1)),U=d*sp[:,None],birth=BURST+rng.random(n)*2.2,kind=np.full(n,3),life=rng.uniform(.6,1.3,n),gold=fg,heat=rng.uniform(.45,1.,n),wt=np.where(q,.26,.12)/Q)
-n=int(5e5*Q); a=rng.random(n)*2*np.pi; ri=1+.05*np.sin(3*a+1)+.035*np.sin(7*a+2)+.02*np.sin(17*a)+rng.normal(size=n)*.010-.10*rng.random(n)**3; e1=np.array([.93,.20,-.31]);e1/=np.linalg.norm(e1);e2=np.cross([-.28,.80,.53],e1);e2/=np.linalg.norm(e2)
-add(n,X=np.zeros((n,3)),U=(np.cos(a)*ri)[:,None]*e1*12.6+(np.sin(a)*ri)[:,None]*e2*12.6,birth=np.full(n,BURST+.4),kind=np.full(n,3),life=rng.uniform(.5,1.,n),gold=rng.random(n)<.35,heat=rng.uniform(.5,1.,n)*(.6+.4*np.sin(a*5+3*np.sin(a*2))),wt=np.full(n,.34/Q))
+n=int(1.6e6*Q); a=rng.random(n)*2*np.pi; ri=1+.05*np.sin(3*a+1)+.035*np.sin(7*a+2)+.008*np.sin(17*a)+rng.normal(size=n)*.010-.10*rng.random(n)**3; e1=np.array([.93,.20,-.31]);e1/=np.linalg.norm(e1);e2=np.cross([-.28,.80,.53],e1);e2/=np.linalg.norm(e2)
+add(n,X=np.zeros((n,3)),U=(np.cos(a)*ri)[:,None]*e1*12.6+(np.sin(a)*ri)[:,None]*e2*12.6,birth=np.full(n,BURST+.4),kind=np.full(n,3),life=rng.uniform(.5,1.,n),gold=rng.random(n)<.35,heat=rng.uniform(.5,1.,n)*(.6+.4*np.sin(a*5+3*np.sin(a*2))),wt=np.full(n,.42/Q))
 C={k:np.concatenate([p[k] for p in part]).astype({'kind':np.int8,'gold':np.bool_}.get(k,np.float32)) for k in part[0]}; n=len(C['kind']); C['rt']=(np.floor(C['birth'])*.37%1).astype(np.float32); gid=np.full(n,-1); print('PARCACIK',n,flush=True)
 KS=('X','U','kind','birth','life','free','gold','heat','wt','rn','rt'); d=[torch.tensor(C[k],device=dv) for k in KS]; CH=3000000
 def P(f):
@@ -124,7 +124,7 @@ def light(f):
     if f>=SUCK: s=s*(1-.86*sm(SUCK+2,BURST-2,f))
     k=.055*s
     if f>=BURST: k=.9+2.8*sm(BURST,BURST+5,f)
-    return np.array([.95*(1-.30*sm(100,150,f)),k,s,0,.55+.45*sm(50,72,f),1-.55*sm(STILL[0],STILL[1],f)*(f<BURST)],np.float32)
+    return np.array([.95*(1-.30*sm(100,150,f)),k,s,0,.55+.45*sm(50,72,f),1-.30*sm(STILL[0],STILL[1],f)*(f<BURST)],np.float32)
 def cam(f):
     zo=1+.05*sm(30,90,f)+.21*sm(90,152,f)+.06*sm(STILL[0],BURST,f)-.12*sm(BURST,BURST+9,f); return np.array([.035*np.sin(f*.021+.5),.02*np.sin(f*.027),0,zo,.02+.05*np.sin(f*.03)],np.float32)
 def pulse(f):
@@ -159,4 +159,6 @@ if __name__=='__main__':
                 if g<SUCK: v=flow(torch.tensor(c[None],dtype=torch.float32,device=dv),g/24.,torch.ones(1,device=dv),pp,tt(.5))[0]*kd/24/ss; c+=v.cpu().numpy(); X[a:b]+=v*(free[a:b]>g)[:,None]
                 else: free[a:b]=torch.minimum(free[a:b],g+rn[a:b]*3)
     if prev: np.save(G+'fx/onizle.npy',np.stack(PV))
+    if not prev:
+        import tarfile; t=tarfile.open(G+'fx.tar','w'); [t.add(p,os.path.relpath(p,G+'fx')) for p in sorted(glob.glob(G+'fx/s_*.npz')+glob.glob(G+'fx/ayna/a_*.png'))]; t.close()
     print('FX BITTI',round(time.time()-t0,1))

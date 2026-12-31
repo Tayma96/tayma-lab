@@ -112,7 +112,13 @@ def fener(ad,par,p,yn,e,aci,kuv,bone=None):
         if bone: q.parent_type='BONE'; q.parent_bone=bone; pb=par.data.bones[bone]; q.matrix_parent_inverse=(pb.matrix_local@Matrix.Translation((0,pb.length,0))).inverted()
         q.matrix_basis=mm
     return o,k
-fener('P2',GUN['P2'],(.412,0,-.030),(1,0,0),150,24,1.0); fener('P3',GUN['P3'],(.412,0,-.030),(1,0,0),150,24,1.0); fener('P1',O['P1_iskelet'],TARA['P1'],(-.25,-1,-.25),16,36,.40,'mixamorigHead')
+fener('P2',GUN['P2'],(.412,0,-.030),(1,0,0),230,24,2.0); fener('P3',GUN['P3'],(.412,0,-.030),(1,0,0),230,24,2.2); fener('P1',O['P1_iskelet'],TARA['P1'],(-.25,-1,-.25),16,36,.40,'mixamorigHead')
+k2=O['Isin P2'].copy(); k2.data=k2.data.copy(); k2.name='Isin P2b'; YC.objects.link(k2); at_=k2.data.attributes['uzak'].data; v_=np.empty(len(at_),np.float32); at_.foreach_get('value',v_); at_.foreach_set('value',v_*.38); goster(k2,101,130); goster(O['Isin P2'],1,100)
+lm=bpy.data.materials.new('Mercek'); lm.use_nodes=True; ln=lm.node_tree; ln.nodes.clear(); le=ln.nodes.new('ShaderNodeEmission'); le.inputs[0].default_value=(.86,.94,1,1); le.inputs[1].default_value=170.; lo=ln.nodes.new('ShaderNodeOutputMaterial'); ln.links.new(le.outputs[0],lo.inputs[0])
+for ad in ('P2','P3'):      # glowing front glass of the weapon light, seen only by the camera and in reflections
+    me=bpy.data.meshes.new('Mercek '+ad); me.from_pydata([(0,.0125*math.cos(t*math.pi/12),.0125*math.sin(t*math.pi/12)) for t in range(24)],[],[tuple(range(24))]); me.materials.append(lm); o=bpy.data.objects.new('Mercek '+ad,me); YC.objects.link(o); o.parent=GUN[ad]; o.location=(.4125,0,-.030); o.visible_shadow=o.visible_diffuse=False
+goster(O['Isin P1'],1,72); goster(O['Isin P3'],1,60)
+pw=O['Isik Pencere']; pw.visible_transmission=False; sil(pw.data); yaz_anim(pw.data,'energy',[iz((1,33.),(44,33.),(45,36.),(100,36.),(101,40.),(158,40.),(159,30.),(240,24.))(f) for f in FR],fr)
 # ------------------------------------------------------------- door, chair, table, box
 for n in ('Kapi','Kilit Karsiligi'):
     for k in fcs(O[n]):
@@ -122,9 +128,16 @@ sn=O['Sandalye Gokturk']; b0=np.array(sn.matrix_world); piv=v3(0,.215,0); Ms=[]
 kay=iz((1,0.),(22,0.),(44,.09),(66,.10),(72,.13),(88,.62),(94,.66)); yat=iz((1,0.),(69,0.),(75,9.),(81,36.),(87,88.),(89,84.5),(91,88.),(93,87.)); yanx=iz((1,0.),(70,0.),(90,.16)); dn=iz((1,0.),(70,0.),(92,14.))
 for f in FR: Ms.append(T4(v3(yanx(f),kay(f),0))@T4(v3(b0[0,3],b0[1,3],0))@T4(piv)@T4(v3(0,0,0),rot((0,0,1),dn(f))@rot((1,0,0),-yat(f)))@T4(-piv)@T4(v3(0,0,0),b0[:3,:3]))
 sil(sn); mat_anim(sn,Ms,fr)
-itme=bpy.data.objects.new('Masa_itme',None); YC.objects.link(itme); mx=iz((1,v3(0,0,0)),(75,v3(0,0,0)),(78,v3(.020,-.030,.004)),(80,v3(.026,-.038,0)),(86,v3(.030,-.042,0)),(240,v3(.030,-.042,0))); yaz_anim(itme,'location',[mx(f) for f in FR],fr)
+itme=bpy.data.objects.new('Masa_itme',None); YC.objects.link(itme); mx=iz((1,v3(0,0,0)),(75,v3(0,0,0)),(78,v3(.020,-.030,.004)),(80,v3(.026,-.038,0)),(86,v3(.030,-.042,0)),(100,v3(.030,-.042,0)),(101,v3(-.012,-.042,0)),(240,v3(-.012,-.042,0))); yaz_anim(itme,'location',[mx(f) for f in FR],fr)
 for o in bpy.data.collections['MASA'].objects:
     if o.parent is None and not o.name.startswith(('Bardak','Kutu')): w=o.matrix_world.copy(); o.parent=itme; o.matrix_parent_inverse=Matrix(); o.matrix_world=w
+sb=O['Sandalye Bos']; m0_=np.array(sb.matrix_world); it=iz((1,0.),(28,0.),(32,1.),(240,1.)); sil(sb); mat_anim(sb,[T4(m0_[:3,3]+v3(-.012,.040,0)*it(f),rot((0,0,1),5*it(f))@m0_[:3,:3]) for f in FR],fr)
+# soft things that press on the floor are flattened by it instead of sinking in
+yb=bpy.data.node_groups.new('Yere Basma','GeometryNodeTree'); yb.is_modifier=True; yb.interface.new_socket('Geometry',in_out='INPUT',socket_type='NodeSocketGeometry'); yb.interface.new_socket('Geometry',in_out='OUTPUT',socket_type='NodeSocketGeometry')
+nd=lambda t_:yb.nodes.new(t_); gi,go,sp,ps,sx,cx,mx_=nd('NodeGroupInput'),nd('NodeGroupOutput'),nd('GeometryNodeSetPosition'),nd('GeometryNodeInputPosition'),nd('ShaderNodeSeparateXYZ'),nd('ShaderNodeCombineXYZ'),nd('ShaderNodeMath'); mx_.operation='SMOOTH_MAX'; mx_.inputs[1].default_value=.003; mx_.inputs[2].default_value=.012
+yk=yb.links.new; yk(gi.outputs[0],sp.inputs[0]); yk(ps.outputs[0],sx.inputs[0]); yk(sx.outputs[0],cx.inputs[0]); yk(sx.outputs[1],cx.inputs[1]); yk(sx.outputs[2],mx_.inputs[0]); yk(mx_.outputs[0],cx.inputs[2]); yk(cx.outputs[0],sp.inputs['Position']); yk(sp.outputs[0],go.inputs[0])
+for n in ('Esofman','Coraplar','Kazak','P1_Uniforma','P1_Yumusak','P2_Uniforma','P2_Yumusak'):
+    m=O[n].modifiers.new('Yer','NODES'); m.node_group=yb; i_=[q.type for q in O[n].modifiers].index('ARMATURE'); O[n].modifiers.move(len(O[n].modifiers)-1,i_+1); print(n,np.abs(np.array(O[n].matrix_world)-np.eye(4)).max().round(3),[q.type for q in O[n].modifiers])
 for n,g in (('Kutu Taban',0),('Kutu Kapak',2)):
     o=O[n]; m0=np.array(o.matrix_world); Ms=[]; t=iz((1,0.),(27+g,0.),(30+g,.42),(35+g,.8),(43+g,1.)); hop=iz((1,0.),(27+g,0.),(30+g,.05 if g else .012),(34+g,0.),(36+g,.012 if g else 0),(38+g,0.))
     for f in FR: Ms.append(T4(m0[:3,3]+v3(-.20-.05*g,1.15+.12*g,0)*t(f)+[0,0,hop(f)],rot((0,0,1),(170-90*g)*t(f))@m0[:3,:3]))
@@ -183,8 +196,8 @@ for i in range(30): sh.append(kure(rnd.uniform(.0014,.0042))); P0.append(vur+[0,
 parcalar(YC,'Viski Damla',vm,sh,(P0,V0),KIR,.05,.1)
 # ------------------------------------------------------------- splinters + dust from the lock side of the door frame
 wm=O['Kapi Kasasi'].data.materials[0]; sm=bpy.data.materials.new('Kiymik'); sm.use_nodes=True; sm.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value=(.42,.27,.14,1); sm.node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=.8; sh=[];P0=[];V0=[]
-for i in range(54):
-    L=rnd.uniform(.015,.11)*(1 if i>8 else 1.9); w=L*rnd.uniform(.05,.14)+.002; V=[(-L/2,-w,0),(-L/2*.8,w,.3*w),(-L/2*.9,0,w),(L/2,0,.2*w),(0,-w*1.2,w*.3),(0,w*1.1,-w*.4)]; F=[(0,4,2),(4,3,2),(2,3,1),(1,3,5),(0,1,5),(0,5,4),(4,5,3),(0,2,1)]; sh.append((V,F)); z=rnd.normal(1.2,.16) if i%4 else rnd.uniform(.9,1.75); P0.append(v3(-.80,-2.53,z)+rnd.normal(0,.03,3)+v3(-.1,.45,0)*rnd.uniform(0,1)); V0.append(v3(rnd.normal(-.25,.8),rnd.uniform(1.2,5.2),rnd.uniform(-.4,2.4)))
+for i in range(110):
+    L=rnd.uniform(.02,.13)*(1 if i>14 else 1.9); w=L*rnd.uniform(.06,.16)+.0025; V=[(-L/2,-w,0),(-L/2*.8,w,.3*w),(-L/2*.9,0,w),(L/2,0,.2*w),(0,-w*1.2,w*.3),(0,w*1.1,-w*.4)]; F=[(0,4,2),(4,3,2),(2,3,1),(1,3,5),(0,1,5),(0,5,4),(4,5,3),(0,2,1)]; sh.append((V,F)); z=rnd.normal(1.2,.16) if i%4 else rnd.uniform(.9,1.75); P0.append(v3(-.80,-2.53,z)+rnd.normal(0,.03,3)+v3(-.1,.45,0)*rnd.uniform(0,1)); V0.append(v3(rnd.normal(-.25,.8),rnd.uniform(1.2,5.2),rnd.uniform(-.4,2.4)))
 parcalar(YC,'Kiymik',sm,sh,(P0,V0),1)
 def toz(ad,n,merk,yay,hiz,son,r0,r1):
     V=[];F=[];K=[[],[],[]]; 
@@ -197,7 +210,7 @@ def toz(ad,n,merk,yay,hiz,son,r0,r1):
         k=o.shape_key_add(name=str(j),from_mix=False); k.data.foreach_set('co',np.array(K[j],np.float32).ravel()); pr=son if j==0 else fs[j-1]
         for f_,vv in ((pr,0),(fs[j],1))+(((fs[j+1],0),) if j<2 else ()): k.value=vv; k.keyframe_insert('value',frame=f_+OF)
     dogrusal(o.data.shape_keys); return o
-goster(toz('Toz Kapi',900,(-.95,-2.45,1.25),(.22,.12,.45),(.05,1.9,.15),0,.0005,.0016),1,60); goster(toz('Toz Yer',260,(1.15,-.45,.02),(.28,.28,.01),(.05,-.05,.55),107,.0004,.0011),107,240)
+goster(toz('Toz Kapi',2200,(-.95,-2.45,1.25),(.22,.12,.45),(.05,1.9,.15),0,.0005,.0016),1,60); goster(toz('Toz Yer',260,(1.15,-.45,.02),(.28,.28,.01),(.05,-.05,.55),107,.0004,.0011),107,158)
 # ------------------------------------------------------------- handcuffs on his wrists
 def bilek(P,s): 
     p=P.j(s+'Hand'); a=nrm(p-P.j(s+'ForeArm')); return p-a*.004,a
@@ -219,29 +232,30 @@ def alan(ad,loc,tgt,e,sz,col,keys):
     l=bpy.data.lights.new(ad,'AREA'); l.size=sz; l.color=col; o=bpy.data.objects.new(ad,l); YC.objects.link(o); o.location=loc; o.rotation_euler=(Vector(tgt)-Vector(loc)).to_track_quat('-Z','Y').to_euler(); o.visible_camera=o.visible_glossy=False; yaz_anim(l,'energy',[e*keys(f) for f in FR],fr); return o
 pc=lambda *a:(lambda f:next((v for x,y,v in a if x<=f<=y),0.))
 dl=O['Dolgu'].data; sil(dl); yaz_anim(dl,'energy',[2.8*pc((1,44,.6),(45,100,.55),(101,240,.35))(f) for f in FR],fr)
-alan('Hol Isigi',(-1.35,-3.55,2.35),(-1.2,-2.9,.6),16,.5,(.62,.80,1.),pc((1,240,1.)))
+alan('Hol Isigi',(-1.35,-3.55,2.35),(-1.2,-2.9,.6),34,.5,(.62,.80,1.),pc((1,240,1.)))
 alan('Dolgu Yuz2',(1.9,-1.3,1.9),(0,0,1.2),4.5,.9,(.42,.66,1.),pc((45,100,1.)))
-alan('Dolgu Yer',(2.0,-1.35,.75),(1.1,-.4,.1),1.5,.6,(.42,.66,1.),pc((101,130,1.),(131,158,.7),(159,240,.35)))
+alan('Dolgu Yer',(2.0,-1.35,.75),(1.1,-.4,.1),1.5,.6,(.42,.66,1.),pc((101,130,1.),(131,158,1.),(159,240,.7)))
+alan('Goz Isigi',(1.96,-.80,.33),(1.13,-.62,.13),.60,.10,(.80,.90,1.),pc((159,240,1.))).visible_glossy=True       # small light that lives in his eye
 json.dump({'goz':(POZ[239].zincir('Head')@np.r_[EC['Left'][0],1])[:3].tolist()},open(D+'_son.json','w'))
 # police light creeping over his cheek in shot 4: the torch of the second man, from behind the table, plus a slow blue-white drift
 l=bpy.data.lights.new('Isik Yanak','SPOT'); l.spot_size=math.radians(30); l.spot_blend=.8; l.shadow_soft_size=.05; l.color=(.86,.93,1.); o=bpy.data.objects.new('Isik Yanak',l); YC.objects.link(o); Ms=[]
-g1,g2=gur(301,11,.06,3),gur(302,5,.012,3); hed=iz((101,v3(1.1,-.5,.15)),(158,v3(1.1,-.5,.15)),(159,v3(1.02,-.35,.15)),(170,v3(1.22,-.66,.17)),(182,v3(1.12,-.45,.2)),(196,v3(1.24,-.70,.16)),(210,v3(1.18,-.60,.18)),(240,v3(1.25,-.70,.17)))
-for f in FR: p=v3(2.02,-1.75,1.45)+g1(f)*[1,1,.6]; Ms.append(np.array(Matrix.Translation(p)@(Vector(hed(f)+g2(f))-Vector(p)).to_track_quat('-Z','Y').to_matrix().to_4x4()))
-mat_anim(o,Ms,fr); yaz_anim(l,'energy',[pc((101,130,60),(131,158,45),(159,240,34))(f)*(1+.10*gur(303,3,1.)(f)) for f in FR],fr)
+g1,g2=gur(301,11,.06,3),gur(302,5,.012,3); hed=iz((101,v3(1.1,-.5,.15)),(130,v3(1.1,-.5,.15)),(131,v3(.72,.02,.32)),(158,v3(.72,.02,.32)),(159,v3(1.02,-.35,.15)),(170,v3(1.22,-.66,.17)),(182,v3(1.12,-.45,.2)),(196,v3(1.24,-.70,.16)),(210,v3(1.18,-.60,.18)),(240,v3(1.25,-.70,.17)))
+for f in FR: p=(v3(2.02,-1.75,1.45) if f<131 else (v3(1.6,-.9,1.7) if f<159 else v3(1.99,-1.02,.72)))+g1(f)*[1,1,.6]; Ms.append(np.array(Matrix.Translation(p)@(Vector(hed(f)+g2(f))-Vector(p)).to_track_quat('-Z','Y').to_matrix().to_4x4()))
+mat_anim(o,Ms,fr); yaz_anim(l,'energy',[pc((101,130,60),(131,158,70),(159,240,40))(f)*(1+.10*gur(303,3,1.)(f)) for f in FR],fr)
 # ------------------------------------------------------------- cameras
-def kamera(ad,a,b,lens,pos,tgt,odak,fst,sars,seed):
+def kamera(ad,a,b,lens,pos,tgt,odak,fst,sars,seed,egik=lambda f:0.,el=lambda f:1.):       # egik = tilt in degrees, el = how much the hands shake at all
     cd=bpy.data.cameras.new('Kamera '+ad); o=bpy.data.objects.new('Kamera '+ad,cd); YC.objects.link(o); cd.lens=lens; cd.sensor_width=36; cd.clip_start=.01; cd.dof.use_dof=True; cd.dof.aperture_fstop=fst; Ms=[];F_=[]; n1,n2,n3=gur(seed,13,1.,3),gur(seed+1,4.5,1.,3),gur(seed+2,2.,1.,3)
     for f in range(a,b+1):
-        h=sars(f); p=pos(f)+n1(f)*.006+n2(f)*.0022*(1+2*h)+n3(f)*.007*h; t=tgt(f)+n1(f+50)*.008+n2(f+50)*.004*(1+2*h)+n3(f+50)*.022*h; M=Matrix.Translation(p)@(Vector(t)-Vector(p)).to_track_quat('-Z','Y').to_matrix().to_4x4()@Matrix.Rotation(math.radians(float(n2(f+9)[0]*(.25+1.4*h))),4,'Z'); Ms.append(np.array(M)); F_.append(max(.05,float((odak(f)-p)@np.array(M)[:3,:3]@v3(0,0,-1)) if False else float(np.dot(odak(f)-p,nrm(t-p)))))
+        h=sars(f); g_=el(f); p=pos(f)+(n1(f)*.006+n2(f)*.0022*(1+2*h)+n3(f)*.007*h)*g_; t=tgt(f)+(n1(f+50)*.008+n2(f+50)*.004*(1+2*h)+n3(f+50)*.022*h)*g_; M=Matrix.Translation(p)@(Vector(t)-Vector(p)).to_track_quat('-Z','Y').to_matrix().to_4x4()@Matrix.Rotation(math.radians(float(n2(f+9)[0]*(.25+1.4*h)*g_+egik(f))),4,'Z'); Ms.append(np.array(M)); F_.append(max(.05,float((odak(f)-p)@np.array(M)[:3,:3]@v3(0,0,-1)) if False else float(np.dot(odak(f)-p,nrm(t-p)))))
     mat_anim(o,Ms,list(range(a,b+1))); yaz_anim(cd,'dof.focus_distance',F_,list(range(a,b+1))); m=sc.timeline_markers.new('Kamera '+ad,frame=a+OF); m.camera=o; return o
 for m in list(sc.timeline_markers): sc.timeline_markers.remove(m)
 kf=lambda ad,b:(lambda f:np.array((hk.OYUNCU[ad][0](f)[0].j(b)))*hk.OYUNCU[ad][1]); hb=lambda b:(lambda f:POZ[f-1].j(b))
-kamera('1',1,44,28,iz((1,v3(.18,1.30,1.38)),(44,v3(.12,1.22,1.42))),iz((1,v3(-.72,-2.6,1.12)),(30,v3(-.72,-2.6,1.12)),(44,v3(-.80,-2.6,1.20))),kf('P1','Head'),2.8,lambda f:math.exp(-(f-1)/4.)+.35*max(0,(f-34)/10),500)
+kamera('1',1,44,28,iz((1,v3(.18,1.30,1.38)),(44,v3(.12,1.22,1.42))),iz((1,v3(-.72,-2.6,1.12)),(30,v3(-.72,-2.6,1.12)),(44,v3(-.80,-2.6,1.20))),kf('P1','Head'),2.8,lambda f:math.exp(-(f-1)/4.)+.35*max(0,(f-34)/10),500,iz((1,-2.),(44,-4.5)))
 goz=lambda f:(POZ[f-1].zincir('Head')@np.r_[EC['Left'][0],1])[:3]
-kamera('2',45,100,32,iz((45,v3(1.62,-.74,1.28)),(70,v3(1.58,-.70,1.29)),(100,v3(1.72,-1.02,1.12))),iz((45,v3(.02,.06,1.26)),(70,v3(.02,.08,1.24)),(82,v3(.14,.12,1.22)),(91,v3(.42,.14,1.00)),(100,v3(.78,.02,.62))),goz,2.8,lambda f:.8*math.exp(-abs(f-59)/3.)+.9*math.exp(-max(0,f-75)/9.)*(f>=74),510)
-kamera('3a',101,130,25,iz((101,v3(1.93,-1.42,.22)),(130,v3(1.90,-1.36,.20))),iz((101,v3(.90,-.18,.56)),(108,v3(.90,-.20,.44)),(130,v3(.92,-.22,.46))),hb('Head'),2.8,lambda f:1.2*math.exp(-abs(f-107)/3.),520)
-kamera('3b',131,158,42,iz((131,v3(1.12,-.78,.86)),(158,v3(1.09,-.72,.82))),iz((131,v3(.74,.0,.36)),(158,v3(.74,.01,.34))),hb('LeftHand'),2.8,lambda f:.5*math.exp(-abs(f-144)/2.),530)
-kamera('4',159,240,37,iz((159,v3(1.83,-.545,.125)),(200,v3(1.78,-.552,.130)),(240,v3(1.70,-.565,.138))),iz((159,v3(1.17,-.545,.150)),(200,v3(1.18,-.56,.150)),(240,v3(1.20,-.585,.150))),goz,2.4,lambda f:.25*math.exp(-abs(f-163)/4.),540)
+kamera('2',45,100,32,iz((45,v3(1.62,-.74,1.28)),(70,v3(1.58,-.70,1.29)),(100,v3(1.72,-1.02,1.12))),iz((45,v3(.02,.06,1.26)),(70,v3(.02,.08,1.24)),(82,v3(.14,.12,1.22)),(91,v3(.42,.14,1.00)),(100,v3(.78,.02,.62))),goz,2.8,lambda f:.8*math.exp(-abs(f-59)/3.)+.9*math.exp(-max(0,f-75)/9.)*(f>=74),510,iz((45,4.5),(74,5.5),(100,8.5)))
+kamera('3a',101,130,25,iz((101,v3(1.93,-1.42,.22)),(130,v3(1.90,-1.36,.20))),iz((101,v3(.90,-.18,.56)),(108,v3(.90,-.20,.44)),(130,v3(.92,-.22,.46))),hb('Head'),2.8,lambda f:1.2*math.exp(-abs(f-107)/3.),520,iz((101,-8.),(130,-5.)))
+kamera('3b',131,158,42,iz((131,v3(1.08,-.66,.80)),(158,v3(1.05,-.60,.76))),iz((131,v3(.72,.02,.30)),(158,v3(.72,.03,.29))),hb('LeftHand'),2.8,lambda f:.5*math.exp(-abs(f-144)/2.),530,iz((131,4.),(158,3.)),lambda f:.7)
+kamera('4',159,240,60,lambda f:v3(2.03,-.562,.135),iz((159,v3(1.17,-.585,.130)),(176,v3(1.185,-.612,.122)),(240,v3(1.185,-.612,.122))),goz,2.8,lambda f:0.,540,el=lambda f:max(0.,1-(f-159)/17.)**2)      # long lens, floor level; the hands come to rest, then the camera stands completely still
 for n in ('Kamera C','Kamera G'): bpy.data.objects.remove(O[n])
 for f_ in ('kumas_ekle.py','gozyasi.py'):
     if os.path.exists(D+f_): exec(compile(open(D+f_).read(),D+f_,'exec'),globals())

@@ -11,7 +11,7 @@ for x,z in zip(gx,gz):
 YL,YN=np.array(YL),np.array(YN)
 for _ in range(2): YL[1:-1]=(YL[:-2]+2*YL[1:-1]+YL[2:])/4; YN[1:-1]=(YN[:-2]+2*YN[1:-1]+YN[2:])/4
 print('gozyasi yolu',len(YL),'uzunluk mm',np.linalg.norm(np.diff(YL,axis=0),axis=1).sum()*1000)
-wm_=bpy.data.materials.new('Gozyasi Su'); wm_.use_nodes=True; bs=wm_.node_tree.nodes['Principled BSDF']; bs.inputs['Base Color'].default_value=(1,1,1,1); bs.inputs['Roughness'].default_value=.02; bs.inputs['IOR'].default_value=1.34; bs.inputs['Transmission Weight'].default_value=1.
+wm_=bpy.data.materials.new('Gozyasi Su'); wm_.use_nodes=True; w_=wm_.node_tree; w_.nodes.clear(); w1,w2,w3,w4,w5=[w_.nodes.new(t_) for t_ in ('ShaderNodeFresnel','ShaderNodeBsdfTransparent','ShaderNodeBsdfAnisotropic','ShaderNodeMixShader','ShaderNodeOutputMaterial')]; w1.inputs[0].default_value=1.55; w2.inputs[0].default_value=(.93,.91,.90,1); w3.inputs['Roughness'].default_value=.06; w_.links.new(w1.outputs[0],w4.inputs[0]); w_.links.new(w2.outputs[0],w4.inputs[1]); w_.links.new(w3.outputs[0],w4.inputs[2]); w_.links.new(w4.outputs[0],w5.inputs[0])      # water film: see-through plus reflection (a real refracting lens this small rendered as a dark dash)
 # mesh: half-lens cross section; one shape key per frame gives head bead + thin wet trail
 nn=len(YL); m_=9
 def sekil(ilk,kalin):         # ilk = position of the bead along the path (0..nn-1), kalin = 0..1 amount

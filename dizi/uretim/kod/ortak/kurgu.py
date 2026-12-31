@@ -3,7 +3,7 @@ import sys,os,subprocess
 from PIL import Image
 S='/tmp/claude-0/s/112814600807/scratchpad/s1/'
 WIDE,CLOSE='crop=796:398:8:92,','crop=960:480:0:16,'
-P=[('A','acilis/o1',1,234,''),('B','acilis/o2',1,340,''),('G','KORUNAN/video',1,84,WIDE),('Y','acilis/o3',1,216,''),('K','KORUNAN/video',118,240,CLOSE),('R','baskin/video',1,240,''),('T','gecis/video',1,288,'')]
+P=[('A','acilis/o1',1,234,''),('B','acilis/o2',1,340,''),('G','KORUNAN/video',1,84,WIDE),('Y','acilis/o3',1,216,''),('K','KORUNAN/video',118,240,CLOSE),('R','baskin/video',1,240,''),('T','gecis/video',1,260,'')]
 out,snd=sys.argv[1:3]; sec=sys.argv[4].split(',') if '--parca' in sys.argv else [p[0] for p in P]
 use=[p for p in P if p[0] in sec]; bad=[]
 for k,d,a,b,c in use:

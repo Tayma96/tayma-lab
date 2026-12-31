@@ -163,3 +163,17 @@ Okuyucu: `uretim/kod/cmu/bvh.py`. İlk kare duruş karesi, atlanır.
 | MotionBricks | https://huggingface.co/nvidia/MotionBricks |
 
 Açılmayanlar: animationmentor.com ve mocaponline.com otomatik okumayı reddetti (403). YouTube buradan açılmıyor. Bunların içeriği bu rehberde yok.
+
+## Baskın ve geçiş sahnelerinden öğrenilenler (31 Aralık 2026)
+- 960x480 karede 32 örnek ile 64 örnek yan yana neredeyse ayırt edilmedi (tek kare, ortalama fark 255'te yaklaşık 1). Arka arkaya karelerde titreme henüz denenmedi. [Ö]
+- Bu bilgisayarda (4 çekirdek, ekran kartı yok) aynı kare 32 örnekle 114 saniye sürdü. [Ö]
+- Ücretsiz Colab oturumu yaklaşık 4 saat sonra kapandı ve yeni T4 verilmedi. Her sahne dosyasının kopyası bu bilgisayarda durmalı, yalnız Colab'da kurulan dosya oturumla kaybolur. [Ç]
+- Colab, sınırı aşmak için birden çok hesap kullanmayı yasaklar: research.google.com/colaboratory/faq.html. Kaggle, makine öğrenmesi dışındaki işleri yasaklar ve ticari kullanıma izin vermez: kaggle.com/aup, kaggle.com/terms. [O]
+- Yalnız birkaç milimetrelik kırılmalı gözyaşı koyu çizgi gibi çıkabilir. Suyu yansıttığı şey gösterir: yalnız gözyaşını gören iki dar ışık 6 W ve 2 W ile göründü, 0,55 W ve 0,22 W neredeyse görünmedi. [Ç]
+- Yakın plan yer seviyesinde 60 mm, yaklaşık 0,87 m uzaktan ve kamera yanındaki küçük ışıkla gözler okundu. [Ç]
+- Kameraya yakın geçen ışık huzmesi bütün yakın planı puslandırır. [Ç]
+- Rotate Instances'ta Local Space kapalıyken otlar dünya merkezine göre döndü ve havaya kalktı. Position'ı Pivot Point'e bağlamak düzeltti. [Ç]
+- Işık huzmesi için bütün resmi dışa yayma, kıvılcımlar noktalı çizgi olur. Yalnız merkezdeki ışığı yay. [Ç]
+- Beyaz patlama: tek yavaş sönme resmi fazla uzun beyaz tuttu. Hızlı bir sönme ile zayıf, yavaş ikinci sönme birlikte iyi oldu. [Ç]
+- Kor gibi yanan harfler, ısı eşit dağılınca yapıştırma durdu. Gövde koyu kırmızı, kenar kırık, ısı düzensiz olmalı. [Ç]
+

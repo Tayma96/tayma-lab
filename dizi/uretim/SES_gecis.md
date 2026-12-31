@@ -19,7 +19,7 @@
 | 165-174 | İçeri çekilme | 1 → 4 | Tersine çalınan rüzgâr, hızla yükselir, 174'te kesilir |
 | 175 | Kıvılcım kırılıyor | 5 | Kuru, çok kısa patlama + alt bas |
 | 176-183 | Şok halkası | 4 | Soldan sağa geçen alçak basınç dalgası |
-| 182-184 | Tam beyaz | 3 | Ses içe çöker, kulak çınlaması |
-| 185-210 | Beyaz çözülüyor | 3 → 1 | Çınlama rüzgâra dönüşür |
+| 181-185 | Tam beyaz (182-184 saf beyaz) | 3 | Ses içe çöker, kulak çınlaması |
+| 186-210 | Beyaz çözülüyor | 3 → 1 | Çınlama rüzgâra dönüşür |
 | 200-258 | Şafak, ıslak bozkır | 2 | Otların hışırtısı, uzakta tek bir kuş, su damlası. Müzik en erken 225 |
 | 240-258 | Son altın zerreler sönüyor | 1 | Neredeyse sessizlik; sonraki sahnede çocuğun öksürüğü başlar |
