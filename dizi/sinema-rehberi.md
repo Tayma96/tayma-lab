@@ -1,0 +1,160 @@
+# Sinema rehberi
+
+Bu dosyayı sahne üzerinde çalışan herkes (alt ajanlar dahil) işe başlamadan okur. Yeni öğrenilenler buraya eklenir.
+
+**Her bilginin yanında nereden geldiği yazar. Kaynağı olmayan bilgi eklenmez, tahmin bilgi gibi yazılmaz.**
+
+| İşaret | Anlamı |
+|---|---|
+| [O] | Kaynağın kendisi okundu |
+| [Ö] | Yalnız arama özetinden, sayfa açılıp okunmadı. Önemli kararda önce doğrula |
+| [Ç] | Bu projede denendi veya ölçüldü |
+| [K] | Bizim kararımız. Kural değil, gerekirse değişir |
+
+## 1. Çekim ve kamera
+
+### Çekim ölçeği
+- Geniş plan yalnızlığı verir: karakter tek başınayken geniş açı ve çevresinde fazla boşluk. Karakter rahatladıkça kadraj daralır. Az kullanılırsa etkili. [O: PB-açı]
+- Yakın plan bir ödüldür. Önce geniş ve orta plan, karakter bir şeyini açığa vurmaya hazır olunca yakın plan. Örnek filmde orta plan yaklaşık 40 saniye tutulup ancak sonra yakına giriliyor. [O: PB-yakın2]
+- Baştan sona yakın plan kullanılırsa duygu yorulur, asıl an sıradanlaşır. Yakın planın öncesinde ve sonrasında bağlam gerekir. [O: PB-yakın1]
+- Geniş plandan birden yakın plana geçmek korkuyu büyütür. [O: PB-yakın1]
+- Çok yakın plan (yalnız göz) gerilimin tepesinde, giderek hızlanan kesmelerle. [O: PB-yakın3]
+
+### Açı
+- Alttan bakış güçlü, üstten bakış zayıf gösterir. [O: PB-kahraman]
+- Yüze çok yakın ve hafif üstten bakış, izleyiciyi karakterin düşüncesine sokar. Kötü bir şey olmadan önce iyi çalışır. [O: PB-açı]
+- Çerçeve içinde çerçeve (kapı, raf, dolap) derinlik katar, bakışı daraltır. [O: PB-açı]
+- Eğik kamera dünyanın yerinden oynadığını anlatır, fark edilmeden hissedilmeli. Örnek kademe: geniş planda 4, yakınlaştıkça 6, tek kişide 8-10 derece. [O: PB-eğik]
+
+### Mercek
+- 21-35 mm geniş, 35-70 mm normal, 70-135 mm kısa tele. 50 mm insan gözünün net gördüğü alana yakındır. [O: PB-mercek]
+- Geniş açı derinliği ve kameraya doğru hareketi büyütür, yakındaki yüzü bozar. Tele, mekânı sıkıştırır, arkayı bulanıklaştırır. [O: PB-mercek]
+- Yakın plan için 70-100 mm öneriliyor. [O: PB-yakın2] Bizim dar odada 45-52 mm kullanıldı ve yüz iyi durdu. [Ç]
+
+### Hareket
+- Kamera hareketi değişimi anlatır: karakter bir şey fark edene kadar sabit, fark edince hareket. Gereksiz hareketten kaçınılırsa aksiyon daha güçlü görünür. [O: PB-açı]
+- Yavaş ve sürekli ilerleyen kamera, konuşmanın olduğu karanlık odada ilgiyi canlı tutar (The Irishman). [O: PB-irishman]
+- Aşırı el kamerası, özellikle önemli yüz anında ve geniş planda dikkati dağıtır. Yalnız sebebi varsa: baskın, panik. [O: PB-sarsıntı]
+- Deneysel bir çalışmada kamera hareketi izleyicinin sahneye katılma hissini etkilemiş, duyguyu her zaman değiştirmemiş. Duyguyu oyunculuk verir, kamera destekler. [Ö]
+
+### Bu bölümün çekim planı [K]
+| Plan | Kamera | Neden |
+|---|---|---|
+| Dolap | Dolabın içinden, raf ve cam önde | Çerçeve içinde çerçeve, adam eşyaların arkasında yalnız |
+| Sandalye | Alçaktan, mumun gerisinden, geniş | Etrafı boş, sendelemesi okunur |
+| Masa geneli | Kapı eşiğinden sabit (onaylı sahne, korunur) | Küçük adam, büyük karanlık oda |
+| Dilek | 52 mm, çok yavaş yaklaşma | Yakın plan ilk kez burada: açığa vurduğu an |
+| Mum | Önden, yaklaşma sürer (onaylı sahne, korunur) | Umut |
+| Baskın | Kısa, sarsıntılı planlar, hafif eğik | Dünya devrilir. Sarsıntı yalnız burada |
+| Yerde yüz | Yer hizası, uzun mercek, kamera durur | Kargaşadan sonra sessizlik, yakın plan ikinci ve son kez |
+
+## 2. Işık
+- Gece ışığı küçük ve yönlüdür. Karanlık hissini açı verir: ana ışık önden değil, dörtte üç arkadan gelir, önden az dolgu yapılır. [O: gece dersi]
+- Işığın sahnede görünen bir sebebi olmalı: lamba, mum, pencere. [O: gece dersi]
+- Ay ışığını mavi yapmak bir gelenek, gerçek ay ışığı neredeyse nötrdür. [Ö]
+- Karakter ışığını mekân ışığından ayır, renkleri uyumlu kalsın. Tam kameradan ışık verme. [O: Sprite Fright]
+- Sıcak ana ışığa soğuk dolgu, cildi dengeler. Arkadan ince kenar ışığı karakteri fondan ayırır. [O: Sprite Fright]
+- Yüz ortasında çok koyu bölge kalmasın. Yanağa çok zayıf, küçük bir ışık yeter (örnek dosyada 0,1 m, 100 mW). Watt değerleri o sahneye aittir, bizim odaya aynen taşınmaz. [O: Sprite Fright]
+- Köşe karartmak için sonradan karartma yerine ışığın önüne siyah engel konabilir. [O: Sprite Fright]
+- Film için gerçek hacimli ışık çok yavaş, ışık huzmesi taklit edilir. [O: Sprite Fright]
+- Gözyaşı yalnız mumla görünmüyor. Damlanın bir ışığı yansıtması gerekir. Yalnız damlayı ve gözü gören ayrı ışık (light linking) deneniyor, sonucu henüz görülmedi. [Ç]
+
+## 3. Film görüntüsü (son işlem)
+Sıra: mercek bozulması ve renk saçılması, parlama, halation, gren, en son renk. [O: film görüntüsü]
+- **Halation:** parlak yeri ayır, bulanıklaştır, kırmızı-turuncuya boya, "Screen" ile üstüne koy. "Add" parlakları patlatır. Blender'da hazır düğümü yok.
+- **Gren:** görünüm dönüşümünden (AgX) önce, koyu yerde daha çok, her karede yeni desen.
+- **Kare oynaması:** pikselin altında, yalnız hareket halinde fark edilir.
+- Hepsi az kullanılır. Eşikler AgX'e göre ayarlanır, dönüşüm değişirse yeniden ayarlanır.
+- Kaynak sayı vermiyor, değerleri biz deneyerek bulacağız. Kaynağın sahibi ücretli bir eklenti satıyor, eklenti almıyoruz.
+
+## 4. Kurgu ve ses
+- J kesme: yeni planın sesi görüntüden 12-36 kare önce girer. L kesme: eski ses 18-48 kare daha sürer. Hareketin üstünde kes, 2-4 fazla kareyi at. Erime 24-48 kare, 8 kare hata gibi durur. Tek bir rehberin önerisidir. [O: kurgu]
+- Cümlenin bittiği yerde değil, duygunun değiştiği yerde kes. Diyaloğun altında oda sesi hiç kesilmez. [O: kurgu]
+- Her önemli sözden sonra sessiz bir tepki planı bırak. [O: kurgu]
+- Gerilim: arkada bulanık bir şey oynasın, kapının ardından ses gelsin, tehlike geç gösterilsin, yüzün tepkisi gösterilsin. Sessizlik de bir araçtır. [O: PB-gerilim]
+- Baskını önce duyur: merdivende adımlar, kapı altından geçen gölge, sonra kırılma. [K]
+- Ölüm: dış sesler boğulur, kalp öne çıkar, yavaşlar, durur. Bu yöntem Enter the Void çözümlemesinde ve kulak çınlaması üzerine bir çalışmada geçiyor. [Ö]
+
+## 5. Beden hareketi
+- Ağırlığı kalça başlatır, omurga izler, baş en son yerine oturur. [O: beden dersi]
+- **Oturma:** kalça geri gider, dizler bükülür, gövde öne eğilir. Gövde dik kalırsa düşüyor gibi durur. Temas karesi net olsun, kalça havada kalmasın, sandalyeye girmesin. Temasta hafif ezilme, sonra gövde, en son baş. [O: beden dersi]
+- Gerçek kayıt 113_15: gövde yaklaşık 1 saniyede 28 dereceden 74 dereceye eğiliyor, kalça inişi yaklaşık 1,5-2,25. saniyeler arasında, gövde 3. saniyede dikleşiyor. [Ç]
+- **Durma:** ayak basar, sonra beden yavaşlar. Önce bedeni dondurup sonra ayağı koyma. Basan ayak kaymaz. [O: beden dersi]
+- Yük taşıyan el ve ayak kaymaz. Ağır eşya bedenden biraz sonra hareket eder. [O: beden dersi]
+- Sarhoş yürüyüş kaydı 137_16: 3. saniye civarında gövde 41 dereceye kadar öne düşüyor, sonra toparlanıyor, yönü sürekli değişiyor. [Ç]
+
+## 6. Yüz ve duygu
+- Duygu ağızdan ve bedenden önce gözde ve nefeste görünür. Sağ ve sol aynı karede başlamaz. Küçük, büyükten güçlüdür. [K]
+- Göz sıçramaları 1-2 kare. Göz kırpma, sözün durduğu veya duygunun değiştiği yerde. [Ö]
+- Ağlamada önce göz kapağı ve kaşın ağırlığı, gözyaşı ikinci sırada. [Ö]
+- Yüzü bedenden ayrı düşünme, omuz ve göğüs nefesle birlikte oynar. [Ö]
+- Yüz gerçekçileştikçe küçük hatalar daha çok göze batar. [Ö]
+- Ayrıntılı kare kare oyunculuk: `uretim/OYUNCULUK.md`.
+
+## 7. Fizik ve kumaş
+- Hiçbir şey hiçbir şeyin içinden geçmez. Her hareket değişikliğinden sonra `animation-clip-check` skill'i. [K]
+- Her karede eklem açısı insana uygun mu diye bak. Önce kalça ve gövde, sonra titreme ve kayan ayak düzeltilir. [O: reel Dhlk_c-JVGf]
+- Uç pozlarda omuz ve kalça hacmini düzeltici şekillerle koru. [O: reel DgOEe4RoWl8]
+- Yırtık kumaşta kenar iplik iplik saçaklanır. [O: reel DfUewaVvZ2r]
+- Boyna yakın olmayan iç tişört, kol kalkınca kazaktan taşıyordu. Görünmeyen kısmı silindi. [Ç]
+
+## 8. Gerçekçi insan
+- İyi örneklerin çoğu insanı sıfırdan modellemiyor: hazır model, kayıtlı hareket, katmanlı ten, iyi ışık, kısa yakın plan. [O: ilk 10 reel]
+- Humanoit'in ten dokusu düz geliyor, gözenek ve leke bizim malzememizde ekleniyor. [Ç]
+- Gürültü temizleyici az örnekte gözenekleri siliyor. Temizleyicili ve temizleyicisiz kırpmaları karşılaştır. [Ç]
+- Dijital ikiz örneği: 190 fotoğraf, 24.002 çokgen, 103.098 kıl, 52 kontrol, 181 düzeltici. [O: reel Dhnu2VmNYMZ]
+
+## 9. Ücretsiz hareket kaynakları
+**Carnegie Mellon arşivi (BVH, indirince yaklaşık 2,1 GB).** Kopyası: https://github.com/Shriinivas/cmubvh . Dosyadaki şart: araştırma ve ticari projede serbest. Yayında şu teşekkür rica ediliyor: "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217." [O]
+
+| Kayıt | İçerik | Durum |
+|---|---|---|
+| 113_15 | Sandalyeye otur, kalk | Bakıldı, sandalye planı için seçildi |
+| 137_16 | Sarhoş yürüyüş | Bakıldı, sandalye planı için seçildi |
+| 137_13, 137_14, 137_15 | Sarhoş: fincan, yerden alma, bekleme | Bakıldı |
+| 114_05 | Sandalyede oturma, bacak hareketleri | Bakıldı |
+| 114_16 | Sandalye değil, yere oturuyor | Sandalyeye uymaz |
+| 91_13, 91_14, 82_10 | Üzgün ve çökkün yürüyüş | Yalnız dizinde görüldü |
+
+Okuyucu: `uretim/kod/cmu/bvh.py`. İlk kare duruş karesi, atlanır.
+
+**Yapay zekâ ile hareket**
+- RGB MoCap (telefon videosundan hareket): yapımcısı, içindeki modellerden ticari kullanıma serbest olanın yalnız NVIDIA GEM-X olduğunu yazıyor. Denemedik. [O]
+- NVIDIA MotionBricks (pozlar arasını doldurur): model ticari kullanıma açık, örnek hareketleri yalnız değerlendirme için. Denemedik. [O]
+
+## 10. Araçlar
+- Blender Cycles ana motor. Unreal ve Unity bu aşamada gerekmiyor, C++ da. [K]
+- Efektler: `efektler.md`. Kıvılcım ve pencere parıltısı three.quarks ve postprocessing, alev ve duman Blender. [K]
+- Physical Volume Generator ve Ucupaint ücretsiz diye tanıtılıyor, denenmedi. Divine Cut büyük ihtimalle ücretli, bakılmadı. [Ö]
+- Çizim ücretsiz Colab ekran kartında. Aynı anda ikiden çok büyük iş hepsini yavaşlatıyor, 2 işlemcisi var. [Ç]
+- Colab'dan indirilen eski resim yeni sanılmasın: dosya saatine bak. [Ç]
+
+## 11. Değişmez kurallar
+1. Onaylanmış sahne korunur, yeniden yapılmaz.
+2. Para harcanmaz. İzin reddedilirse arkasından dolaşılmaz, bildirilir.
+3. Epic (MetaHuman) karakter verisi, referans fotoğraflar, ticari şarkı ve ses kayıtları bu depoya konmaz. Depo herkese açık.
+4. Ajan boş beklemez, sıra bekleyerek token harcamaz.
+5. Bakılmayan şeye "baktım", ölçülmeyen şeye "ölçtüm" denmez. Bilinmiyorsa "bilmiyorum" yazılır.
+
+## Kaynaklar
+| Kısa ad | Adres |
+|---|---|
+| PB-açı | https://www.premiumbeat.com/blog/unique-camera-angles/ |
+| PB-kahraman | https://www.premiumbeat.com/blog/how-filmmakers-frame-heroes-villains/ |
+| PB-yakın1 | https://www.premiumbeat.com/blog/cinematography-guide-filming-close-up/ |
+| PB-yakın2 | https://www.premiumbeat.com/blog/when-use-close-up-shot/ |
+| PB-yakın3 | https://www.premiumbeat.com/blog/up-close-with-the-close-up/ |
+| PB-mercek | https://www.premiumbeat.com/blog/various-focal-lengths-for-images/ |
+| PB-eğik | https://www.premiumbeat.com/blog/using-dutch-angles-and-tilted-framing/ |
+| PB-irishman | https://www.premiumbeat.com/blog/camera-movement-in-the-irishman/ |
+| PB-sarsıntı | https://www.premiumbeat.com/blog/excessive-handheld-ruins-a-shot/ |
+| PB-gerilim | https://www.premiumbeat.com/blog/build-tension-in-a-scene/ |
+| gece dersi | https://indiecinemaacademy.com/academy/inside-at-night-three-lighting-strategies-cinematic-lighting-lesson-11/ (yalnız ücretsiz bölüm, üç stratejinin kendisi üyelere açık) |
+| Sprite Fright | https://studio.blender.org/blog/Sprite-Fright-Master-Class-Lighting-Rendering/ |
+| film görüntüsü | https://www.strayspark.studio/blog/blender-film-look-halation-grain-gate-weave |
+| kurgu | https://www.screenweaver.ai/blog/j-cut-l-cut-match-on-action-editing-guide |
+| beden dersi | https://cursa.app/en/page/character-animation-starter-kit-body-mechanics-mini-shots-lift-push-sit-and-stop |
+| RGB MoCap | https://github.com/toyxyz/toyxyz_RGBMocap/issues/73 |
+| MotionBricks | https://huggingface.co/nvidia/MotionBricks |
+
+Açılmayanlar: animationmentor.com ve mocaponline.com otomatik okumayı reddetti (403). YouTube buradan açılmıyor. Bunların içeriği bu rehberde yok.
