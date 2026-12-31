@@ -1,3 +1,18 @@
+# Açılış, güncel süreler (24 kare/sn)
+| Bölüm | Kare | Başlangıç |
+|---|---|---|
+| Dolap (iki kamera, 120. karede geçiş) | 234 | 0,00 sn |
+| Sandalye (üç kamera: 1, 119, 257) | 340 | 9,75 sn |
+| Onaylı geniş plan (1-84) | 84 | 23,92 sn |
+| Dilek, yakın plan | 216 | 27,42 sn |
+| Onaylı mum planı (118-240) | 123 | 36,42 sn |
+| Baskın | 240 | 41,54 sn |
+| Beyaz ışık geçişi | 288 (12 sn) | 51,54 sn |
+
+Şarkı 0,50. saniyede başlar, son söz 19,40'ta biter, fon şarkısının ilk sözü 21,40'ta girer. Ses listesi: `kod/ses/liste.txt`.
+
+Aşağısı eski taslak, süreler artık yukarıdaki gibidir.
+
 # Opening, sound timing (24 fps; lengths still provisional)
 1. Cupboard, about 5-6 s: door creaks open, glasses clink, he takes one glass; hums lines 1-2.
 2. Chair, about 6-7 s: unsteady socks on wood, chair dragged, lines 3-4, then heavy sigh and he drops onto the chair; glass set down on the table = first frame of the approved scene (KORUNAN).

@@ -2,13 +2,17 @@
 import numpy as np, pickle, importlib
 import poz, yuz; importlib.reload(yuz)
 from yuz import *
-FR=np.arange(1,157); GL0=np.array([-.20,-.40,.74])
+FR=np.arange(1,235); GL0=np.array([-.20,-.40,.74])
 import json; sys.path[:0]=[S+'/s1/acilis']; from konus import konus; SOZ=json.load(open(S+'/s1/acilis/sozler1.json'))
 SHELF=np.array([1.745,-1.13,1.335]); CHEST=np.array([1.42,-1.02,1.17]); CUP=np.array([1.98,-1.20,1.60]); FAR=np.array([1.9,-.95,1.05])
 T=Track(); T.set('eyeBlinkLeft',.05).set('eyeBlinkRight',.10).set('Gozbebegi',.35).set('Islak',.40).set('bas_egim',6.).set('bas_don',0.).set('bas_yat',-4.)
 sway=lambda f:2.1*np.sin(f/74*6.283+.4)+.9*np.sin(f/43*6.283+2.1); swfb=lambda f:1.5*np.sin(f/88*6.283+1.)+.6*np.sin(f/51*6.283)
 T.layer('govde_yan',sway).layer('govde_on',swfb).layer('bas_yat',lambda f:-.7*sway(f-5)).layer('bas_egim',lambda f:-.5*swfb(f-6)).layer('bas_don',lambda f:1.5*np.sin(f/71*6.283+.9))
-konus(T,SOZ['bir'],g=.90)
+T2=Track(); konus(T2,SOZ['bir'],g=.90,off=.5)      # speech and song beats run on film time, the rest on the old 156-frame time
+lr(T2,'mouthSmile',93,101,.20,.13); lr(T2,'mouthSmile',114,130,0.,0.); lr(T2,'cheekSquint',94,102,.16,.12); lr(T2,'cheekSquint',114,128,0.,0.); T2.to('jawOpen',93,97,.07).to('jawOpen',101,106,.03).to('jawOpen',107,111,.06).to('jawOpen',118,127,0.)
+T2.to('Nefes',92,97,-.35).to('Nefes',98,103,-.15).to('Nefes',104,109,-.6).to('Nefes',114,128,.35).to('Nefes',134,215,0.); T2.to('bas_egim',94,102,4.).to('bas_egim',112,130,0.); T2.to('omuz_sol',93,97,1.2).to('omuz_sol',98,103,.2).to('omuz_sol',104,108,1.).to('omuz_sol',112,122,0.); T2.to('omuz_sag',94,98,1.).to('omuz_sag',99,104,.2).to('omuz_sag',105,109,.9).to('omuz_sag',113,123,0.)
+T2.to('Nefes',222,224.5,.9).to('Nefes',226,233,0.); T2.to('omuz_sol',222,224.5,3.4).to('omuz_sol',226,232,0.); T2.to('omuz_sag',222.4,225,3.).to('omuz_sag',226.4,232,0.); T2.to('bas_egim',222.6,225,-3.4).to('bas_egim',227,234,1.); T2.to('jawOpen',222,224,.10).to('jawOpen',225,229,0.); T2.to('eyeBlinkLeft',223,225,.7).to('eyeBlinkLeft',228,234,0.); T2.to('eyeBlinkRight',223.4,225.6,.7).to('eyeBlinkRight',228,234,0.)
+WP=np.array([(1,1),(16,22),(92,84),(129,96),(216,151),(234,156)],float); wz=lambda f:float(np.interp(f,WP[:,0],WP[:,1]))
 kirp(T,16,.7,.20); kirp(T,58,1.,.22); kirp(T,103,.4,.20); kirp(T,137,1.,.24)
 T.to('browInnerUp',30,50,.30).to('browInnerUp',84,104,.62); lr(T,'mouthSmile',34,48,.16,.09); lr(T,'mouthSmile',80,96,.0,.0); lr(T,'mouthFrown',96,118,.18,.24); lr(T,'browDown',96,116,.14,.08); T.to('Islak',90,140,1.)
 T.to('bas_egim',28,44,1.).to('bas_egim',84,104,20.).to('bas_egim',128,150,25.).to('bas_don',84,104,-7.).to('bas_yat',84,110,5.); T.to('Nefes',118,130,.95).to('Nefes',133,154,-.3); T.to('omuz_sol',118,130,2.6).to('omuz_sol',133,154,-1.4).to('omuz_sag',119,131,2.2).to('omuz_sag',134,155,-1.2); yutkun(T,114)
@@ -54,11 +58,11 @@ def slerpR(A,B,t):
     q=Matrix(A.tolist()).to_quaternion().slerp(Matrix(B.tolist()).to_quaternion(),float(t)); return np.array(q.to_matrix())
 YAW=90.; BASE=np.array([1.13,-1.02]); W0=rw-GL0
 FL_=[k for k in B0 if k.startswith('RightHand') and k!='RightHand']; FLl=[k for k in B0 if k.startswith('LeftHand') and k!='LeftHand']; RC=[]
-for f in FR:
-    g=lambda c:T.at(c,f); RY=r_(Z_,YAW)
+for F_ in FR:
+    f=wz(F_); g=lambda c:T.at(c,f)+T2.at(c,F_); RY=r_(Z_,YAW)
     for k in P.R: P.R[k]=np.eye(3)
     for k in FL_+FLl: P.R[k]=B0[k].copy()
-    sx,sy=.020*np.sin(f/74*6.283+.2),.013*np.sin(f/88*6.283+.8); lean=g('govde_on'); side=g('govde_yan')
+    sx,sy=.030*np.sin(F_/74*6.283+.2),.017*np.sin(F_/88*6.283+.8); lean=g('govde_on'); side=g('govde_yan')
     H0=poz.H[poz.I['Hips']]; pel=np.array([BASE[0]+sy+.0035*lean,BASE[1]+sx,H0[2]-.018-.004*abs(np.sin(f/74*6.283))]); P.loc=pel-H0
     P.setglobal('Hips',RY@r_(Y_,-.35*side)@r_(X_,2.+.2*lean)); P.R['Spine']=r_(Y_,.35*side)@r_(X_,1.+.45*lean); P.R['Spine1']=r_(Y_,.3*side)@r_(X_,3.+.35*lean); P.R['Spine2']=r_(X_,3.)
     P.R['LeftShoulder']=r_(Y_,-g('omuz_sol')+2.); re=float(ez(np.clip((f-30)/24,0,1))*(1-ez(np.clip((f-70)/24,0,1)))); P.R['RightShoulder']=r_(Z_,10*re)@r_(Y_,g('omuz_sag')-2.-3*re)
@@ -83,11 +87,11 @@ for f in FR:
     D_h=P.fk(); H_=D_h[poz.I['Head']]; Ri=H_[:3,:3].T; tg=gaze(f); s_=sac(f); dirs={}
     for s in ('Left','Right'):
         c=(H_@np.r_[eyC[s],1])[:3]; d=Ri@(tg-c); d/=np.linalg.norm(d); dirs[s]=r_(Z_,float(s_[0]))@r_(X_,float(s_[1]))@d
-    k=bakis_anahtar(dirs,eyA,FULL); q_=np.clip((max(T.at('eyeBlinkLeft',f),T.at('eyeBlinkRight',f))-.35)/.6,0,1)
+    k=bakis_anahtar(dirs,eyA,FULL); q_=np.clip((max(g('eyeBlinkLeft'),g('eyeBlinkRight'))-.35)/.6,0,1)
     for q in k: k[q]*=1-(.65 if 'Down' in q else .3)*q_
     look.append(k)
     for b,m in poz.basis(P).items(): BAS.setdefault(b,[]).append(np.array(m))
-    if f in (1,40,52,80,120,156): print('F',f,'leg',np.round(lg,3),'reach',round(RC[-1],2),'eye',(H_@np.r_[eyC['Left'],1])[:3].round(2),'glass',gp.round(3)); np.save(D+f'_v{f}.npy',P.skin(None,D_h).astype(np.float32))
+    if F_ in (1,40,55,90,150,234): print('F',F_,'leg',np.round(lg,3),'reach',round(RC[-1],2),'eye',(H_@np.r_[eyC['Left'],1])[:3].round(2),'glass',gp.round(3)); np.save(D+f'_v{F_}.npy',P.skin(None,D_h).astype(np.float32))
 print('REACH max',max(RC))
 # ---- write
 for b,L in BAS.items():
@@ -105,7 +109,7 @@ k=o.shape_key_add(name='Yutkunma',from_mix=False); d=q.copy(); d[:,1]-=.0030*G(1
 for s,n in (('Left','Goz_sol'),('Right','Goz_sag')):
     o=bpy.data.objects[n]; me=o.data; q=np.empty(len(me.vertices)*3); me.vertices.foreach_get('co',q); q=q.reshape(-1,3); r=q[770:]-eyC[s]; a=eyA[s]; ra=r-(r@a)[:,None]*a; R_=np.linalg.norm(ra,axis=1); ro,ri=R_.max(),R_[72:144].min(); w=np.clip((ro-R_)/(ro-ri),0,1.02); d=q.copy(); d[770:]+=ra*(w*.38)[:,None]
     k=o.shape_key_add(name='Gozbebegi',from_mix=False); k.data.foreach_set('co',d.astype(np.float32).ravel())
-ms=[o for o in bpy.data.objects if o.type=='MESH' and o.data.shape_keys]; vals={c:np.array([T.at(c,f) for f in FR]) for c in T.channels()}
+ms=[o for o in bpy.data.objects if o.type=='MESH' and o.data.shape_keys]; vals={c:np.array([T.at(c,wz(f))+T2.at(c,f) for f in FR]) for c in T.channels()|T2.channels()}
 for c in vals:
     if c not in ('Gozbebegi','Nefes','Yutkunma') and c[:4] not in ('bas_','govd','omuz'): vals[c]=np.clip(vals[c],0,1)
 for c in look[0]: vals[c]=np.array([l[c] for l in look])

@@ -27,6 +27,6 @@ bpy.ops.outliner.orphans_purge(do_recursive=True); bpy.ops.file.pack_all()
 for o in C.objects:
     for m_ in o.modifiers:
         if m_.type=='SUBSURF': m_.use_limit_surface=False; m_.quality=1      # the limit-surface tables cost 4 GB on triangle meshes
-sc=bpy.context.scene; sc.frame_start=1; sc.frame_end=156; sc.render.fps=24
+sc=bpy.context.scene; sc.frame_start=1; sc.frame_end=234; sc.render.fps=24
 print([(i.name,i.size[:],i.users) for i in bpy.data.images])
 bpy.ops.wm.save_as_mainfile(filepath=D+'gokturk.blend',compress=False); print('SAVED')

@@ -57,7 +57,7 @@ Bu dosyayı sahne üzerinde çalışan herkes (alt ajanlar dahil) işe başlamad
 - Yüz ortasında çok koyu bölge kalmasın. Yanağa çok zayıf, küçük bir ışık yeter (örnek dosyada 0,1 m, 100 mW). Watt değerleri o sahneye aittir, bizim odaya aynen taşınmaz. [O: Sprite Fright]
 - Köşe karartmak için sonradan karartma yerine ışığın önüne siyah engel konabilir. [O: Sprite Fright]
 - Film için gerçek hacimli ışık çok yavaş, ışık huzmesi taklit edilir. [O: Sprite Fright]
-- Gözyaşı yalnız mumla görünmüyor. Damlanın bir ışığı yansıtması gerekir. Yalnız damlayı ve gözü gören ayrı ışık (light linking) deneniyor, sonucu henüz görülmedi. [Ç]
+- Gözyaşı yalnız mumla görünmedi. Yalnız damlayı ve gözü gören iki küçük ışık (light linking) ve su kırılmalı malzeme (IOR 1,336) eklenince damla ve izi göründü. [Ç]
 
 ## 3. Film görüntüsü (son işlem)
 Sıra: mercek bozulması ve renk saçılması, parlama, halation, gren, en son renk. [O: film görüntüsü]
@@ -73,6 +73,7 @@ Sıra: mercek bozulması ve renk saçılması, parlama, halation, gren, en son r
 - Her önemli sözden sonra sessiz bir tepki planı bırak. [O: kurgu]
 - Gerilim: arkada bulanık bir şey oynasın, kapının ardından ses gelsin, tehlike geç gösterilsin, yüzün tepkisi gösterilsin. Sessizlik de bir araçtır. [O: PB-gerilim]
 - Baskını önce duyur: merdivende adımlar, kapı altından geçen gölge, sonra kırılma. [K]
+- Yapay sesi melodiye uydururken heceyi en fazla yaklaşık 1,3 kat uzat. 3,3-3,5 kat uzatılan hecelerde yapımcı titreme duydu, ölçümler bunu göstermedi. Son sözü kulak söyler. [Ç]
 - Ölüm: dış sesler boğulur, kalp öne çıkar, yavaşlar, durur. Bu yöntem Enter the Void çözümlemesinde ve kulak çınlaması üzerine bir çalışmada geçiyor. [Ö]
 
 ## 5. Beden hareketi
@@ -127,6 +128,10 @@ Okuyucu: `uretim/kod/cmu/bvh.py`. İlk kare duruş karesi, atlanır.
 - Efektler: `efektler.md`. Kıvılcım ve pencere parıltısı three.quarks ve postprocessing, alev ve duman Blender. [K]
 - Physical Volume Generator ve Ucupaint ücretsiz diye tanıtılıyor, denenmedi. Divine Cut büyük ihtimalle ücretli, bakılmadı. [Ö]
 - Çizim ücretsiz Colab ekran kartında. Aynı anda ikiden çok büyük iş hepsini yavaşlatıyor, 2 işlemcisi var. [Ç]
+- Karakter ve sahne kurulumu Colab'da değil yerelde yapılır: aynı kurulum yerelde 35 saniye, meşgul Colab'da yaklaşık 160 saniye sürdü. Colab yalnız çizer. [Ç]
+- Colab'ın 12 GB belleği var. Birkaç Blender birlikte açılınca iş 137 koduyla öldürüldü. [Ç]
+- 960x480, 64 örnekle yakın plan karesi hareket bulanıklığıyla 24-33, bulanıklıksız ve görünmeyen eşyalar gizliyken yaklaşık 9-13 saniye sürdü. Yavaş planda bulanıklık kapatılır, hızlı planda (baskın) açık kalır. [Ç]
+- Eşya gizlerken ada güvenme: "Tisort.001" çamaşır değil Göktürk'ün tişörtüydü, yakası kayboldu. Gizledikten sonra bir kareyi öncekiyle karşılaştır. [Ç]
 - Colab'dan indirilen eski resim yeni sanılmasın: dosya saatine bak. [Ç]
 
 ## 11. Değişmez kurallar

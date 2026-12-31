@@ -1,0 +1,141 @@
+# DRAFT cue list, episode 1 scene 1. Sources: acilis/SES.md, baskin/SES.md, gecis/SES.md. Lengths are provisional: change the !bolum lines.
+# A cupboard, B chair, G approved wide shot (frames 1-84), Y close-up 9.0 s, K approved wish and blow (frames 118-240), R raid, T transition
+!bolum A 0
+!bolum B 9.7500
+!bolum G 23.9167
+!bolum Y 27.4167
+!bolum K 36.4167 118
+!bolum R 41.5417
+!bolum T 51.5417
+!sure T+12.0
+!yer agiz 0,-0.12,1.20
+!yer dolap -1.5,0.9,1.35
+!yer masa 0.05,-0.62,0.76
+!yer sandalye 0,0.05,0.35
+!yer kapi -1.2,-2.55,1.1
+!yer merdiven -1.6,-2.58,0.3
+!yer polis1 -0.75,-2.0,1.65
+!yer polis2 -1.2,-2.4,1.65
+!yer zemin 0.3,-0.7,0.08
+!dinleyici A -0.2,-1.2,1.35
+!dinleyici G -1.05,-2.40,1.38
+!dinleyici Y 0.03,-1.32,1.10
+!dinleyici R -0.6,-1.4,1.3
+!dinleyici R101 0.5,-1.3,0.25
+!kis muzik 3   # 3 dB down under any voice; so the +6.5 of the raid is +3.5 under the shouts
+!seviye muzik 0 0 K219 0 K224 6.5 R44 6.5 R58 4 R100 1 R131 -4 R170 -18 R196 -45 R200 -90
+!seviye ortam 0 0 R45 0 R100 -3 R206 -6 T20 -6 T28 -90
+!bogma 0 20000 R50 20000 R66 7000 R101 3200 R131 1100 R158 600 R206 420 T28 330
+# room tone, never stops until his eye goes dark (T20-T28)
+0 | efekt/yagmur.wav | genis | -36 | dongu=54 fi=.6
+0 | ../ses/stems/1b_sehir_buzdolabi.wav | genis | -44 | dongu=54 kanal=ortam fi=.6
+0 | ../ses/stems/1c_saat.wav | genis | -47 | dongu=54 kanal=ortam
+# humming; the lips are animated for a start at 0.50 s; last sung word ends at 19.40 s
+0.50 | sarki_B3.wav | agiz | -13.5 | wet=.7
+# A cupboard (234 frames): the door already stands open; fingers close on the glass at frame 53, it leaves the shelf at 70
+2.20 | efekt/bardak_al.wav | dolap | -27 |
+# B chair (340 frames): each footstep on the frame the foot lands
+10.30 | efekt/corap_1.wav | 0.93,-0.72,0.05 | -35 |
+10.85 | efekt/corap_2.wav | 1.1,-0.45,0.05 | -34 |
+11.39 | efekt/corap_3.wav | 0.86,-0.1,0.05 | -29 |
+11.76 | efekt/corap_5.wav | 1.0,0.2,0.05 | -30 |
+12.55 | efekt/corap_4.wav | 0.7,0.5,0.05 | -34 |
+13.10 | efekt/corap_1.wav | 0.5,0.8,0.05 | -34 |
+13.64 | efekt/corap_2.wav | 0.24,0.66,0.05 | -35 |
+14.18 | efekt/corap_3.wav | -0.1,0.68,0.05 | -35 |
+14.64 | efekt/corap_5.wav | 0.13,0.62,0.05 | -37 |
+19.97 | efekt/corap_4.wav | -0.15,0.84,0.05 | -36 |
+20.39 | efekt/corap_1.wav | 0.15,0.8,0.05 | -36 |
+19.62 | efekt/sandalye_cek.wav | sandalye | -24 | out=0.95 fo=.15
+20.67 | efekt/kumas.wav | agiz | -33 | out=1.2 fo=.4
+21.75 | efekt/oturus_gicirti.wav | sandalye | -22 |
+# G approved wide shot: glass down on frame 1; small sounds of the approved clip
+G1 | el/bardak.mp3 | masa | -24 | out=1.0 fo=.2
+G1 | ../ses/stems/3a_foley.wav | genis | -31 | out=3.5 fo=.1
+# background song: the word (0.91 s of the excerpt) falls 2.00 s after his last sung word
+@sarkili 21.29 | muzik/sarki_dongu.wav | genis | -28 | dongu=31 fi=.03
+@ozgun 21.40 | muzik/ozgun_dongu.wav | genis | -29 | dongu=31 fi=.03
+# Y close-up, same places as acilis/sozler.json and sozler_yeni.json
+Y+-0.05 | konusma/ic_cekis_derin.wav | agiz | -22.5 |
+Y+1.26 | konusma/otuz.wav | agiz | -15.5 | wet=.7
+Y+2.55 | konusma/aci_gulus.wav | agiz | -21.5 |
+Y+4.80 | konusma/hayatim_duzene.wav | agiz | -15.5 | wet=.7
+Y+7.27 | konusma/titrek_nefes.wav | agiz | -28.5 | in=.1 out=.75 fi=.15 fo=.2
+Y+7.92 | konusma/ne_olur.wav | agiz | -16 | wet=.7
+# K wish and blow; the raid is heard before it is seen (frames 184-213), then a hole of six frames
+K118 | ../ses/stems/3a_foley.wav | genis | -33 | in=4.875 out=9.0 fo=.05
+K172 | efekt/nefes_al.wav | agiz | -26 | out=.62 fo=.1
+K188 | efekt/ufle.wav | agiz | -23 | out=.42 fo=.1
+K184 | efekt/bot_kosu.wav | merdiven | -27 | out=.95 lp=900 fo=.1 wet=1.5
+K203 | efekt/kumas.wav | merdiven | -35 | in=.3 out=.75 lp=2500 fi=.05 fo=.1
+K220 | efekt/kapi_kirilma.wav | kapi | -11.5 |
+K224 | konusma/korku_irkilme.wav | agiz | -21 |
+# R raid
+R1 | efekt/bot_kosu.wav | -0.9,-2.2,0.08 | -24 | out=1.85 fo=.1
+R2 | efekt/bot_kosu.wav | -1.3,-2.45,0.08 | -29 | in=.12 hiz=.94 out=1.9 fo=.2
+R1 | efekt/techizat.wav | polis1 | -31 | out=1.9 fo=.3
+R8 | konusma/polis_1_polis_yat_yere_kar_maskesi.wav | polis1 | -13 |
+R9 | konusma/korku_nefes_hizli.wav | agiz | -24 |
+R24 | efekt/sandalye_cek.wav | sandalye | -24 | in=.4 out=.8 fo=.1
+R36 | konusma/polis_argun_ellerini.wav | polis2 | -14.5 | lp=5000
+R57 | konusma/kriz_1_inilti.wav | agiz | -15.5 | wet=.6
+R65 | efekt/govde_dusus.wav | agiz | -25 | hiz=1.7 out=.3 fo=.1
+R66 | efekt/orgu_gerilme.wav | agiz | -27 | out=.45 fo=.1
+R76 | efekt/bardak_al.wav | masa | -23 |
+R79 | efekt/bardak_yuvarlanma.wav | masa | -27 | hp=250
+R87 | efekt/govde_dusus.wav | sandalye | -19 | hiz=1.45
+R101 | efekt/kumas.wav | zemin | -31 | in=.3 out=.8 fo=.1
+R107 | efekt/govde_dusus.wav | zemin | -14 |
+R107 | konusma/kriz_3_nefes_yok.wav | zemin | -23 |
+R110 | efekt/cam_kirilma.wav | 0.7,-0.9,0.05 | -19 |
+R111 | efekt/techizat.wav | 0.0,-0.9,0.5 | -24 | in=1.0 out=1.8 fo=.2
+R119 | konusma/titrek_nefes.wav | zemin | -26 | out=.6 fo=.1 kanal=ustte lp=3500
+R131 | efekt/kelepce_uzun.wav | 0.1,-0.7,0.3 | -31 | out=.5 fo=.1 kanal=ustte lp=5000
+R146 | efekt/kelepce_kapan.wav | 0.1,-0.7,0.3 | -21 | kanal=ustte lp=7000
+# heart: torn, one beat missing at R150, slower, last at R206
+R58 | efekt/kalp_1.wav | kafa | -30 | out=.6 fo=.1
+R68 | efekt/kalp_2.wav | kafa | -29 | out=.55 fo=.1
+R77 | efekt/kalp_1.wav | kafa | -28 | out=.6 fo=.1
+R88 | efekt/kalp_2.wav | kafa | -28 | out=.6 fo=.1
+R97 | efekt/kalp_1.wav | kafa | -25 | out=.6 fo=.1
+R108 | efekt/kalp_1.wav | kafa | -25 | out=.6 fo=.1
+R117 | efekt/kalp_2.wav | kafa | -24 | out=.6 fo=.1
+R129 | efekt/kalp_1.wav | kafa | -23 | out=.6 fo=.1
+R139 | efekt/kalp_1.wav | kafa | -23 |
+R161 | efekt/kalp_2.wav | kafa | -22 |
+R173 | efekt/kalp_1.wav | kafa | -23 |
+R188 | efekt/kalp_1.wav | kafa | -24 | out=.33 fo=.1
+R197 | efekt/kalp_2.wav | kafa | -25 | out=.33 fo=.1
+R206 | efekt/son_kalp.wav | kafa | -25 |
+R131 | efekt/cinlama.wav | genis | -47 | out=5.4 fo=1.2 kanal=ustte
+R159 | konusma/kriz_2_bogulma.wav | kafa | -25 | out=.5 fo=.1 kanal=ustte lp=2500
+R159 | efekt/oturus_gicirti.wav | zemin | -30 | in=1.1 out=1.6 fo=.1
+R169 | konusma/kriz_4_tikanma.wav | kafa | -28 | in=.95 out=1.35 fi=.05 fo=.1 kanal=ustte lp=3000
+R178 | konusma/kriz_5_kucuk.wav | kafa | -31 | out=.4 fo=.15 kanal=ustte lp=3000
+R200 | konusma/son_nefes.wav | kafa | -29 | fo=.3 kanal=ustte lp=3500
+R212 | efekt/telsiz_kisa.wav | polis1 | -33 | kanal=ustte lp=1500
+R224 | konusma/polis_efe_amirim.wav | polis1 | -27 | kanal=ustte lp=1600
+T4 | konusma/polis_efe_nabiz_yok.wav | polis1 | -26 | kanal=ustte lp=1600 fo=.2
+# T transition: nothing here is muffled
+T28 | efekt/ruzgar_bozkir.wav | genis | -34 | in=1.0 out=1.6 lp=350 fi=.3 fo=.15 kanal=ustte
+T47 | efekt/kalp_2.wav | kafa | -18 | hiz=1.05
+T50 | efekt/cam_ton.wav | genis | -38 | kanal=ustte
+T70 | efekt/ilk_kivilcim.wav | kafa | -30 | pan=.1 kanal=ustte
+T74 | efekt/kivilcim_canlar.wav | genis | -30 | in=2.2 out=5.4 fi=.2 fo=.04 kanal=ustte
+T78 | efekt/iplik_sarilma.wav | genis | -26 | kanal=ustte
+T99 | efekt/kor_1.wav | kafa | -29 | pan=.5 kanal=ustte
+T106 | efekt/kor_2.wav | kafa | -29 | pan=.35 kanal=ustte
+T112 | efekt/kor_3.wav | kafa | -28 | pan=.2 kanal=ustte
+T119 | efekt/kor_4.wav | kafa | -28 | pan=0 kanal=ustte
+T125 | efekt/kor_1.wav | kafa | -28 | pan=-.2 kanal=ustte
+T134 | efekt/kut_1.wav | genis | -23 | fo=.1 out=.9 kanal=ustte
+T137 | efekt/kut_2.wav | genis | -22 | fo=.1 out=.8 kanal=ustte
+T140 | efekt/kut_3.wav | genis | -21 | fo=.15 out=.7 kanal=ustte
+T152 | efekt/gozyasi_tini.wav | kafa | -38 | out=.6 fo=.1 kanal=ustte
+T161 | efekt/ice_cekilme.wav | genis | -17 | in=3.42 out=3.965 fi=.25 fo=.004 kanal=ustte
+T175 | efekt/beyaz_patlama.wav | genis | -12 | kanal=ustte fo=2.5
+T176 | efekt/sok_halkasi.wav | genis | -17 | kanal=ustte
+T183 | efekt/cinlama.wav | genis | -36 | in=1.5 out=4.0 fi=.3 fo=1.6 kanal=ustte
+T190 | efekt/ruzgar_bozkir.wav | genis | -28 | dongu=4.08 fi=2 fo=1.5 kanal=ustte
+T222 | efekt/tarla_kusu.wav | genis | -33 | out=2.75 fo=.7 pan=.4 kanal=ustte
+T232 | efekt/su_damlasi.wav | kafa | -36 | pan=-.4 kanal=ustte
