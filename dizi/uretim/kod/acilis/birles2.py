@@ -63,9 +63,14 @@ import numpy as np
 n=lambda s,f:sum(math.sin(f*a+s*b)*k for a,b,k in ((.043,1.7,.6),(.091,2.9,.3),(.21,4.1,.1)))
 # three shots: wide and low past the candle / near, on his face / low from the side, the sit in profile.   name: first, last, position start, end, target start, end, lens, focus point, f-stop
 CEK={'A':(1,118,(-1.25,-1.36,.93),(-1.19,-1.30,.93),(.74,-.16,1.10),(.24,.22,1.12),28,None,4.),
-     'B':(119,256,(.20,-1.00,1.05),(.15,-.80,1.09),(.02,.50,1.31),(.02,.52,1.36),35,None,2.4),
+     'B':(119,256,(.22,-.98,1.13),(.16,-.72,1.20),(.03,.50,1.445),(.02,.50,1.475),42,None,2.4),
      'C':(257,340,(-1.72,-.18,.80),(-1.66,-.16,.76),(.06,.16,.99),(.04,.20,.88),28,None,3.2)}
 ks=O['Gokturk_iskelet']
+# the candle's glow on his face while he leans over the chair: soft, from the candle's side, only on him, only in shot B
+l=bpy.data.lights.new('Mum Yuz','AREA'); l.shape='DISK'; l.size=.22; l.use_temperature=True; l.temperature=2200; o=bpy.data.objects.new('Mum Yuz',l); sc.collection.objects.link(o); o.location=(.10,-.30,1.12); o.rotation_euler=(Vector((.03,.5,1.55))-o.location).to_track_quat('-Z','Y').to_euler(); o.visible_camera=False; o.visible_glossy=True
+gk=bpy.data.collections['GOKTURK']; o.light_linking.receiver_collection=gk
+for f,e in ((1,0.),(118,0.),(119,3.),(256,3.),(257,0.)): l.energy=e*(1+.0*f); l.keyframe_insert('energy',frame=f)
+for f in range(122,256,4): l.energy=3.*(1+.10*n(7,f*2.3)); l.keyframe_insert('energy',frame=f)
 for ad,(f0,f1,a0,a1,h0,h1,ln,_,fs) in CEK.items():
     c.CAMS['O2'+ad]=(a0,h0,ln,(0,.4,1.5),fs); C=c.cam('O2'+ad); C.data.dof.use_dof=True; C.rotation_mode='QUATERNION'; pq=None
     for f in range(f0,f1+1,3):
