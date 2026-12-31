@@ -3,35 +3,39 @@
 Tür: isekai / LitRPG, eski Türk mitolojisi. Bölüm başı 13 dakika, Türkçe diyalog, YouTube.
 
 ## Kahraman
-**Göktürk**, 30 yaşında, yalnız, hayatı dağılmış. Doğum gününde "hayatım düzene girsin" diye dilek tutar, mumu üflediği anda polis baskın yapar, korkudan kalp krizi geçirip ölür. Kendini güçsüz sanır. Güçlenmesi hep çabayla olur ve seyirci bunu adım adım görür.
+**Göktürk**, 30 yaşında, yalnız, her şeyi yarım bırakmış bir adam. Anime kahramanı değil, **gerçek bir insan**: korkar, inkâr eder, merak eder, paniğe kapılır. Kendi dünyasında kimse onu öldürmeye çalışmadı. Saldırıya uğrayınca eline ne geçerse savurur ve kaçar. Cesaret bölümler içinde yavaş yavaş gelir.
 
-## Göktürk'ün üç gücü
-1. **Kut (kendi gücü).** Kimseye ihtiyaç duymadan savaşır: gök mavisi yıldırım, çıplak elle taş kıran darbeler, bir anda mesafe kapatan adım, elinde beliren ışıktan kılıç, mızrak ve yay. Sadece çalışarak artar, seviye tek başına yetmez.
-2. **Canavar terbiyesi.** Canlıların ruhunu görür: korkusunu, acısını, öfkesini. Canavarı köle yapmaz, ruhuna dokunur ve güvenini kazanır.
-3. **Ruh çağırma.** Eski Türklerin koruyucu ruhlarını çağırır, saldırtır ya da güçlerini kuşanır.
+Konuşma tarzı: az, kesik, gündelik. Tehlike anında espri yapmaz, süslü söz söylemez.
 
-Çizim, mühür, uzun büyü sözü yok: elini kaldırdığı an güç çıkar, Orhun harfleri çevresinde kendiliğinden döner.
+## Sınıf: Öğrenci
+Her büyüyü ve her yeteneği öğrenebilir, ama hiçbirini hazır almaz. Diğer sınıflar ilk gün güçle doğar. Bilinen hiçbir Öğrenci 5. seviyeyi geçememiştir. İlk 5 seviyede herkes, kendisi de, sınıfı işe yaramaz sanır.
 
-**Denge kuralı:** Ruhları ve canavarları elinden alınsa da tehlikelidir. Bir sezon ortasında ruhları mühürlenir ve tek başına kazanmak zorunda kalır.
+### Öğrenme kuralı
+1. **Görmek yetmez.** Görmek sadece yeteneğin adını açar: `Ateş görüldü. Kavrama: %0`
+2. **Denemek gerekir.** Yaklaşık **5-10 gerçek deneme = %1**. Bir yetenek 500-1000 denemede tamamlanır. Zor yetenekler daha fazlasını ister.
+3. **Bedeli vardır.** Başarısız deneme de yorar, yakar, kanatır. Aynı hatayı düşünmeden tekrarlamak sayılmaz.
+4. **Eşikler:** %1 ilk belirti, %25 işe yaramaya başlar, %50 dövüşte kullanılır, %100 **ustalık**: yetenek biçim değiştirir. Örnek: Kaçma, Şimşek Adımı olur.
+5. **Birleştirme** sadece %100 olmuş yeteneklerle yapılır: ateş + rüzgâr = alev kasırgası.
 
-## Sınıf evrimi
-Bu dünyada herkes "sınıf doğuştandır, asla değişmez" kuralına inanır. Göktürk'ünki değişir ve bunu saklamak zorundadır.
+Kılıç, büyü, canavar terbiyesi ve ruh çağırma da böyle öğrenilir. Ruhları ve canavarları olmadan da tek başına savaşabilir.
 
-| Seviye | Sınıf | Kendi gücü | Canavar | Ruh |
-|---|---|---|---|---|
-| 1-5 | Çoban | Hemen sönen kıvılcım | Keçiye bile söz geçiremez | Yok |
-| 6-19 | Ruh Avcısı | Yıldırım yumruk | Yaralı bir canavarı sakinleştirir | Dağ keçisi |
-| 20-39 | Kam | Işıktan silahlar, hızlı adım | Küçük bir sürü | Tulpar, Konrul |
-| 40-69 | Alp Kam | Ordulara tek başına karşı durur | Tepegöz, Yelbegen | Ruhları zırh gibi kuşanır |
-| 70-99 | Kağan | Gök gürültüsünü yönetir | Canavar orduları | Balballar, Evren |
-| 100 | Gök Kağan | Gökyüzü ona itaat eder | Hepsi | Bozkurt |
+### Evrim
+| Seviye | Sınıf | Güç |
+|---|---|---|
+| 1-5 | Öğrenci | Sönen kıvılcımlar. 1-2. seviyede bir goblini bile öldüremez |
+| 6-19 | Usta | İlk %100 yetenek. Ateş, rüzgâr, yıldırım tek tek |
+| 20-49 | Bilge | Büyüleri birleştirir, Orhun harfleri çevresinde döner |
+| 50-99 | Alp Bilge | Ruhlar, canavarlar ve birçok büyü aynı anda |
+| 100 | Bilge Kağan | Gökyüzü onun büyüsüdür |
 
-## Paşa (keçi)
-Sıska, huysuz bir keçi. 3. seviyeden sonra Göktürk onu duyabilir, ama keçi sadece hakaret eder. Aslında kağanlığın koruyucu ruhudur: dağ keçisi, Göktürk kağanlarının damgasıydı.
+Büyük sır: önceki Öğrenci, tarihteki Bilge Kağan'dır.
+
+## Goblin
+İlk rakip hep aynı goblindir. Göktürk'ün ayakkabısını alır. 1. karşılaşma kaçış, 2. ve 3. yenilgi, 4. berabere, 5. ilk zafer (3. seviye).
 
 ## Ana çizgi
-Ekranda hep durur: **Dilek: Hayatım düzene girsin. İlerleme: %0.** Ana düşman: yeraltının efendisi Erlik Han.
+**Dilek: Hayatım düzene girsin. İlerleme: %0.**
 
 ## Açık kararlar
-- Polis neden bastı? Öneri: yanlış daire. 1. bölümde açıklanmıyor.
-- Şarkı: Kullanıcı Teoman'ın "bugün benim doğum günüm" şarkısını istedi. İzinsiz kullanım YouTube'da telif sorunu çıkarır. Senaryoda yerine bize ait bir şarkı var.
+- Polis neden bastı? 1. bölümde açıklanmıyor.
+- Şarkı: Kullanıcı Teoman'ın "bugün benim doğum günüm" şarkısını istedi. İzinsiz kullanım telif sorunu çıkarır, senaryoda yerine bize ait bir şarkı var.

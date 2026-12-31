@@ -1,167 +1,166 @@
-# 1. Bölüm: "Mum"
-Süre: 13:00. İlk taslak.
+# 1. Bölüm: "Yarım"
+Süre: 13:00. İkinci taslak.
 
-## 1. Doğum günü (0:00 - 2:15)
-*İç, gece. Küçük, dağınık bir daire. Tek ışık: pastadaki mum. Pencerede yağmur.*
+## 1. Doğum günü (0:00 - 2:00)
+*İç, gece. Küçük daire. Tek ışık pastadaki mum. Camda yağmur.*
 
-Yakın plan: titreyen mum alevi. Alev, yarısı boş bir viski şişesinde yansıyor. Kısık sesle eski bir plak havasında bir şarkı.
+Alev, yarısı boş viski şişesinde titriyor. Fonda hüzünlü bir şarkı.
 
 > ŞARKI (bize ait): *Bir yaş daha düştü omzuma / Kapımı çalan yok bu gece...*
 
-GÖKTÜRK (30), üç günlük sakal, kızarmış gözler. Elinde bardak, şarkıya yarım saniye geriden eşlik ediyor.
+GÖKTÜRK (30), elinde bardak, sarhoş, şarkıya geriden eşlik ediyor. Sesi bir yerde çatlıyor, susuyor. Şarkı onsuz devam ediyor.
 
-**GÖKTÜRK:** *(sarhoş, bağıra çağıra)* Kapımı çalan yooook... bu geceee!
+Odayı onun gözünden görüyoruz: yarım boyanmış duvar, kutusu açılmamış spor aleti, telleri kopuk gitar, yarısı okunmuş kitaplar.
 
-Bardağı karşıdaki boş sandalyeye kaldırıyor.
+**GÖKTÜRK:** Otuz.
 
-**GÖKTÜRK:** Otuz. *(güler)* Otuz oldum lan. Babam otuzunda ev almıştı. Ben... *(etrafa bakar)* ben pasta aldım.
+Telefona bakıyor. Bildirim yok. Ters çeviriyor.
 
-Telefon ekranı: hiç bildirim yok. Ters çeviriyor. Yüzündeki gülümseme yavaşça gidiyor.
+**GÖKTÜRK:** Hayatım bir düzene girsin. *(uzun sessizlik)* Ne olur.
 
-**GÖKTÜRK:** Tamam. Dilek. Dilek tutulur, usul bu.
+Üflüyor. **Karanlık.**
 
-Gözlerini kapatıyor. Uzun sessizlik. Sesi ilk kez ayık.
+## 2. Baskın (2:00 - 2:40)
+**GÜM.** Kapı kırılıyor. Fenerler, bağırış.
 
-**GÖKTÜRK:** Hayatım bir düzene girsin. Başka da bir şey istemem.
+**POLİS:** Yat yere! Yat yere, yatt!
 
-Üflüyor. Mum sönüyor. **Karanlık.**
+Göktürk donuyor. Ellerini kaldırmaya çalışıyor, sol kolu kalkmıyor. Göğsünü tutuyor. Sesler boğuklaşıyor, sadece kalbi kalıyor: hızlı, düzensiz, seyrek. Bardak kırılıyor. Kalp duruyor.
 
-## 2. Baskın (2:15 - 2:55)
-Karanlıkta bir saniye sessizlik. **GÜM!** Kapı kırılıyor. El fenerleri, bağırışlar.
+## 3. Karanlık (2:40 - 3:10)
+Mumun dumanı siyahlıkta süzülüyor, maviye dönüyor. Uzakta bir nefes sesi. Kesme.
 
-**POLİS:** Yat yere! Yat, yat, yat!
+## 4. Uyanış (3:10 - 5:30)
+*Dış, şafak. Islak bozkır, sis.*
 
-**GÖKTÜRK:** Ben... ben sadece pasta...
+Öksürerek uyanıyor. Eli hemen göğsüne gidiyor. Atıyor.
 
-Göğsünü tutuyor. Bardak elinden kayıyor, ağır çekimde düşüyor. Kalp sesi: hızlı, düzensiz, seyrek. Yere yığılırken gözü mumun dumanında.
+**GÖKTÜRK:** Tamam... tamam. Hastane. *(elini çimene sürer)* Hastane değil.
 
-**GÖKTÜRK (iç ses):** Dilek tutalı beş saniye olmadı be.
+Ceplerini yokluyor. Telefon yok. Ayağa kalkıyor, sendeliyor.
 
-Bardak kırılıyor. Kalp sesi duruyor.
+**GÖKTÜRK:** Kimse var mı?.. Memur bey?
 
-## 3. Karanlık (2:55 - 3:40)
-Siyah boşluk. Mumun dumanı gök mavisi bir ışığa dönüşüyor, ışıktan harfler çıkıyor.
+Sessizlik. Sis açılıyor. Gökte **iki ay**. Uzun süre bakıyor. Bir gözünü kapatıyor, sonra diğerini. Hâlâ iki tane.
 
-> **Dilek alındı.**
-> **Hayatım düzene girsin.**
-> **İlerleme: %0**
+**GÖKTÜRK:** Yok. Yok, yok, yok.
 
-**GÖKTÜRK (ses):** Şu an mı? Şu an mı alındı?
+Kendini tokatlıyor. Bir daha. Nefesi daralıyor, dizlerinin üstüne çöküp kusuyor. Uzun bir an sadece nefes sesi.
 
-> **Aktarılıyor.**
+Sonra merak: dev bir taş yazıta yaklaşıyor. Parmağını harflere değdiriyor. Taş soğuk ve gerçek. O an anlıyor.
 
-## 4. Bozkır (3:40 - 5:00)
-*Dış, gün doğumu. Uçsuz bucaksız bozkır, gökte iki ay, uzakta dev taş yazıtlar.*
+**GÖKTÜRK:** *(fısıltı)* Öldüm mü ben?
 
-Göktürk derin bir nefesle doğruluyor. Göğsünü yokluyor. Kalbi atıyor.
+## 5. Goblin (5:30 - 7:15)
+Arkasında çalı hışırtısı. Çocuk boyunda bir karaltı.
 
-**GÖKTÜRK:** Yaşıyorum. *(gökyüzüne bakar)* İki tane ay var. *(durur)* O viski kesin sahteydi.
+**GÖKTÜRK:** Kardeşim? İyi misin sen? Annen baban nerede?
 
-Yürürken dev bir taşın yanından geçiyor. Taştaki harfler o geçerken bir an parlıyor. Göktürk görmüyor, biz görüyoruz.
+Karaltı başını kaldırıyor. Sarı gözler, sivri dişler, elinde paslı bir bıçak. Göktürk kıpırdayamıyor. Beyni gördüğünü almıyor.
 
-At arabasıyla bir kız yaklaşıyor: AYBÜKE (24), şifacı adayı.
+Bıçak kolunu kesiyor. Göktürk koluna bakıyor. Kan. Bağırmıyor bile.
 
-**AYBÜKE:** Törene mi? Geç kalırsan bir yıl daha sınıfsız gezersin.
+**GÖKTÜRK:** Dur. Dur, ne yapıyorsun? Param... param var, al...
 
-**GÖKTÜRK:** Neye geç kalırsam?
+Goblin tekrar atlıyor. Bu kez **bağırıyor**. Yerden bir dal kapıp gözleri kapalı savuruyor: boşa, boşa, omzuna. Dal kırılıyor. Goblin daha da kızıyor.
 
-**AYBÜKE:** *(koklar)* İçmişsin sen.
+Göktürk koşuyor. Düşüyor. Goblin ayağına yapışıyor, ayakkabısı çıkıyor. Tekmeleyip kurtuluyor, tek ayakkabıyla, arkasına bakmadan koşuyor.
 
-**GÖKTÜRK:** Ölmeden önceydi, sayılmaz.
+## 6. Kovuk (7:15 - 8:45)
+*İç, gece. Dar bir kaya kovuğu. Dışarıda yağmur.*
 
-## 5. Şehir (5:00 - 6:00)
-*Kırkkapı şehri: taş surlar, sancaklar, gökte süzülen dev kuşlar.*
+Dizlerini karnına çekmiş, elinde bir taş, girişe bakıyor. Her seste irkiliyor. Kolunu gömleğiyle sarmış. Sessizce ağlıyor.
 
-**AYBÜKE:** Herkese bir sınıf çıkar. Doğuştandır, asla değişmez. Şövalyeysen şövalye ölürsün.
+Önünde mavi bir ışık açılıyor. Korkudan taşı fırlatıyor. Taş ışığın içinden geçiyor.
 
-**GÖKTÜRK:** Ya kötü çıkarsa?
+> **Göktürk. Seviye 1**
+> **Sınıf: Öğrenci**
+> **Dal savurma: 3 deneme. Kavrama: %0**
+> **Kaçma: 1 deneme. Kavrama: %0**
+> **Dilek: Hayatım düzene girsin. İlerleme: %0**
 
-**AYBÜKE:** Kötüsü olmaz. *(düşünür)* Çok kötüsü olur.
+**GÖKTÜRK:** Git. *(gözlerini kapatır)* Git, ne olur.
 
-## 6. Tören (6:00 - 8:45)
-*İç, dev bir salon. Ortada gök mavisi yanan bir taş. Yüzlerce izleyici.*
+Açıyor. Hâlâ orada. Sabaha kadar ikisi karşılıklı bekliyor.
 
-TUNGA (27), pahalı zırhlı, elini taşa koyuyor. Alevler yükseliyor.
+## 7. İnsanlar (8:45 - 10:30)
+*Dış, sabah, orman yolu.*
 
-> **Sınıf: Ejder Şövalyesi**
+Göktürk yalınayak, topallayarak yola çıkıyor. Aynı goblin karşısına çıkıyor, ayağında **onun ayakkabısı**. Göktürk geriye düşüyor.
 
-Salon ayağa kalkıyor. Aybüke'ye **Işık Şifacısı** çıkıyor. Sıra Göktürk'te. Elleri titriyor.
+Bir ateş mermisi goblini savuruyor, goblin kaçıyor. Yolda iki kişi: AYBÜKE (24), genç bir büyücü, ve DORUK (45), yorgun bir avcı.
 
-**GÖKTÜRK (iç ses):** Bir kere. Bir kere de iyi bir şey çıksın.
+**DORUK:** Koca adam. Bir goblinden mi kaçıyorsun?
 
-Taş öyle parlıyor ki herkes gözünü kapatıyor. Salon nefesini tutuyor. Işık **pıt** diye sönüyor.
+Göktürk cevap veremiyor. Elleri titriyor. İnsan gördüğü için gözleri doluyor.
 
-> **Sınıf: Çoban**
-> **Seviye 1**
+**AYBÜKE:** Sınıfın ne?
 
-Sessizlik. Sonra taşın arkasından bir ses: *Meee.* Sıska bir keçi çıkıyor, Göktürk'e bakıyor ve ona tosluyor. Salon gülmekten yıkılıyor.
+**GÖKTÜRK:** ...Öğrenci yazıyordu.
 
-**TUNGA:** Tebrikler! Orduya süt lazımdı.
+Aybüke ile Doruk birbirine bakıyor. Gülmüyorlar. Bu daha kötü.
 
-Göktürk de gülmeye çalışıyor. Gözleri gülmüyor. Mum alevine baktığı andaki yüzünü tekrar görüyoruz.
+**DORUK:** Başın sağ olsun.
 
-**GÖKTÜRK:** *(keçiye, kısık)* Sana da mı kimse gelmedi?
+> **Ateş görüldü. Kavrama: %0**
 
-## 7. Ahır (8:45 - 10:00)
-*İç, gece. Samanlık, tek fener.*
+## 8. Ahır (10:30 - 11:15)
+*İç, gece. Doruk'un ahırı. Tek bir mum.*
 
-Aybüke bir parça ekmek ve battaniye bırakıyor.
+Aybüke sargı ve ekmek bırakıyor.
 
-**AYBÜKE:** Çobanlık da meslek.
+**AYBÜKE:** Her şeyi öğrenebilirsin derler. Ama hiçbir Öğrenci bitirecek kadar yaşamadı.
 
-**GÖKTÜRK:** Beni teselli mi ediyorsun?
+**GÖKTÜRK:** Sen o ateşi nasıl yaptın?
 
-**AYBÜKE:** Keçiyi teselli ediyorum. *(gülümser, çıkar)*
+**AYBÜKE:** Ben yapmadım. Doğduğumda vardı.
 
-**GÖKTÜRK:** Adın Paşa olsun. Birimizin rütbesi olsun bari.
+Çıkıyor. Göktürk muma bakıyor. Aynı alev, başka bir dünya.
 
-Keçi battaniyeyi yiyor. Ekran açılıyor:
+## 9. Denemeler (11:15 - 12:35)
+Elini açıyor, Aybüke'nin hareketini taklit ediyor.
 
-> **Kut: 1**
-> **Dilek ilerlemesi: %0**
+> **1. deneme. Başarısız.**
 
-## 8. İlk çaba (10:00 - 11:15)
-*Dış, gece. İki ay ışığı.*
+İkinci. Üçüncü. Avucu kızarıyor. Dördüncüde burnu kanıyor. Altıncıda parmakları yanıyor, elini suya sokuyor.
 
-Göktürk avucunu uzatıyor. Hiçbir şey yok. Tekrar. Tekrar. Ay gökte ilerliyor, o hâlâ deniyor. Dizlerinin üstünde, ter içinde.
+> **7. deneme. Başarısız. Kavrama: %0**
 
-**GÖKTÜRK:** Otuz yıl... yarım bıraktım her şeyi. *(ayağa kalkar)* Bunu bırakmıyorum.
+Samanın üstüne yığılıyor. Tavana bakıyor. Evindeki yarım duvarı, gitarı, kitapları görüyoruz.
 
-Avucunda **mavi bir kıvılcım**. Bir mum alevi kadar. Yüzü aydınlanıyor, çocuk gibi gülüyor. Kıvılcım sönüyor.
+**GÖKTÜRK:** *(kendine)* Bırakırsın şimdi. Hep bırakırsın.
 
-Uzakta bir uluma.
+Uzun sessizlik. Mum sönmek üzere. Kalkıyor. Yanık elini açıyor.
 
-## 9. Canavar (11:15 - 12:30)
-Karanlıktan at büyüklüğünde, gözleri kor gibi bir gölge kurdu çıkıyor. Paşa'ya yöneliyor. Göktürk'ün kalbi yine o düzensiz ritimle atıyor. Baskın gecesinin fener ışıkları gözünün önünden geçiyor.
+Sekiz. Dokuz. Mum sönüyor. **Karanlık.**
 
-**GÖKTÜRK:** *(titreyerek)* Yok. Korkudan bir kere öldüm ben.
+On.
 
-Keçinin önüne geçiyor. Yumruğunu savuruyor, mavi kıvılcım bir an çakıyor. Canavar onu yere seriyor. Dişler yüzüne iniyor ve **duruyor**.
+Avucunda, bir saniyeliğine, **bir mum alevi kadar ateş**. Yüzü aydınlanıyor. Alev sönüyor.
 
-Göktürk canavarın gözlerinde başka bir şey görüyor: göğsünün içinde zincirlenmiş, acı çeken küçük mavi bir ışık. Elini kaldırıp alnına dokunuyor.
+> **Kavrama: %1**
 
-**GÖKTÜRK:** Sen de korkuyorsun.
+## 10. Final (12:35 - 13:00)
+Karanlıkta nefes sesi. Sonra kısık, inanamayan bir gülüş. Gülüş ağlamaya karışıyor.
 
-Canavar titriyor, geri çekiliyor, karanlığa karışıyor. Boynunda, siyah taştan **birinin taktığı bir tasma** var.
+> **Kalan deneme: 990**
 
-## 10. Final (12:30 - 13:00)
-Göktürk sırtüstü uzanıyor, kan ter içinde, gülerek ağlıyor.
+Göktürk ekrana bakıyor. Sessizlik.
 
-> **Dilek ilerlemesi: %1**
+**GÖKTÜRK:** ...On bir.
 
-Bayılıyor. Paşa yanına geliyor. Keçinin gözleri **gök mavisi** yanıyor, arkasındaki duvarda dev bir dağ keçisinin gölgesi yükseliyor. Ekran titriyor:
+Kesme: şafaktaki dev taş yazıt. Harfler tek tek mavi yanıyor.
 
-> **Sınıf: Çoban**
-> **Hata.**
-> **Hata.**
-
-Kesme: karanlık. Üflenen bir mumun sesi.
+> **Önceki Öğrenci: 1292 yıl önce öldü.**
+> **Adı silinmiş.**
 
 ---
 ## Yapım notu
 | Sahne | Tür | Zorluk |
 |---|---|---|
-| 1, 2, 3 | Tek oda, mum ışığı, karanlık | Düşük, ilk yapılacak yer |
-| 7, 8 | Tek karakter, az ışık | Düşük |
-| 4, 9, 10 | Bozkır, canavar, keçi | Orta / yüksek |
-| 5, 6 | Şehir ve kalabalık salon | Yüksek. Kalabalık karanlıkta silüet olur |
+| 1, 2, 3 | Tek oda, mum ışığı | Düşük, ilk yapılacak yer |
+| 6, 8, 9 | Tek karakter, az ışık | Düşük |
+| 4 | Sisli bozkır, tek karakter | Orta |
+| 5, 7 | Goblin, koşu, ikinci ve üçüncü karakter | Yüksek |
+
+Kalabalık tören ve şehir sahnesi çıkarıldı. Toplam 3 insan ve 1 goblin gerekiyor.
