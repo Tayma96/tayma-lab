@@ -1,5 +1,5 @@
 # 1. Bölüm: "Yarım"
-Süre: 13:00. İkinci taslak.
+Süre: 13:00. Üçüncü taslak. 1. ve 2. sahnede Göktürk 30, 4. sahneden sonra 12 yaşındadır.
 
 ## 1. Doğum günü (0:00 - 2:00)
 *İç, gece. Küçük daire. Tek ışık pastadaki mum. Camda yağmur.*
@@ -33,11 +33,17 @@ Mumun dumanı siyahlıkta süzülüyor, maviye dönüyor. Uzakta bir nefes sesi.
 ## 4. Uyanış (3:10 - 5:30)
 *Dış, şafak. Islak bozkır, sis.*
 
-Öksürerek uyanıyor. Eli hemen göğsüne gidiyor. Atıyor.
+Kocaman bir gömleğin içinde küçük bir çocuk öksürerek uyanıyor. Yüzünü henüz görmüyoruz. Eli göğsüne gidiyor. Kalbi atıyor.
 
-**GÖKTÜRK:** Tamam... tamam. Hastane. *(elini çimene sürer)* Hastane değil.
+**GÖKTÜRK (12):** *(ince bir çocuk sesi)* Tamam... tamam. Hastanedeyim.
 
-Ceplerini yokluyor. Telefon yok. Ayağa kalkıyor, sendeliyor.
+Kendi sesini duyunca susuyor. Boğazını tutuyor. Tekrar deniyor.
+
+**GÖKTÜRK:** Alo? *(daha kalın yapmaya çalışır)* Aloo?
+
+Ellerine bakıyor. Küçük. Gömleğin kolları parmaklarının ucundan sarkıyor.
+
+Ceplerini yokluyor. Telefon yok. Ayağa kalkıyor, pantolonuna basıp düşüyor. Paçalarını kıvırıyor. Ayakkabıları ayağında yüzüyor.
 
 **GÖKTÜRK:** Kimse var mı?.. Memur bey?
 
@@ -47,18 +53,18 @@ Sessizlik. Sis açılıyor. Gökte **iki ay**. Uzun süre bakıyor. Bir gözün�
 
 Kendini tokatlıyor. Bir daha. Nefesi daralıyor, dizlerinin üstüne çöküp kusuyor. Uzun bir an sadece nefes sesi.
 
-Sonra merak: dev bir taş yazıta yaklaşıyor. Parmağını harflere değdiriyor. Taş soğuk ve gerçek. O an anlıyor.
+Sonra merak: dev bir taş yazıta yaklaşıyor. Önünde yağmur birikintisi. Eğiliyor. Suda ona **on iki yaşındaki hali** bakıyor. Yüzüne dokunuyor. Sakalı yok. Çenesindeki eski yara izi de yok, çünkü o izi on dört yaşında almıştı.
 
 **GÖKTÜRK:** *(fısıltı)* Öldüm mü ben?
 
 ## 5. Goblin (5:30 - 7:15)
-Arkasında çalı hışırtısı. Çocuk boyunda bir karaltı.
+Arkasında çalı hışırtısı. Kendi boyunda bir karaltı.
 
-**GÖKTÜRK:** Kardeşim? İyi misin sen? Annen baban nerede?
+**GÖKTÜRK:** Kardeşim? İyi misin sen? Annen baban nerede? *(bir an durur, kendine bakar)*
 
 Karaltı başını kaldırıyor. Sarı gözler, sivri dişler, elinde paslı bir bıçak. Göktürk kıpırdayamıyor. Beyni gördüğünü almıyor.
 
-Bıçak kolunu kesiyor. Göktürk koluna bakıyor. Kan. Bağırmıyor bile.
+Bıçak gömleğin sarkan kolunu yırtıp kolunu çiziyor. Göktürk yırtığa bakıyor. Bağırmıyor bile.
 
 **GÖKTÜRK:** Dur. Dur, ne yapıyorsun? Param... param var, al...
 
@@ -69,7 +75,7 @@ Göktürk koşuyor. Düşüyor. Goblin ayağına yapışıyor, ayakkabısı çı
 ## 6. Kovuk (7:15 - 8:45)
 *İç, gece. Dar bir kaya kovuğu. Dışarıda yağmur.*
 
-Dizlerini karnına çekmiş, elinde bir taş, girişe bakıyor. Her seste irkiliyor. Kolunu gömleğiyle sarmış. Sessizce ağlıyor.
+Kocaman gömleğe sarınmış küçük bir çocuk. Dizlerini karnına çekmiş, elinde bir taş, girişe bakıyor. Her seste irkiliyor. Kolunu gömleğiyle sarmış. Sessizce ağlıyor.
 
 Önünde mavi bir ışık açılıyor. Korkudan taşı fırlatıyor. Taş ışığın içinden geçiyor.
 
@@ -88,11 +94,13 @@ Açıyor. Hâlâ orada. Sabaha kadar ikisi karşılıklı bekliyor.
 
 Göktürk yalınayak, topallayarak yola çıkıyor. Aynı goblin karşısına çıkıyor, ayağında **onun ayakkabısı**. Göktürk geriye düşüyor.
 
-Bir ateş mermisi goblini savuruyor, goblin kaçıyor. Yolda iki kişi: AYBÜKE (24), genç bir büyücü, ve DORUK (45), yorgun bir avcı.
+Bir ateş mermisi goblini savuruyor, goblin kaçıyor. Yolda iki kişi: DORUK (45), yorgun bir avcı, ve kızı AYBÜKE (13). Ateşi atan Aybüke.
 
-**DORUK:** Koca adam. Bir goblinden mi kaçıyorsun?
+**DORUK:** Evladım, tek başına ne işin var burada? Kimin kimsen yok mu?
 
-Göktürk cevap veremiyor. Elleri titriyor. İnsan gördüğü için gözleri doluyor.
+**GÖKTÜRK:** Ben otuz... *(kendi sesini duyar, susar)* Yok. Kimsem yok.
+
+Elleri titriyor. Bu cümle iki dünyada da doğru. Gözleri doluyor.
 
 **AYBÜKE:** Sınıfın ne?
 
@@ -109,11 +117,13 @@ Aybüke ile Doruk birbirine bakıyor. Gülmüyorlar. Bu daha kötü.
 
 Aybüke sargı ve ekmek bırakıyor.
 
-**AYBÜKE:** Her şeyi öğrenebilirsin derler. Ama hiçbir Öğrenci bitirecek kadar yaşamadı.
+**AYBÜKE:** Her şeyi öğrenebilirsin derler. Ama hiçbir Öğrenci sonunu getirememiş.
 
 **GÖKTÜRK:** Sen o ateşi nasıl yaptın?
 
-**AYBÜKE:** Ben yapmadım. Doğduğumda vardı.
+**AYBÜKE:** Yapmadım ki. Doğduğumda vardı.
+
+Göktürk ona bakıyor. On üç yaşında bir çocuk, onun otuz yılda bulamadığı şeyle doğmuş.
 
 Çıkıyor. Göktürk muma bakıyor. Aynı alev, başka bir dünya.
 
@@ -126,7 +136,7 @@ Elini açıyor, Aybüke'nin hareketini taklit ediyor.
 
 > **7. deneme. Başarısız. Kavrama: %0**
 
-Samanın üstüne yığılıyor. Tavana bakıyor. Evindeki yarım duvarı, gitarı, kitapları görüyoruz.
+Samanın üstüne yığılıyor. Tavana bakıyor. Evindeki yarım duvarı, gitarı, kitapları görüyoruz. Sonra küçük ellerini kaldırıp bakıyor: o ellerle henüz hiçbir şey yarım bırakılmamış.
 
 **GÖKTÜRK:** *(kendine)* Bırakırsın şimdi. Hep bırakırsın.
 
@@ -163,4 +173,4 @@ Kesme: şafaktaki dev taş yazıt. Harfler tek tek mavi yanıyor.
 | 4 | Sisli bozkır, tek karakter | Orta |
 | 5, 7 | Goblin, koşu, ikinci ve üçüncü karakter | Yüksek |
 
-Kalabalık tören ve şehir sahnesi çıkarıldı. Toplam 3 insan ve 1 goblin gerekiyor.
+Kalabalık tören ve şehir sahnesi çıkarıldı. Gerekli karakterler: Göktürk (30), Göktürk (12), Doruk, Aybüke ve 1 goblin.

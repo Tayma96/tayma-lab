@@ -12,7 +12,7 @@ Pencere dizinin ana kancasıdır: seyirci "bir sonraki sayı ne olacak?" diye iz
 | Kavrayış | Hatasını düşünüp farklı deneme |
 | Kut | Büyü denemeleri |
 
-Bedava puan dağıtımı yoktur: **ne yaparsan o artar**. Ölçü: şehirdeki sıradan bir yetişkin yaklaşık 10, sıradan bir goblin Güç 6.
+Bedava puan dağıtımı yoktur: **ne yaparsan o artar**. Ölçü: sıradan bir yetişkin yaklaşık 10, sıradan bir goblin 6, on iki yaşında bir çocuk 4-5.
 
 ## Kurallar
 1. Ekrandaki her sayı, önce **sahnede görülen** bir çabanın sonucudur.
