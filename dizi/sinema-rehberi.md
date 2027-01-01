@@ -209,3 +209,4 @@ Aşağıdakiler arama özetlerinden okundu, hiçbiri bizim sahnede denenmedi. Me
 - Meshy iskeleti (mixamo adları, parmaklı, 60 kemik, 5 kredi) 200.000 üçgenli goblinde bel, diz ve omuz bükülünce belirgin bozulma göstermedi (dört deneme pozu). [Ç]
 - Anahtar kareler arasında yalnız PCHIP kullanmak robotça durur, her anahtarda hız sıfıra yaklaşır. 1,3-1,6 karelik yumuşatma ve yay izleme, 15 derece/kare² üstü ivmeleri 165'ten 12'ye indirdi. [Ç]
 - Kol veya bacak tam uzadığında eklem bir karede sıçrar. Uzanmayı yüzde 94'ten sonra yumuşakça sınırlamak bunu çözer. [Ç]
+- Saç kalite hedefi: siyah, ortadan ayrık, alına tek tek ince teller düşen saç; tutamlar ayrı, dış çizgide havada kalan ince teller var. Yöntem kılavuz tutamlardan son çizime. Kurs ücretli, alınmadı, yalnız görüntüsü incelendi. [O: reel Dhp3Ea9HEb2, anatomy4sculptors]
