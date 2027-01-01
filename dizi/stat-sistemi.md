@@ -6,6 +6,7 @@
 - **Açılış:** Göktürk "Özellikler" deyince açılır.
 - **Ses:** ElevenLabs, Aylin. Duygusuz, net, kararlı. Coşkuyu müzik verir.
 - **Sistem isim söylemez ve sohbet etmez.** Yalnız sabit kalıplar: "Seviye atladın.", "Yeni görev aktif.", "Görev başarılı.", "Görev başarısız." Öneri (onay bekliyor): "Yeni yetenek açıldı."
+- **Karar bekliyor:** aşağıdaki "bedava puan yoktur" kuralı ile penceredeki "dağıtılabilir puan" çelişiyor. Öneri: yapılan iş statı artırır, ayrıca her seviyede 3 puan gelir. Eski İrade, Kavrayış ve Kut adları kalktı.
 
 Pencere dizinin ana kancasıdır: seyirci "bir sonraki sayı ne olacak?" diye izler.
 
