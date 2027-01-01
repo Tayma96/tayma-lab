@@ -37,6 +37,13 @@ Kılıç, büyü, canavar terbiyesi ve ruh çağırma da böyle öğrenilir. Ruh
 
 Büyük sır: önceki Öğrenci, tarihteki Bilge Kağan'dır.
 
+## Yeni dünyanın görünümü
+Kullanıcının kararı (1 Ocak 2027): mekân, doğa ve köyler **anime isekai dünyası** gibi olacak, eski Türk bozkırı ve yazıt gibi değil. Çizim tarzı değişmiyor: görüntü yine gerçekçi 3D.
+- **Doğa:** çiçekli çayır, dev ağaçlı orman, berrak dere, uzakta karlı dağ, gökte iki ay. Rüzgâr otta, yaprakta, kumaşta ve saçta görünür.
+- **Köy:** ahşap iskeletli, taş temelli, dik çatılı evler; kuyu, ahır, değirmen, pazar tezgâhı, çit, fener, taş yol.
+- **Macera izleri:** yosunlu eski taş kapı, lonca levhası, seviye ve sınıf konuşmaları.
+- Hazır bir animenin mekânı, karakteri veya amblemi kopyalanmaz, hepsi özgün tasarlanır.
+
 ## Goblin
 İlk rakip hep aynı goblindir. Göktürk'ün ayakkabısını alır. 1. karşılaşma kaçış, 2. ve 3. yenilgi, 4. berabere, 5. ilk zafer (3. seviye).
 

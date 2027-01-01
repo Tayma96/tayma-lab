@@ -31,7 +31,7 @@ Göktürk donuyor. Ellerini kaldırmaya çalışıyor, sol kolu kalkmıyor. Gö�
 Mumun dumanı siyahlıkta süzülüyor, maviye dönüyor. Uzakta bir nefes sesi. Kesme.
 
 ## 4. Uyanış (3:10 - 5:30)
-*Dış, şafak. Islak bozkır, sis.*
+*Dış, şafak. Dev ağaçlı bir ormanın kenarında çiçekli, ıslak çayır, sis.*
 
 Kocaman bir gömleğin içinde küçük bir çocuk öksürerek uyanıyor. Yüzünü henüz görmüyoruz. Eli göğsüne gidiyor. Kalbi atıyor.
 
@@ -53,7 +53,7 @@ Sessizlik. Sis açılıyor. Gökte **iki ay**. Uzun süre bakıyor. Bir gözün�
 
 Kendini tokatlıyor. Bir daha. Nefesi daralıyor, dizlerinin üstüne çöküp kusuyor. Uzun bir an sadece nefes sesi.
 
-Sonra merak: dev bir taş yazıta yaklaşıyor. Önünde yağmur birikintisi. Eğiliyor. Suda ona **on iki yaşındaki hali** bakıyor. Yüzüne dokunuyor. Sakalı yok. Çenesindeki eski yara izi de yok, çünkü o izi on dört yaşında almıştı.
+Sonra merak: yosun tutmuş, yarı yıkık bir taş kapıya yaklaşıyor. Üzerinde tanımadığı işaretler var. Önünde yağmur birikintisi. Eğiliyor. Suda ona **on iki yaşındaki hali** bakıyor. Yüzüne dokunuyor. Sakalı yok. Çenesindeki eski yara izi de yok, çünkü o izi on dört yaşında almıştı.
 
 **GÖKTÜRK:** *(fısıltı)* Öldüm mü ben?
 
@@ -159,7 +159,7 @@ Göktürk ekrana bakıyor. Sessizlik.
 
 **GÖKTÜRK:** ...On bir.
 
-Kesme: şafaktaki dev taş yazıt. Harfler tek tek mavi yanıyor.
+Kesme: şafakta yosunlu taş kapı, arkasında uzakta köyün bacaları. Kapının işaretleri tek tek mavi yanıyor.
 
 > **Önceki Öğrenci: 1292 yıl önce öldü.**
 > **Adı silinmiş.**
@@ -170,7 +170,7 @@ Kesme: şafaktaki dev taş yazıt. Harfler tek tek mavi yanıyor.
 |---|---|---|
 | 1, 2, 3 | Tek oda, mum ışığı | Düşük, ilk yapılacak yer |
 | 6, 8, 9 | Tek karakter, az ışık | Düşük |
-| 4 | Sisli bozkır, tek karakter | Orta |
+| 4 | Sisli çayır ve orman kenarı, tek karakter | Orta |
 | 5, 7 | Goblin, koşu, ikinci ve üçüncü karakter | Yüksek |
 
 Kalabalık tören ve şehir sahnesi çıkarıldı. Gerekli karakterler: Göktürk (30), Göktürk (12), Doruk, Aybüke ve 1 goblin.

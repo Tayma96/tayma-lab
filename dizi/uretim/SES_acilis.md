@@ -7,7 +7,7 @@
 | Dilek, yakın plan | 216 | 27,42 sn |
 | Onaylı mum planı (118-240) | 123 | 36,42 sn |
 | Baskın | 240 | 41,54 sn |
-| Beyaz ışık geçişi | 288 (12 sn) | 51,54 sn |
+| Beyaz ışık geçişi | 260 (10,83 sn) | 51,54 sn |
 
 Şarkı 0,50. saniyede başlar, son söz 19,40'ta biter, fon şarkısının ilk sözü 21,40'ta girer. Ses listesi: `kod/ses/liste.txt`.
 
