@@ -27,3 +27,4 @@ Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıla
 - Göktürk'ün yaşı: "17 yasında yaptım haberin olsun 14 olmasın". Kılıç ustası hakkında: "Tüm karakterleri birbirine benzetiyo gibi. Kılıç ustasına benzedi buda"
 - Kapsam: "ok vurulma sahnesine kadar yapın sonra senaryoyu ben yazıcam". Sahne 2 okun gobline vurmasıyla biter (kare 0-1717). Devamının senaryosunu kullanıcı yazar, ajan yazmaz.
 - Fizik: "Göktürkün kıyafetleri, saçları vs yeni karakterle yaptığında da fizik sahibi olsun, rüzgara karşı koşacak vs yerde sürünecek derken"
+- "Deneme filmi istemiyorum artık bu sahneyi kusursuzca halletmenizi istiyorum. En kısa sürede"
