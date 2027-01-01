@@ -11,8 +11,10 @@ Skiller: goblin `blender-sculpting`, `blender-character-rigging`, `blender-facia
 | Doğa | Çayır, dev ağaçlı orman, yol, dere, kaya kovuğu, sis, iki ay; rüzgârla hareket eden ot, yaprak, dal |
 | Genç Göktürk | 12-15 yaş, sıfırdan, gerçekten yakışıklı yüz; doğal saç; kocaman gömlek, kıvrık pantolon; yüz ifadeleri |
 | Köy | Ahşap iskeletli evler, ahır, kuyu, değirmen, çit, fener, tezgâh; yosunlu taş kapı; tekrar kullanılabilir parçalar |
+| Stat penceresi | Ana pencere, yetenek, seviye, görev ve uyarı, sınıf; JSON'dan üreten betik, açılış animasyonu |
 
 Ortak kurallar:
+- **Durağan olmasın, konuşma belli olsun** (kullanıcı, 1 Ocak 2027): ses kapalıyken bile karakterin konuştuğu görülür (`kod/konusma/konus2.py`), çevrede ve karakterde her an bir hareket vardır. Yeni sahnede genç Göktürk oynar, 30 yaşındaki hâli kullanılmaz.
 - Referans, internetteki gerçek fotoğraf ve müze görsellerinden bakılarak alınır. Referans görsel depoya konmaz, kaynağı yazılır. Yapay zekâ görseli ve hazır bir animenin tasarımı kopyalanmaz.
 - Görüntü gerçekçi 3D. Ölçüler metre, gerçek boyutta. Karakterin elleriyle tuttuğu eşya iç içe geçmez.
 - Yalnız ücretsiz ve ticari kullanıma açık kaplama veya model. Lisansı yazılır.

@@ -92,6 +92,12 @@ Sıra: mercek bozulması ve renk saçılması, parlama, halation, gren, en son r
 - Yüz gerçekçileştikçe küçük hatalar daha çok göze batar. [Ö]
 - Ayrıntılı kare kare oyunculuk: `uretim/OYUNCULUK.md`.
 
+### Konuşma: belli olmalı
+- Kullanıcı açılış filmini izledi: sahne durağan, karakterin konuştuğu belli olmuyor (1 Ocak 2027). Yeni sahnelerde ses kapalıyken bile konuştuğu görülmeli. [K]
+- Sebep ölçüldü: "Hayatım bir düzene girsin" cümlesinde çene en çok 0,27 açılıyordu, üst ve alt dudak kanalları hiç kullanılmıyordu, deneme karelerinde ağız kapalıya yakın duruyordu. Çene 2,3 saniyede 17 kez yön değiştiriyordu. [Ö]
+- Yeni araç `dizi/uretim/kod/konusma/konus2.py`: ünlülerde çene daha çok açılır, dişler görünür, sesler birbirine karışır, istenirse kaydın yüksekliği ağzı sürer. Eski araç (`konus.py`) yeni sahnede kullanılmaz. Aynı cümlede çene 0,54'e açıldı; altı deneme karesinde ağız açık, diş ve dil görünür, "m" sesinde tam kapalı çıktı [Ö]. Hareket hâlinde ve film içinde henüz denenmedi.
+- Mevcut açılış filmi olduğu gibi kalır. [K]
+
 ## 7. Fizik ve kumaş
 - Hiçbir şey hiçbir şeyin içinden geçmez. Her hareket değişikliğinden sonra `animation-clip-check` skill'i. [K]
 - Her karede eklem açısı insana uygun mu diye bak. Önce kalça ve gövde, sonra titreme ve kayan ayak düzeltilir. [O: reel Dhlk_c-JVGf]
