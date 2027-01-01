@@ -8,3 +8,10 @@ Goblin saldırmak için haykırarak üzerine doğru koşar. Göktürk hızla ger
 Goblin bi an afallar ağzından kan gelir az birşey sonra 2. Okta saplanır.
 
 Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıları vs hepsini didik didik düşünüp senaryoyu kaliteli hale getirsin." Sonra ses yönetmeni ajanı, ardından sahneyi yapan ajanlar. Colab'da hak varsa orada, yoksa burada. Hedef saat 13:30.
+
+## Kullanıcının sonradan söyledikleri (1 Ocak 2027)
+- "niye durduk yere es veriyor cümlesinde? Memur ... bey? / Ben... masumum. / Nerdeyim... lan ben. Bu cümleler niye böyle esli okunmuş?"
+- "akıcılığı kaybetmememiz lazım sahnede. Hareketler animasyonlar akıcı olmalı."
+- "Göktürk en son canavar bacağını çizince bıcakla kalpkıp sendeleyerek koşarken imdaaat diye haykırsın öleceğini sanıp"
+- Sistem penceresi: "Oyun gibi değilde eski türk efektleri gibi. Ben litrpg karizmatik sistem penceresi istiyorum." Güç, Dayanıklılık, Çeviklik, Zeka, Şans, Algı; seviye, exp, can ve mana barı; yetenekler sekmesi; ElevenLabs ile sistem sesi. "Solo levelingdeki gibi yapcaz işte bir nevi ama daha iyisini."
+- Genç Göktürk: "saçlarınıda beğenmedim, yakışıklı olmamış", "çok cansız duruyor ya"

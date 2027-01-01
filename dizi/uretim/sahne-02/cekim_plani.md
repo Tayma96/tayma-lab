@@ -757,3 +757,8 @@ Denenmeyenler: dalların güneşi kesip kesmediği, yüzün aydınlığı, otun 
 - Arazi düz değil: hafif tümsek, çukur, kök kabartısı, taş.
 - Goblinin 55 cm'lik geçidi bu sık çalılığın içinde belli olmayan bir aralıktır. P10'da hışırtı önce başka bir çalıdan gelir, sonra yer değiştirir: izleyici nereden çıkacağını bilmez.
 - Açıklığın öbür yanlarında da tek tük çalı, ağaç ve kaya vardır, kimse boş ovada durmaz.
+
+## İkinci düzeltme (kullanıcı notu, 1 Ocak 2027)
+- Repliklerde cümle içi es yok: üç nokta yazıda kalsa bile tek nefeste söylenir.
+- P22 (1184-1226): bıçak bacağını çizdikten sonra kalkar, sendeleyerek koşarken öleceğini sanıp haykırır: "İmdaaaat!" Yüzü kameraya dönük, ağız sonuna kadar açık. P23'te düşerken ikinci "İmda-" yarım kalır (1234-1246).
+- Akıcılık: hareketler kesik kesik olmaz, duruştan duruşa geçişte duraklama yok, hızlanma ve yavaşlama yumuşak.

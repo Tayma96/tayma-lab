@@ -189,3 +189,4 @@ Açılmayanlar: animationmentor.com ve mocaponline.com otomatik okumayı reddett
 - ElevenLabs'te konuşma düğümü doğrudan yazıya dökme düğümüne bağlanınca istem metni etiketleriyle aynen dönüyor, söyleyiş denetimi sayılmaz. Ses dosya olarak eklenmeli. [Ç, sahne 2 ses çalışması]
 - Yerden başa giden elde ara poz olmadan bilek bir karede 126 derece dönüyordu. Ön kol dik, avuç içe bakan ara poz konunca kare başına en çok 42 derece oldu (sahne 2 hareket çalışması, 24 seçenek denendi). [Ö]
 - El yerdeyken parmak kıvrımı parmağı toprağa sokuyor, kıvrım yere göre açılmalı. [Ç]
+- Saç: saç derisi ayrı bir parça olur, kılavuz tutamlar elle tek tek yerleştirilip taranır, alt teller onları izler. Alın çizgisi ayrı bir kısa ve ince tel katmanıdır. Uçta hafif dağılma (roughness endpoint 0,012). [instagram.com/reel/DgfORJUI3SK, plozzzen; karakteri stilize, yöntem gerçekçi saçta bizde henüz denenmedi]
