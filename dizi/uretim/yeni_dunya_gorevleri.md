@@ -16,5 +16,5 @@ Ortak kurallar:
 - Her tasarım önce **tek resimle** kullanıcıya gösterilir, onaydan sonra hareketlendirilir.
 - Çizim bütçesi: aynı parça birçok bölümde kullanılacak, bellek sınırı 12 GB (ücretsiz ekran kartı makinesi).
 
-Kullanıcının istediği diğer iş: genç Göktürk (12-15 yaş), gerçekten yakışıklı.
+Kullanıcının istediği diğer iş: genç Göktürk (12-15 yaş), gerçekten yakışıklı. 30 yaşındaki yüzüne sadık kalmak gerekmiyor, yüz sıfırdan tasarlanır.
 Kullanıcıya sorulacak: stat penceresindeki ve sınıf gücündeki Orhun harfleri de değişsin mi? (`stat-sistemi.md`, `efektler.md`, `hikaye.md` evrim tablosu)
