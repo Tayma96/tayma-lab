@@ -1,0 +1,2 @@
+cd /tmp/claude-0/s/112814600807/scratchpad/s1
+./gpu.sh "s1/common.py s1/masa/mum.py s1/acilis/birles3.py s1/acilis/g/gokturk.blend" "s1/acilis/k_040.png s1/acilis/k_068.png s1/acilis/k_092.png s1/acilis/k_128.png s1/acilis/k_180.png s1/acilis/k_198.png" s1/acilis/birles3.py -- 40:640:320:32 68:640:320:32 92:640:320:32 128:640:320:32 180:640:320:32 198:640:320:32 > acilis/on3.log 2>&1; echo BITTI >> acilis/on3.log

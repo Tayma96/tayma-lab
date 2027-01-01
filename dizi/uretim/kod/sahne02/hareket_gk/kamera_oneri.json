@@ -1,0 +1,27 @@
+{
+ "not": "Model 1,56 m (plan 1,50). Denenmis kamera kaydirmalari; kameralar.json degistirilmedi.",
+ "dz_m": {
+  "P24": 0.08,
+  "P07": 0.07,
+  "P09": 0.05,
+  "P10": 0.05,
+  "P11": 0.05,
+  "P13": 0.05,
+  "P16": 0.05
+ },
+ "P24_hedef": [
+  [
+   -0.15,
+   -5.3,
+   0.3
+  ],
+  [
+   -0.12,
+   -6.2,
+   0.72
+  ]
+ ],
+ "P06": "kamera yerinde kalir (plandaki yukselis yapilmaz; yukselince 348-354 arasi kadraj bos kaliyor)",
+ "P02": "ilk %60 yavas, sonra hizli yay",
+ "P24_P26_goz": "gercek goz noktasi gk_noktalar.json"
+}

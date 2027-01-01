@@ -1,0 +1,378 @@
+{
+ "not_": "Kare aralıkları 24 kare/sn'ye indirilmiş kayıtta sayılmıştır (dosyalar 120 kare/sn, ilk kare duruş pozu atlandı). \"ölçüldü\": dosya indirildi, baş, kalça, el yüksekliği veya hız hesaplandı; görüntüsü izlenmedi, karaktere aktarılmadı.",
+ "kaynak": "https://github.com/Shriinivas/cmubvh, klasör Sequence-*/NN/Data/NN_MM.zip",
+ "indirme": "Doğrudan dosya bağlantısı bu ortamda 403 verdi, git clone (seyrek) çalıştı. 24 kayıt hazır: s2/senaryo/cmu/bvh/. Okuyucu: dizi/uretim/kod/cmu/bvh.py",
+ "tesekkur": "Yayında CMU teşekkür satırı (sinema-rehberi.md, bölüm 9).",
+ "hareketler": [
+  {
+   "id": "G01",
+   "kim": "Göktürk",
+   "hareket": "Sırtüstü yatma, eli alnında, baş sallama",
+   "planlar": [
+    "P01",
+    "P02"
+   ],
+   "plan_suresi_kare": 132,
+   "plan_suresi_sn": 5.5,
+   "kayit": [
+    "140_08"
+   ],
+   "nasil_kullanilir": "Kayıttaki ilk 30 kare yatış pozu. El ve baş elle eklenir.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G02",
+   "kim": "Göktürk",
+   "hareket": "Bağırarak hızla doğrulma (yatıştan oturuşa)",
+   "planlar": [
+    "P02",
+    "P03"
+   ],
+   "plan_suresi_kare": 138,
+   "plan_suresi_sn": 5.75,
+   "kayit": [
+    "140_08",
+    "140_09"
+   ],
+   "nasil_kullanilir": "140_08 kare 30-62 (baş 0,20 m → 0,65 m). 1,5 kat hızlandır: 22 kare.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G03",
+   "kim": "Göktürk",
+   "hareket": "Otururken başını tutma, öne katlanma, yere el koyma, eline bakma",
+   "planlar": [
+    "P03",
+    "P04",
+    "P05",
+    "P06"
+   ],
+   "plan_suresi_kare": 222,
+   "plan_suresi_sn": 9.25,
+   "kayit": [],
+   "nasil_kullanilir": "El hedefleri (IK): şakak, yer, yüzün 20 cm önü.",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "G04",
+   "kim": "Göktürk",
+   "hareket": "Oturuştan sendeleyerek ayağa kalkma",
+   "planlar": [
+    "P06",
+    "P07"
+   ],
+   "plan_suresi_kare": 126,
+   "plan_suresi_sn": 5.25,
+   "kayit": [
+    "140_08"
+   ],
+   "nasil_kullanilir": "Kare 62-124 (baş 0,65 → 1,5 m). Ortası P06-P07 kesmesinde atlanır, 2 kat hız.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G05",
+   "kim": "Göktürk",
+   "hareket": "Ellerini ağzının yanına koyup bağırma",
+   "planlar": [
+    "P07"
+   ],
+   "plan_suresi_kare": 60,
+   "plan_suresi_sn": 2.5,
+   "kayit": [],
+   "nasil_kullanilir": "Gövde öne 12°, diz hafif kırık.",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "G06",
+   "kim": "Göktürk",
+   "hareket": "Ayakta çevreye bakınma, sola dönme, aya bakma",
+   "planlar": [
+    "P08",
+    "P09"
+   ],
+   "plan_suresi_kare": 174,
+   "plan_suresi_sn": 7.25,
+   "kayit": [
+    "77_01"
+   ],
+   "nasil_kullanilir": "Yalnız baş ve gövde dönüşü alınır (kayıtta çömelme var, o kısım alınmaz).",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G07",
+   "kim": "Göktürk",
+   "hareket": "İki çekingen adım, eğilip el uzatma",
+   "planlar": [
+    "P11",
+    "P13"
+   ],
+   "plan_suresi_kare": 138,
+   "plan_suresi_sn": 5.75,
+   "kayit": [
+    "77_14"
+   ],
+   "nasil_kullanilir": "Dikkatli yürüyüş, adım 0,35 m'ye küçültülür. Sol el uzatma elle.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G08",
+   "kim": "Göktürk",
+   "hareket": "Korkarak geri geri adım",
+   "planlar": [
+    "P16",
+    "P17"
+   ],
+   "plan_suresi_kare": 118,
+   "plan_suresi_sn": 4.92,
+   "kayit": [
+    "76_09"
+   ],
+   "nasil_kullanilir": "Kare 200-265 arası gerçek geri yürüyüş (0,2-0,5 m/sn). Dizler 10° fazla kırık, kollar açık.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G09",
+   "kim": "Göktürk",
+   "hareket": "Dönüp koşmaya başlama",
+   "planlar": [
+    "P19"
+   ],
+   "plan_suresi_kare": 62,
+   "plan_suresi_sn": 2.58,
+   "kayit": [
+    "127_15",
+    "104_53"
+   ],
+   "nasil_kullanilir": "127_15 koşuda sola dönüş (1,4 sn) ile 104_53 kalkış: 104_53 duruştan 4 m/sn'ye 1,5 sn'de çıkıyor, %45 hızda.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G10",
+   "kim": "Göktürk",
+   "hareket": "Paçaya basıp yüzüstü düşme",
+   "planlar": [
+    "P19",
+    "P20"
+   ],
+   "plan_suresi_kare": 92,
+   "plan_suresi_sn": 3.83,
+   "kayit": [],
+   "nasil_kullanilir": "Kare kare: ayak durur, kalça 4 kare daha gider, eller önce yere. Fizik (ragdoll) ile taslak alınabilir.",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "G11",
+   "kim": "Göktürk",
+   "hareket": "Yüzüstünden aceleyle kalkma",
+   "planlar": [
+    "P22"
+   ],
+   "plan_suresi_kare": 62,
+   "plan_suresi_sn": 2.58,
+   "kayit": [
+    "140_01",
+    "140_02"
+   ],
+   "nasil_kullanilir": "140_01 kare 47-97 (baş 0,45 → 1,3 m), 2,5 kat hız. Sol ayağa yük bindirme.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G12",
+   "kim": "Göktürk",
+   "hareket": "Sol bacağı acıyarak topallama, arkaya bakma",
+   "planlar": [
+    "P22",
+    "P23"
+   ],
+   "plan_suresi_kare": 110,
+   "plan_suresi_sn": 4.58,
+   "kayit": [
+    "77_19",
+    "105_24"
+   ],
+   "nasil_kullanilir": "Kayıt SAĞ bacak için: sağ-sol aynalanır. Baş dönüşü elle. 139_19 aynı kaydın kopyasıdır.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "G13",
+   "kim": "Göktürk",
+   "hareket": "Bacağın boşalması, yana düşme, sırtüstüne dönme",
+   "planlar": [
+    "P23"
+   ],
+   "plan_suresi_kare": 48,
+   "plan_suresi_sn": 2.0,
+   "kayit": [],
+   "nasil_kullanilir": "Sol diz, sağ avuç, omuz, kalça. Dönüşün sonu 140_08 kare 45-60 pozuna (dirsekte) bağlanır.",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "G14",
+   "kim": "Göktürk",
+   "hareket": "Geri geri sürünme, üç itiş, tek elle siper, büzülme",
+   "planlar": [
+    "P24",
+    "P25",
+    "P26",
+    "P28"
+   ],
+   "plan_suresi_kare": 220,
+   "plan_suresi_sn": 9.17,
+   "kayit": [],
+   "nasil_kullanilir": "Öznel planda yalnız bacaklar ve el gerekir. P28 büzülme.",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "G15",
+   "kim": "Göktürk",
+   "hareket": "Yerde soluk soluğa, omzunun üstünden geriye dönme",
+   "planlar": [
+    "P29"
+   ],
+   "plan_suresi_kare": 84,
+   "plan_suresi_sn": 3.5,
+   "kayit": [],
+   "nasil_kullanilir": "Gövde 50°, boyun 65°, kalanı göz.",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "B01",
+   "kim": "Goblin",
+   "hareket": "Çömelmiş bekleme, yükselme, kulak açma",
+   "planlar": [
+    "P10",
+    "P12",
+    "P14"
+   ],
+   "plan_suresi_kare": 116,
+   "plan_suresi_sn": 4.83,
+   "kayit": [
+    "120_02"
+   ],
+   "nasil_kullanilir": "120_02 (goril) alçak bölümü, kare 180-240. Kulaklar elle.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "B02",
+   "kim": "Goblin",
+   "hareket": "Ağır, avcı yürüyüşü",
+   "planlar": [
+    "P15",
+    "P17",
+    "P23",
+    "P24"
+   ],
+   "plan_suresi_kare": 226,
+   "plan_suresi_sn": 9.42,
+   "kayit": [
+    "77_14",
+    "120_02"
+   ],
+   "nasil_kullanilir": "77_14 dikkatli sokulma, gövde 30° öne, kollar sarkık. Dört planda aynı döngü.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "B03",
+   "kim": "Goblin",
+   "hareket": "Yerinde haykırma",
+   "planlar": [
+    "P18"
+   ],
+   "plan_suresi_kare": 30,
+   "plan_suresi_sn": 1.25,
+   "kayit": [],
+   "nasil_kullanilir": "Kaburga, boyun, çene. Yüz kanalı \"Ofke\".",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "B04",
+   "kim": "Goblin",
+   "hareket": "Saldırı koşusu",
+   "planlar": [
+    "P19"
+   ],
+   "plan_suresi_kare": 62,
+   "plan_suresi_sn": 2.58,
+   "kayit": [
+    "127_03"
+   ],
+   "nasil_kullanilir": "Duruştan 5,3 m/sn'ye. Gövde 35° öne, hız 4 m/sn.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "B05",
+   "kim": "Goblin",
+   "hareket": "Sıçrayıp bıçak saplama",
+   "planlar": [
+    "P20",
+    "P21"
+   ],
+   "plan_suresi_kare": 48,
+   "plan_suresi_sn": 2.0,
+   "kayit": [
+    "49_04"
+   ],
+   "nasil_kullanilir": "Havada kare 33-41, tepe 37. 13 kareye uzat, kollar elle (iki el, bıçak ucu aşağı). İniş diz çöküş elle.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "B06",
+   "kim": "Goblin",
+   "hareket": "Saplanan bıçağa asılma, geri sendeleme",
+   "planlar": [
+    "P22"
+   ],
+   "plan_suresi_kare": 62,
+   "plan_suresi_sn": 2.58,
+   "kayit": [],
+   "nasil_kullanilir": "Eller bıçağa sabit, kalça üç kez geri çeker.",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "B07",
+   "kim": "Goblin",
+   "hareket": "Bıçağı iki elle başının üstüne kaldırma",
+   "planlar": [
+    "P26"
+   ],
+   "plan_suresi_kare": 54,
+   "plan_suresi_sn": 2.25,
+   "kayit": [
+    "79_01"
+   ],
+   "nasil_kullanilir": "79_01 (odun kırma) kare 54-66: eller 1,0 → 1,77 m.",
+   "durum": "ölçüldü"
+  },
+  {
+   "id": "B08",
+   "kim": "Goblin",
+   "hareket": "Ok yeme, oka bakma, ikinci ok, geriye devrilme",
+   "planlar": [
+    "P26",
+    "P27",
+    "P28"
+   ],
+   "plan_suresi_kare": 182,
+   "plan_suresi_sn": 7.58,
+   "kayit": [],
+   "nasil_kullanilir": "Ok karesinde 2 kare sert sarsıntı, sonra gecikmeli baş. Devrilme: diz, kalça, sırt, baş.",
+   "durum": "kayıt yok, elle anahtar kare"
+  },
+  {
+   "id": "O01",
+   "kim": "Okçu (karaltı)",
+   "hareket": "Yayı ağır ağır indirme",
+   "planlar": [
+    "P16",
+    "P30"
+   ],
+   "plan_suresi_kare": 138,
+   "plan_suresi_sn": 5.75,
+   "kayit": [
+    "79_86"
+   ],
+   "nasil_kullanilir": "79_86 (ok atma) kare 104-120: eller 0,98 → 0,42 m yaklaşır. P16'da duran poz yeter.",
+   "durum": "ölçüldü"
+  }
+ ]
+}
