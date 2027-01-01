@@ -1,0 +1,562 @@
+{
+ "kare_hizi": 24,
+ "not_": "saniye, sahnenin başından. kare = t*24+1. Sesten ölçüldü (spektrum + üretici zamanı), hata payı yaklaşık 0,02-0,03 sn",
+ "sozler": [
+  {
+   "plan": "P01",
+   "replik": "01_ben_masumum",
+   "kelime": "Ben",
+   "t0": 2.083,
+   "t1": 2.573,
+   "kare0": 51.0,
+   "kare1": 62.8
+  },
+  {
+   "plan": "P02",
+   "replik": "01_ben_masumum",
+   "kelime": "masumum",
+   "t0": 3.003,
+   "t1": 3.903,
+   "kare0": 73.1,
+   "kare1": 94.7
+  },
+  {
+   "plan": "P02",
+   "replik": "02_ben_bir_sey_yapmadim",
+   "kelime": "Ben",
+   "t0": 4.6,
+   "t1": 4.83,
+   "kare0": 111.4,
+   "kare1": 116.9
+  },
+  {
+   "plan": "P02",
+   "replik": "02_ben_bir_sey_yapmadim",
+   "kelime": "bir",
+   "t0": 4.85,
+   "t1": 4.95,
+   "kare0": 117.4,
+   "kare1": 119.8
+  },
+  {
+   "plan": "P02",
+   "replik": "02_ben_bir_sey_yapmadim",
+   "kelime": "şey",
+   "t0": 4.96,
+   "t1": 5.17,
+   "kare0": 120.0,
+   "kare1": 125.1
+  },
+  {
+   "plan": "P02",
+   "replik": "02_ben_bir_sey_yapmadim",
+   "kelime": "yapmadım",
+   "t0": 5.18,
+   "t1": 5.89,
+   "kare0": 125.3,
+   "kare1": 142.4
+  },
+  {
+   "plan": "P03",
+   "replik": "03_ahh_basim",
+   "kelime": "Ahhh",
+   "t0": 7.67,
+   "t1": 8.48,
+   "kare0": 185.1,
+   "kare1": 204.5
+  },
+  {
+   "plan": "P04",
+   "replik": "03_ahh_basim",
+   "kelime": "başım",
+   "t0": 8.69,
+   "t1": 9.36,
+   "kare0": 209.6,
+   "kare1": 225.6
+  },
+  {
+   "plan": "P06",
+   "replik": "04_neredeyim_lan_ben",
+   "kelime": "Neredeyim",
+   "t0": 12.6,
+   "t1": 13.4,
+   "kare0": 303.4,
+   "kare1": 322.6
+  },
+  {
+   "plan": "P06",
+   "replik": "04_neredeyim_lan_ben",
+   "kelime": "lan",
+   "t0": 13.64,
+   "t1": 13.97,
+   "kare0": 328.4,
+   "kare1": 336.3
+  },
+  {
+   "plan": "P06",
+   "replik": "04_neredeyim_lan_ben",
+   "kelime": "ben",
+   "t0": 13.99,
+   "t1": 14.31,
+   "kare0": 336.8,
+   "kare1": 344.4
+  },
+  {
+   "plan": "P07",
+   "replik": "05_memur_bey",
+   "kelime": "Memur",
+   "t0": 15.5,
+   "t1": 16.14,
+   "kare0": 373.0,
+   "kare1": 388.4
+  },
+  {
+   "plan": "P07",
+   "replik": "05_memur_bey",
+   "kelime": "bey",
+   "t0": 16.15,
+   "t1": 17.09,
+   "kare0": 388.6,
+   "kare1": 411.2
+  },
+  {
+   "plan": "P09",
+   "replik": "06_ic_oldum_mu_yoksa",
+   "kelime": "Öldüm",
+   "t0": 22.15,
+   "t1": 22.621,
+   "kare0": 532.6,
+   "kare1": 543.9
+  },
+  {
+   "plan": "P09",
+   "replik": "06_ic_oldum_mu_yoksa",
+   "kelime": "mü",
+   "t0": 22.621,
+   "t1": 22.782,
+   "kare0": 543.9,
+   "kare1": 547.8
+  },
+  {
+   "plan": "P09",
+   "replik": "06_ic_oldum_mu_yoksa",
+   "kelime": "yoksa",
+   "t0": 22.782,
+   "t1": 23.427,
+   "kare0": 547.8,
+   "kare1": 563.2
+  },
+  {
+   "plan": "P11",
+   "replik": "07_merhaba",
+   "kelime": "Merhaba",
+   "t0": 26.12,
+   "t1": 26.91,
+   "kare0": 627.9,
+   "kare1": 646.8
+  },
+  {
+   "plan": "P13",
+   "replik": "08_ufaklik_iyi_misin",
+   "kelime": "Ufaklık",
+   "t0": 29.71,
+   "t1": 30.43,
+   "kare0": 714.0,
+   "kare1": 731.3
+  },
+  {
+   "plan": "P13",
+   "replik": "08_ufaklik_iyi_misin",
+   "kelime": "iyi",
+   "t0": 30.71,
+   "t1": 30.96,
+   "kare0": 738.0,
+   "kare1": 744.0
+  },
+  {
+   "plan": "P13",
+   "replik": "08_ufaklik_iyi_misin",
+   "kelime": "misin",
+   "t0": 30.96,
+   "t1": 31.35,
+   "kare0": 744.0,
+   "kare1": 753.4
+  },
+  {
+   "plan": "P13",
+   "replik": "09_napiyosun_orda",
+   "kelime": "Napıyosun",
+   "t0": 31.71,
+   "t1": 32.36,
+   "kare0": 762.0,
+   "kare1": 777.6
+  },
+  {
+   "plan": "P13",
+   "replik": "09_napiyosun_orda",
+   "kelime": "orda",
+   "t0": 32.36,
+   "t1": 32.78,
+   "kare0": 777.6,
+   "kare1": 787.7
+  },
+  {
+   "plan": "P16",
+   "replik": "10_hasiktir",
+   "kelime": "Hasiktir",
+   "t0": 38.27,
+   "t1": 39.36,
+   "kare0": 919.5,
+   "kare1": 945.6
+  },
+  {
+   "plan": "P16",
+   "replik": "11_hasiktir_bu_ne_lan",
+   "kelime": "Hasiktir",
+   "t0": 39.42,
+   "t1": 40.23,
+   "kare0": 947.1,
+   "kare1": 966.5
+  },
+  {
+   "plan": "P16",
+   "replik": "11_hasiktir_bu_ne_lan",
+   "kelime": "bu",
+   "t0": 40.23,
+   "t1": 40.38,
+   "kare0": 966.5,
+   "kare1": 970.1
+  },
+  {
+   "plan": "P16",
+   "replik": "11_hasiktir_bu_ne_lan",
+   "kelime": "ne",
+   "t0": 40.38,
+   "t1": 40.49,
+   "kare0": 970.1,
+   "kare1": 972.8
+  },
+  {
+   "plan": "P16",
+   "replik": "11_hasiktir_bu_ne_lan",
+   "kelime": "lan",
+   "t0": 40.49,
+   "t1": 40.82,
+   "kare0": 972.8,
+   "kare1": 980.7
+  },
+  {
+   "plan": "P24",
+   "replik": "12_dur_dur_yapma",
+   "kelime": "Dur",
+   "t0": 55.64,
+   "t1": 56.05,
+   "kare0": 1336.4,
+   "kare1": 1346.2
+  },
+  {
+   "plan": "P25",
+   "replik": "12_dur_dur_yapma",
+   "kelime": "dur",
+   "t0": 56.32,
+   "t1": 56.83,
+   "kare0": 1352.7,
+   "kare1": 1364.9
+  },
+  {
+   "plan": "P25",
+   "replik": "12_dur_dur_yapma",
+   "kelime": "Yapma",
+   "t0": 57.0,
+   "t1": 57.72,
+   "kare0": 1369.0,
+   "kare1": 1386.3
+  },
+  {
+   "plan": "P29",
+   "replik": "13_memur_bey",
+   "kelime": "Memur",
+   "t0": 67.56,
+   "t1": 68.24,
+   "kare0": 1622.4,
+   "kare1": 1638.8
+  },
+  {
+   "plan": "P29",
+   "replik": "13_memur_bey",
+   "kelime": "bey",
+   "t0": 68.57,
+   "t1": 69.02,
+   "kare0": 1646.7,
+   "kare1": 1657.5
+  }
+ ],
+ "replikler": [
+  {
+   "replik": "01_ben_masumum",
+   "plan": "P01",
+   "wav": "replikler/01_ben_masumum.wav",
+   "wav_basi": 2.043,
+   "kelimeler": [
+    {
+     "kelime": "Ben",
+     "t0": 2.083,
+     "t1": 2.573
+    },
+    {
+     "kelime": "masumum",
+     "t0": 3.003,
+     "t1": 3.903
+    }
+   ]
+  },
+  {
+   "replik": "02_ben_bir_sey_yapmadim",
+   "plan": "P02",
+   "wav": "replikler/02_ben_bir_sey_yapmadim.wav",
+   "wav_basi": 4.57,
+   "kelimeler": [
+    {
+     "kelime": "Ben",
+     "t0": 4.6,
+     "t1": 4.83
+    },
+    {
+     "kelime": "bir",
+     "t0": 4.85,
+     "t1": 4.95
+    },
+    {
+     "kelime": "şey",
+     "t0": 4.96,
+     "t1": 5.17
+    },
+    {
+     "kelime": "yapmadım",
+     "t0": 5.18,
+     "t1": 5.89
+    }
+   ]
+  },
+  {
+   "replik": "03_ahh_basim",
+   "plan": "P03",
+   "wav": "replikler/03_ahh_basim.wav",
+   "wav_basi": 7.64,
+   "kelimeler": [
+    {
+     "kelime": "Ahhh",
+     "t0": 7.67,
+     "t1": 8.48
+    },
+    {
+     "kelime": "başım",
+     "t0": 8.69,
+     "t1": 9.36
+    }
+   ]
+  },
+  {
+   "replik": "04_neredeyim_lan_ben",
+   "plan": "P06",
+   "wav": "replikler/04_neredeyim_lan_ben.wav",
+   "wav_basi": 12.55,
+   "kelimeler": [
+    {
+     "kelime": "Neredeyim",
+     "t0": 12.6,
+     "t1": 13.4
+    },
+    {
+     "kelime": "lan",
+     "t0": 13.64,
+     "t1": 13.97
+    },
+    {
+     "kelime": "ben",
+     "t0": 13.99,
+     "t1": 14.31
+    }
+   ]
+  },
+  {
+   "replik": "05_memur_bey",
+   "plan": "P07",
+   "wav": "replikler/05_memur_bey.wav",
+   "wav_basi": 15.45,
+   "kelimeler": [
+    {
+     "kelime": "Memur",
+     "t0": 15.5,
+     "t1": 16.14
+    },
+    {
+     "kelime": "bey",
+     "t0": 16.15,
+     "t1": 17.09
+    }
+   ]
+  },
+  {
+   "replik": "06_ic_oldum_mu_yoksa",
+   "plan": "P09",
+   "ic_ses": true,
+   "not_": "ağız kapalı, dudak oynamaz",
+   "wav": "replikler/06_ic_oldum_mu_yoksa.wav",
+   "wav_basi": 22.104,
+   "kelimeler": [
+    {
+     "kelime": "Öldüm",
+     "t0": 22.15,
+     "t1": 22.621
+    },
+    {
+     "kelime": "mü",
+     "t0": 22.621,
+     "t1": 22.782
+    },
+    {
+     "kelime": "yoksa",
+     "t0": 22.782,
+     "t1": 23.427
+    }
+   ]
+  },
+  {
+   "replik": "07_merhaba",
+   "plan": "P11",
+   "wav": "replikler/07_merhaba.wav",
+   "wav_basi": 26.08,
+   "kelimeler": [
+    {
+     "kelime": "Merhaba",
+     "t0": 26.12,
+     "t1": 26.91
+    }
+   ]
+  },
+  {
+   "replik": "08_ufaklik_iyi_misin",
+   "plan": "P13",
+   "wav": "replikler/08_ufaklik_iyi_misin.wav",
+   "wav_basi": 29.67,
+   "kelimeler": [
+    {
+     "kelime": "Ufaklık",
+     "t0": 29.71,
+     "t1": 30.43
+    },
+    {
+     "kelime": "iyi",
+     "t0": 30.71,
+     "t1": 30.96
+    },
+    {
+     "kelime": "misin",
+     "t0": 30.96,
+     "t1": 31.35
+    }
+   ]
+  },
+  {
+   "replik": "09_napiyosun_orda",
+   "plan": "P13",
+   "wav": "replikler/09_napiyosun_orda.wav",
+   "wav_basi": 31.67,
+   "kelimeler": [
+    {
+     "kelime": "Napıyosun",
+     "t0": 31.71,
+     "t1": 32.36
+    },
+    {
+     "kelime": "orda",
+     "t0": 32.36,
+     "t1": 32.78
+    }
+   ]
+  },
+  {
+   "replik": "10_hasiktir",
+   "plan": "P16",
+   "wav": "replikler/10_hasiktir.wav",
+   "wav_basi": 38.22,
+   "kelimeler": [
+    {
+     "kelime": "Hasiktir",
+     "t0": 38.27,
+     "t1": 39.36
+    }
+   ]
+  },
+  {
+   "replik": "11_hasiktir_bu_ne_lan",
+   "plan": "P16",
+   "wav": "replikler/11_hasiktir_bu_ne_lan.wav",
+   "wav_basi": 39.38,
+   "kelimeler": [
+    {
+     "kelime": "Hasiktir",
+     "t0": 39.42,
+     "t1": 40.23
+    },
+    {
+     "kelime": "bu",
+     "t0": 40.23,
+     "t1": 40.38
+    },
+    {
+     "kelime": "ne",
+     "t0": 40.38,
+     "t1": 40.49
+    },
+    {
+     "kelime": "lan",
+     "t0": 40.49,
+     "t1": 40.82
+    }
+   ]
+  },
+  {
+   "replik": "12_dur_dur_yapma",
+   "plan": "P24",
+   "wav": "replikler/12_dur_dur_yapma.wav",
+   "wav_basi": 55.59,
+   "kelimeler": [
+    {
+     "kelime": "Dur",
+     "t0": 55.64,
+     "t1": 56.05
+    },
+    {
+     "kelime": "dur",
+     "t0": 56.32,
+     "t1": 56.83
+    },
+    {
+     "kelime": "Yapma",
+     "t0": 57.0,
+     "t1": 57.72
+    }
+   ]
+  },
+  {
+   "replik": "13_memur_bey",
+   "plan": "P29",
+   "wav": "replikler/13_memur_bey.wav",
+   "wav_basi": 67.51,
+   "kelimeler": [
+    {
+     "kelime": "Memur",
+     "t0": 67.56,
+     "t1": 68.24
+    },
+    {
+     "kelime": "bey",
+     "t0": 68.57,
+     "t1": 69.02
+    }
+   ]
+  }
+ ]
+}

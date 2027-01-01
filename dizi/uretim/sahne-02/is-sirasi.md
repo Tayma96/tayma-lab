@@ -3,7 +3,7 @@ Kullanıcının kuralı: "İşi bitenin boşalan yerini hızlıca doldur hep." B
 
 | Sıra | İş | Başlama şartı |
 |---|---|---|
-| 1 | Ses yönetmeni: genç Göktürk, goblin, ok, orman sesi | başladı (07:30) |
+| 1 | Ses yönetmeni: genç Göktürk, goblin, ok, orman sesi | bitti (10:10), kulakla denetlenmedi |
 | 2 | Goblin oyunculuğu: çalıdan çıkış, koşu, atlayış, bıçak, ok yeme | senaryo ve goblin iskeleti hazır |
 | 3 | Efektler: ok ve saplanma, beyazdan sabaha geçiş, sis, çiy, toz, yaprak, göz parlaması, az kan | başladı (1 Ocak, 07:20) |
 | 4 | Göktürk oyunculuğu: iskelet hareketi | başladı (07:30), yüz ve kumaş genç Göktürk hazır olunca |

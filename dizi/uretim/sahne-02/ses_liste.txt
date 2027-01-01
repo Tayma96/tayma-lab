@@ -1,0 +1,283 @@
+# Bölüm 1, sahne 2 "uyanış ve goblin": bütün seslerin anı. Değiştir, sonra: python3 karma.py   (kural açıklaması karma.py başında)
+!sure 1718/24
+!hedef -15.5
+# izler: dünya metresi (çekim planındaki "Yerler"), z ağız/göğüs hizası
+!iz gk 0 0,-.7,.2 4.58 0,-.6,.3 5.5 0,-.1,.8 14.1 0,0,.8 14.75 0,.1,1.1 17 0,.2,1.35 29.33 0,.2,1.35 33.3 0,.9,1.25 38 0,.9,1.35 41 0,.1,1.35 42.7 0,-.3,1.35 44 0,-.3,1.3 45.9 0,-3.4,1 46.6 0,-3.6,.3 48.9 0,-3.5,.4 51.1 0,-5.2,1.2 53.1 0,-6.8,.5 56 0,-7.45,.5 71.6 0,-7.45,.55
+!iz gb 0 -.35,6.9,.9 27.5 -.35,6.7,.9 29.3 -.35,6.05,1 35.1 -.35,5.95,1 37.8 -.3,4.6,1 41.1 -.3,4.6,1 42.7 -.28,4,1 44.9 -.28,4,1 46.58 -.1,1.6,1 47.2 -.1,0,1 47.9 -.08,-2.3,.9 51.1 -.05,-2.6,.9 53.1 -.08,-4.3,1 56.1 -.1,-6,1 58.5 -.1,-6.45,1.1 63.5 -.1,-6.38,1.1 65 -.2,-5.7,.3 71.6 -.2,-5.7,.2
+# ok anı: 59,25-59,79 her şey kesilir, yalnız rüzgâr (ok kanalı kalır: ıslık sessizliği deler)
+!sus k1423 k1436 ruzgar ok
+# çok kısa susma: çığlıktan önceki nefes (kare 1027-1033)
+!sus k1027 k1032 ruzgar goblin
+!kis muzik 6 kus 4 ortam 2 bocek 4 efekt 3 kalp 7 cali 3 goblin 4 nefes 2
+!seviye muzik 0 0 21.3 0 22 -9 23.5 -9 24.5 0 37.9 0 38.2 -4 41 -4 41.5 0 55.3 0 55.7 -4 57.7 -4 58 0 71.6 0
+# --- kanal eğrileri
+!seviye ortam 0 -40 .9 -14 2.2 0 23.7 0 24.2 -4 26.9 -5 27.3 -12 29.3 -6 42.7 -5 43 0 59.7 -4 63.5 -9 65.5 -6 70 -3 71.2 2 71.583 -30
+!seviye kus 0 -40 1.2 -12 2.5 0 5.6 0 6.2 -14 11 -3 17 0 17.3 -9 21 0 23.7 0 23.9 -40 71.6 -40
+!seviye efekt 0 -2 35 -2 36 -4 43 -4 44 -2 52 -3 53.5 -5 59.25 -5 59.8 0 71.6 -1
+!seviye cali 0 -2 27 -1 34.5 -2 35 -4 43 -4 44 -5 53 -5 59.2 -5 71.6 -5
+!seviye bocek 0 -40 2.5 -6 23.7 0 24 -14 27 -40 59.8 -40 66 -40 68 -6 71.1 -3 71.583 -30
+!seviye ruzgar 0 -30 1.2 -6 4 0 17.2 0 17.6 4 21 4 21.5 0 26.9 0 27.15 -30 29.2 -30 30 -6 43 0 59.1 0 59.3 3 59.79 3 60.2 -4 63.5 0 66 2 70.5 7 71.3 9 71.583 -20
+
+# ================= REPLİKLER (an = wav başı, sozler.json ile aynı) =================
+2.043 | r/01_ben_masumum | gk | -18 |
+4.570 | r/02_ben_bir_sey_yapmadim | gk | -12.5 | wet=5
+7.640 | r/03_ahh_basim | gk | -15.5 |
+12.550 | r/04_neredeyim_lan_ben | gk | -17.5 |
+15.450 | r/05_memur_bey | gk | -12 | wet=7
+22.104 | r/06_ic_oldum_mu_yoksa | kafa | -16.5 | kanal=ic hp=70
+26.080 | r/07_merhaba | gk | -17.5 |
+29.670 | r/08_ufaklik_iyi_misin | gk | -17 |
+31.670 | r/09_napiyosun_orda | gk | -17 |
+38.220 | r/10_hasiktir | gk | -17 |
+39.380 | r/11_hasiktir_bu_ne_lan | gk | -13.5 |
+55.590 | r/12_dur_dur_yapma | gk | -11.5 | wet=2
+67.510 | r/13_memur_bey | gk | -19 |
+# "bey" yankısı: aynı kayıt, 0,70 sn'den itibaren. 1. yankı 1,52 sn gecikme (yaklaşık 260 m), 2. yankı daha uzak ve koyu
+k424 | r/05_memur_bey | -60,90,10 | -22 | kanal=yanki in=.70 fi=.03 fo=.25 hp=330 lp=2600 wet=-2 en=.9
+18.50 | r/05_memur_bey | 110,150,10 | -27.5 | kanal=yanki in=.74 fi=.05 fo=.3 hp=400 lp=1900 wet=0 en=.9
+19.42 | r/05_memur_bey | -160,40,10 | -34 | kanal=yanki in=.78 fi=.08 fo=.35 hp=450 lp=1400 wet=2 en=.9
+k1668 | r/05_memur_bey | -90,-160,10 | -28 | kanal=yanki in=.72 fi=.06 fo=.3 hp=380 lp=2000 wet=2 en=.9   # son planda uzaktan dönen çocuk sesi
+
+# ================= GÖKTÜRK NEFES / SÖZSÜZ =================
+1.56 | r/nefes_nefes_al1 | gk | -25 | kanal=nefes                         # keskin nefes, kare 39
+k93 | r/nefes_nefes_al2 | gk | -27 | kanal=nefes hiz=.85
+4.22 | r/nefes_irkilme | gk | -20 | kanal=nefes
+5.95 | r/nefes_soluk_panik | gk | -22 | kanal=nefes out=.62
+6.58 | r/nefes_inilti_basi | gk | -19 | kanal=nefes                       # ağrı vurur, kare 159-166
+k231 | r/nefes_nefes_son | gk | -26 | kanal=nefes
+k241 | r/nefes_hickirik2 | gk | -25 | kanal=nefes                         # el yere değer, küçük "hı"
+k282 | r/nefes_irkilme | gk | -24 | kanal=nefes hiz=1.06
+13.42 | r/nefes_ara_nefes | gk | -29 | kanal=nefes out=.2
+k369 | r/nefes_nefes_al1 | gk | -22 | kanal=nefes hiz=.92 out=.38
+21.0 | r/nefes_nefes_son | gk | -29 | kanal=nefes hiz=.8
+k571 | r/nefes_hickirik3 | gk | -27 | kanal=nefes                         # nefes kesilir
+k705 | r/nefes_nefes_son | gk | -25 | kanal=nefes hiz=.9                  # "çocukmuş": rahatlar
+37.88 | r/nefes_ara_nefes | gk | -25 | kanal=nefes
+41.1 | r/nefes_hickirik1 | gk | -24 | kanal=nefes
+k1057 | r/nefes_irkilme | gk | -17 | kanal=nefes
+44.5 | r/nefes_soluk_hizli | gk | -19 | kanal=nefes hiz=1.05 out=1.3
+k1102 | r/nefes_hickirik1 | gk | -14 | kanal=nefes hiz=.95                # düşüş "hıhh"
+46.75 | r/nefes_soluk_panik | gk | -21 | kanal=nefes
+48.42 | r/nefes_aci | gk | -10 | kanal=ses wet=4                          # bacağı kesilir
+49.12 | r/nefes_aci_icnefes | gk | -19 | kanal=nefes
+49.75 | r/nefes_soluk_hizli | gk | -19 | kanal=nefes
+51.35 | r/nefes_soluk_panik | gk | -18 | kanal=nefes hiz=1.05
+k1249 | r/nefes_hickirik1 | gk | -15 | kanal=nefes hiz=.9
+53.3 | r/nefes_soluk_hizli | kafa | -18 | kanal=nefes hiz=1.06 wet=-8      # P24 kendi gözünden: yakın nefes
+54.72 | r/nefes_soluk_panik | kafa | -18 | kanal=nefes out=.8 wet=-8
+57.78 | r/nefes_hickirik3 | gk | -18 | kanal=nefes
+58.3 | r/nefes_soluk_hizli | kafa | -19 | kanal=nefes hiz=1.12 out=.95 wet=-8
+k1575 | r/nefes_soluk_panik | gk | -20 | kanal=nefes hiz=.85               # titrek nefes, kare 1621'de durur
+66.9 | r/nefes_ara_nefes | gk | -24 | kanal=nefes hiz=.9 out=.28
+69.35 | r/nefes_nefes_son | gk | -28 | kanal=nefes hiz=.75
+
+# ================= GOBLİN (hayvan + insan boğazı, 2-4 kat) =================
+k673 | h/g_hirilti | gb | -33 | kanal=goblin in=1.6 out=2.35 hiz=.7          # silüet doğrulur: boğazda ıslak tıkırtı
+k790 | h/g_kokla | gb | -26 | kanal=goblin in=.35 out=1.2                 # koklar (P13 sonu)
+k811 | h/g_saskin2 | gb | -29 | kanal=goblin in=.18 out=.55 hiz=.7 lp=3000
+k831 | h/g_hirilti | gb | -19 | kanal=goblin in=.28 out=1.62 hiz=.9 sert=8 fo=.1       # hırıltı, 1. kat
+k831 | h/g_hirilti | gb | -23 | kanal=goblin in=.28 out=1.62 hiz=.58 lp=900 sert=6 fo=.2  # alt kat: göğüs
+35.15 | h/g_kukre | gb | -25 | kanal=goblin in=.15 out=1.2 hiz=.8 fi=.15 fo=.3
+k862 | h/g_kokla | gb | -23 | kanal=goblin in=.35 out=1.2 hiz=.95
+k893 | h/g_hirilti | gb | -23 | kanal=goblin in=.5 out=1.55 hiz=.85 sert=6 fo=.2
+k940 | h/g_hirilti | gb | -31 | kanal=goblin in=1.6 out=2.3 hiz=.8
+41.4 | h/g_kukre | gb | -27 | kanal=goblin in=.15 out=1.2 hiz=.72 fi=.2 fo=.1
+42.78 | h/g_kokla | gb | -28 | kanal=goblin in=.72 out=1.12 hiz=1.5 fo=.06     # çığlıktan önce içe çeker
+k1034 | h/g_ciglik1 | gb | -13 | kanal=goblin in=.34 out=1.9 hiz=.88 sert=4 wet=6 fo=.1     # çığlık: 1 boğaz
+k1034 | h/g_kukre | gb | -14 | kanal=goblin in=1.18 out=2.3 hiz=.72 wet=4 fo=.3             # 2 kükreme, alt
+k1036 | h/g_ciglik2 | gb | -18 | kanal=goblin in=.1 out=1.48 hiz=.97 hp=900 wet=6 fo=.1     # 3 tiz domuz
+45.3 | h/g_ciglik2 | gb | -20 | kanal=goblin in=1.6 out=1.95 hiz=.85
+k1108 | h/g_ciglik2 | gb | -19 | kanal=goblin in=1.6 out=1.95 hiz=.78
+k1130 | h/g_kukre | gb | -14.5 | kanal=goblin in=1.2 out=2.0 hiz=.95 fo=.15                 # sıçrar
+k1130 | h/g_ciglik2 | gb | -17 | kanal=goblin in=.1 out=.9 hiz=1.06 fo=.15
+48.15 | h/g_saskin1 | gb | -19 | kanal=goblin in=.15 out=.7 hiz=.9
+k1186 | h/g_asil | gb | -19 | kanal=goblin in=.35 out=1.65 hiz=1.2 sert=4                  # bıçağı çekmeye asılır
+k1186 | h/g_hirilti | gb | -25 | kanal=goblin in=.3 out=1.6 hiz=1.2 lp=1500
+51.3 | h/g_hirilti | gb | -22 | kanal=goblin in=.3 out=1.6 hiz=.95 sert=6
+52.9 | h/g_kokla | gb | -24 | kanal=goblin in=.35 out=1.2 hiz=.9
+53.95 | h/g_hirilti | gb | -20 | kanal=goblin in=.28 out=1.62 hiz=.85 sert=8 fo=.2
+56.35 | h/g_hirilti | gb | -26 | kanal=goblin in=.28 out=2.3 hiz=.85 sert=8 fo=.2
+k1393 | h/g_kukre | gb | -15.5 | kanal=goblin in=.3 out=1.9 hiz=1.3 fi=.1                   # bıçak kalkar, kükreme yükselir, kesilir
+k1397 | h/g_ciglik1 | gb | -18 | kanal=goblin in=.34 out=1.5 hiz=.8 fi=.25
+k1440 | h/g_saskin1 | gb | -18 | kanal=goblin in=.15 out=.75 hiz=.9 wet=-3                     # kısa şaşkın ses
+k1462 | h/g_saskin2 | gb | -25 | kanal=goblin in=.45 out=.84 hiz=1.02 lp=2600
+k1484 | h/g_bogulma | gb | -19 | kanal=goblin in=.6 out=1.45 hiz=.92 fo=.05                 # ağzında kan, boğuk
+k1506 | h/g_bogulma | gb | -15.5 | kanal=goblin in=.58 out=.95 hiz=1.15                   # ikinci ok: kesik
+63.0 | h/g_bogulma | gb | -23 | kanal=goblin in=1.45 out=2.12 hiz=.9
+k1537 | h/g_bogulma | gb | -21 | kanal=goblin in=2.28 out=3.7 hiz=.85 fo=.5              # son soluk
+
+# ================= OK =================
+k1436 | e/k_ok_vinla | -1.9,-10.6,1.2>-.2,-6.6,1.05 | -13 | kanal=ok vur=.29 en=1 wet=-4       # kulağın yanından ıslık
+k1436 | h/ok1 | gb | -10.5 | kanal=ok in=.3 vur=.385 wet=2                                   # saplanma: ön ses
+k1436 | h/tak2 | gb | -13 | kanal=ok in=.33 vur=.38 hiz=.8 lp=2200                            # et/göğüs, tok
+k1437 | e/k_ok_titre | gb | -18 | kanal=ok wet=-3                                              # gövde titrer
+k1504 | h/ok2 | -3.4,-12,1.3>-.1,-6.5,1.1 | -15 | kanal=ok in=.1 vur=.34 en=1 wet=3 hp=120      # ikinci: daha uzak, yandan
+k1504 | h/tak1 | gb | -14.5 | kanal=ok in=.2 vur=.255 hiz=.9 lp=3200 wet=1
+k1505 | e/k_ok_titre | gb | -22 | kanal=ok hiz=1.12
+59.35 | h/gomlek | -5.5,-15.5,1.4 | -38 | kanal=ok in=.5 out=.9 lp=2500                         # uzakta bir yay gerilir gibi, belli belirsiz
+
+# ================= ÇEVRE =================
+0 | h/orman | genis | -37 | kanal=ortam dongu=71.5834 fi=.5 hp=60
+0 | h/kuslar | genis | -34 | kanal=kus dongu=26 in=.3 out=9.7 hp=1200 fi=1
+10.4 | e/tarla_kusu | -14,18,6 | -35 | kanal=kus wet=8
+18.6 | e/tarla_kusu | 20,30,8 | -35 | kanal=kus wet=8 hiz=.92
+0 | e/ruzgar_bozkir | genis | -35 | kanal=ruzgar dongu=71.5834 in=.2 out=8.5 fi=.4 lp=2600
+0 | e/k_bocek | genis | -43 | kanal=bocek dongu=71.5834 in=.05 out=11.5
+9.6 | e/k_sinek | .9,.9,.6>-.7,-.4,.5 | -36 | kanal=efekt en=1                                  # böcek geçer (kare 240-)
+k593 | e/k_sinek | 1.5,1.2,1.5>-1.2,.3,1.4 | -38 | kanal=efekt en=1 hiz=1.15
+k136 | h/kus_surusu | -4,3,1.5>-5,-8,5 | -19 | kanal=kus_kalkis in=.5 wet=0 en=1 hiz=.95               # bağırınca kuşlar kalkar, resimde soldan sağa
+k862 | h/kus_surusu | -2,7,2>-7,10,6 | -27 | kanal=kus_kalkis in=.55 out=1.5 hiz=1.15 wet=6 fo=.4    # iki kuş
+k1046 | h/kus_surusu | 10,16,8>18,24,14 | -27 | kanal=kus_kalkis in=.55 out=2.6 lp=2500 wet=10 hiz=.8 fo=.6   # uzakta, çığlıkla
+16.6 | h/kus_surusu | -12,10,8>-25,20,16 | -31 | kanal=kus_kalkis in=.6 out=2.4 lp=2200 wet=10 hiz=.9 fo=.6
+
+# ================= HAREKET SESLERİ =================
+0 | e/k_beyaz | genis | -27 | kanal=efekt wet=0 fi=.12                         # beyazdan açılış
+k44 | e/su_damlasi | gk | -26 | kanal=efekt hiz=.8 wet=4                # çiy damlası
+k55 | h/gomlek | gk | -28 | kanal=efekt in=.7 out=1.2                   # kol alnına
+k93 | h/surun | gk | -33 | kanal=efekt in=1.0 out=1.9 hiz=.9             # ot, sırt
+k110 | h/gomlek | gk | -22 | kanal=efekt in=2.1 out=3.1 hiz=1.25          # doğrulur
+k112 | h/cali | gk | -27 | kanal=efekt in=.35 out=1.0 hiz=1.2            # otlar, çiy
+k118 | e/su_damlasi | gk+.3,.2,0 | -33 | kanal=efekt hiz=1.1
+k123 | e/su_damlasi | gk+-.4,.1,0 | -35 | kanal=efekt hiz=1.3
+k159 | e/k_kulak | kafa | -35 | kanal=efekt                             # başa ağrı vurur: çınlama
+k160 | e/kalp_1 | kafa | -27 | kanal=kalp lp=300
+k167 | h/gomlek | gk | -27 | kanal=efekt in=.55 out=1.0 hiz=1.2          # başını tutar
+k193 | e/k_kulak | kafa | -40 | kanal=efekt hiz=.9
+k241 | h/adim | gk+.3,0,-.7 | -25 | kanal=efekt in=.55 out=.95 hiz=1.1    # avuç ıslak toprağa
+k259 | h/surun | .32,-.05,.03 | -24 | kanal=efekt in=1.3 out=2.35 hiz=1.15   # parmaklar yosun ve toprakta
+k266 | h/bicak_cik | .32,-.05,.03 | -31 | kanal=efekt in=.48 out=.95 hiz=.8
+k282 | h/surun | .32,-.05,.1 | -24 | kanal=efekt in=.33 out=.58 hiz=1.2     # el irkilip çekilir
+k300 | h/gomlek | gk | -31 | kanal=efekt in=.55 out=1.5
+k340 | h/gomlek | gk | -24 | kanal=efekt in=2.1 out=3.2 hiz=1.1           # ayağa kalkar
+k343 | h/surun | gk+0,0,-.8 | -28 | kanal=efekt in=.35 out=.56
+k356 | h/adim | gk+0,0,-1 | -24 | kanal=efekt in=.55 out=.95
+k363 | h/adim | gk+0,0,-1 | -25 | kanal=efekt in=1.3 out=1.7
+k376 | h/gomlek | gk | -29 | kanal=efekt in=.9 out=2.6                    # gömlek rüzgârda
+k440 | h/gomlek | gk | -35 | kanal=efekt in=.9 out=3.5
+k527 | r/nefes_hickirik2 | gk | -31 | kanal=efekt hiz=.7 lp=1400            # yutkunma yerine boğuk küçük ses
+# çalı: önce BAŞKA çalı (sağda), sonra sessizlik, sonra ortadaki aralık, sonra yaklaşır
+k571 | h/cali | 2.1,5.6,.6 | -25 | kanal=cali in=.38 out=.95 wet=4 hiz=1.1
+k592 | h/cali | 2.1,5.6,.6 | -20 | kanal=cali in=1.5 out=2.15 wet=3 en=1
+k600 | e/su_damlasi | 1.9,5.3,.3 | -34 | kanal=cali hiz=1.2
+k611 | h/cali | -.35,6.9,.6 | -27 | kanal=cali in=2.55 out=2.95 wet=3 hiz=.9 en=1
+k640 | h/cali | -.35,6.8,.5 | -32 | kanal=cali in=.5 out=.95 hiz=.75 lp=3500 wet=3
+k661 | h/adim | gb+0,0,-.9 | -20 | kanal=cali in=1.85 out=2.3 hiz=.72 lp=4500                # ağır ıslak adım
+k664 | h/dal | gb+0,0,-.9 | -18 | kanal=cali lp=8000 in=.2 vur=.265 wet=6                    # dal kırılır
+k674 | h/cali | gb | -20 | kanal=cali in=1.45 out=2.5 hiz=.85                       # silüet yaprakların arasından doğrulur
+k691 | h/adim | gb+0,0,-.9 | -23 | kanal=cali in=.5 out=.95 hiz=.75 lp=4500
+k694 | h/cali | gb | -23 | kanal=cali in=.38 out=.95
+k714 | h/adim | gk+0,0,-1.1 | -25 | kanal=efekt in=.55 out=.95                       # Göktürk bir adım
+k751 | h/adim | gk+0,0,-1.1 | -25 | kanal=efekt in=1.9 out=2.3 hiz=1.05
+k762 | h/gomlek | gk | -30 | kanal=efekt in=.55 out=1.1                            # elini uzatır
+k775 | h/cali | gb | -31 | kanal=cali in=2.6 out=2.95 hiz=.8 lp=3500
+k803 | h/cali | gb | -33 | kanal=cali in=2.9 out=3.5 hiz=.8
+k843 | h/cali | gb | -16.5 | kanal=cali in=1.5 out=3.0 hiz=.95                        # eğreltiler yarılır
+k857 | h/adim | gb+0,0,-.9 | -19 | kanal=cali in=.5 out=.95 hiz=.7 lp=4500
+k863 | h/adim | gb+0,0,-.9 | -18.5 | kanal=cali in=1.9 out=2.3 hiz=.7 lp=4500
+k866 | h/bicak2 | gb | -26 | kanal=cali in=.3 out=.5 hiz=1.3 hp=900                    # kumaş dala takılır, kurtulur
+k870 | h/adim | gb+0,0,-.9 | -18.5 | kanal=cali in=1.3 out=1.75 hiz=.72 lp=4500
+k876 | h/adim | gb+0,0,-.9 | -18 | kanal=cali in=3.05 out=3.45 hiz=.7 lp=4500
+k893 | h/gomlek | gb | -28 | kanal=efekt in=.55 out=.9 hiz=1.6                       # bıçağı elinde çevirir
+k900 | h/bicak_cik | gb | -29 | kanal=efekt in=.28 out=.4 hiz=1.7 hp=2500
+# geri geri adımlar
+k922 | h/adim | gk+0,0,-1.2 | -22 | kanal=efekt in=.55 out=.95
+k933 | h/adim | gk+0,0,-1.2 | -23 | kanal=efekt in=1.3 out=1.7
+k942 | h/adim | gb+0,0,-.9 | -22 | kanal=cali in=1.9 out=2.35 hiz=.72 lp=4500
+k953 | h/adim | gk+0,0,-1.2 | -22 | kanal=efekt in=1.9 out=2.3
+k966 | h/adim | gk+0,0,-1.2 | -22 | kanal=efekt in=2.5 out=2.9
+k978 | h/adim | gk+0,0,-1.2 | -21 | kanal=efekt in=3.05 out=3.4
+k981 | h/surun | gk+0,0,-1.3 | -20 | kanal=efekt in=.33 out=.58                     # topuk takılır
+k988 | h/adim | gk+0,0,-1.3 | -21 | kanal=efekt in=.15 out=.5 hiz=1.2                 # ayakkabı topuktan kalkar, oturur
+k998 | h/adim | gk+0,0,-1.3 | -20 | kanal=efekt in=.55 out=.9 hiz=.95
+k1001 | h/gomlek | gk+0,0,-1.1 | -26 | kanal=efekt in=.6 out=1.15                     # paça düşer
+k1008 | h/adim | gb+0,0,-.9 | -20 | kanal=cali in=.5 out=.95 hiz=.7 lp=4500
+k1018 | h/adim | gb+0,0,-.9 | -19 | kanal=cali in=1.9 out=2.35 hiz=.7 lp=4500
+# kovalamaca
+k1057 | h/gomlek | gk | -21 | kanal=efekt in=2.1 out=2.8 hiz=1.4                      # döner
+k1066 | h/kosu | gk+0,0,-1.1 | -16 | kanal=efekt in=.62 out=.95 vur=.7
+k1076 | h/kosu | gk+0,0,-1.1 | -16 | kanal=efekt in=.95 out=1.28 vur=1.02
+k1086 | h/kosu | gk+0,0,-1.1 | -15 | kanal=efekt in=1.3 out=1.6 vur=1.35
+k1095 | h/kosu | gk+0,0,-1.1 | -15 | kanal=efekt in=1.6 out=1.95 vur=1.66
+k1083 | h/adim | gb+0,0,-.9 | -20 | kanal=cali in=.55 out=.9 hiz=1.15 lp=4500
+k1088 | h/adim | gb+0,0,-.9 | -20 | kanal=cali in=1.35 out=1.7 hiz=1.15 lp=4500
+k1093 | h/adim | gb+0,0,-.9 | -19 | kanal=cali in=1.9 out=2.25 hiz=1.15 lp=4500
+k1098 | h/adim | gb+0,0,-.9 | -19 | kanal=cali in=3.05 out=3.4 hiz=1.15 lp=4500
+k1103 | h/adim | gb+0,0,-.9 | -18 | kanal=cali in=.55 out=.9 hiz=1.1 lp=4500
+k1108 | h/adim | gb+0,0,-.9 | -18 | kanal=cali in=1.9 out=2.25 hiz=1.1 lp=4500
+k1113 | h/adim | gb+0,0,-.9 | -17 | kanal=cali in=1.35 out=1.7 hiz=1.1 lp=4500
+k1118 | h/adim | gb+0,0,-.9 | -17 | kanal=cali in=3.05 out=3.4 hiz=1.1 lp=4500
+k1097 | h/surun | gk+0,0,-1 | -18 | kanal=efekt in=.33 out=.58 hiz=1.1                # takılır
+k1104 | h/dusus2 | gk+0,0,-.2 | -12 | kanal=efekt in=.4 vur=.49 wet=2                  # yüzüstü düşer
+k1104 | e/govde_dusus | gk+0,0,-.2 | -17 | kanal=efekt vur=.098 lp=400
+k1108 | h/surun | gk+0,0,-.2 | -22 | kanal=efekt in=1.3 out=2.35 hiz=1.2
+k1122 | h/adim | gb+0,0,-.9 | -17 | kanal=cali in=1.9 out=2.25 hiz=1.1 lp=4500
+k1127 | h/adim | gb+0,0,-.9 | -16 | kanal=cali in=3.05 out=3.4 hiz=.95 lp=4500
+k1131 | h/gomlek | -.1,-1.2,1.6>-.05,-3,.6 | -20 | kanal=efekt in=2.1 out=3.0 hiz=1.5       # havada: kumaş, hava
+# bıçak
+k1148 | h/devril | -.05,-2.6,.3 | -15 | kanal=efekt in=.3 vur=.42 hiz=1.1                     # goblin iner
+k1153 | h/bicak2 | .11,-3.03,.1 | -18 | kanal=efekt in=.3 out=.5 hiz=1.35 hp=700               # kumaş kesilir
+k1156 | h/bicak1 | .11,-3.03,.05 | -12 | kanal=efekt in=.2 vur=.25                             # toprağa saplanır
+k1156 | e/govde_dusus | .11,-3.03,.05 | -19 | kanal=efekt vur=.098 lp=260 hiz=1.3
+k1159 | h/bicak2 | .11,-3.03,.1 | -16.5 | kanal=efekt in=.33 out=.55 hiz=.7 hp=500 fo=.12          # kumaş yırtılır
+k1176 | h/surun | gk+0,0,-.4 | -20 | kanal=efekt in=.33 out=2.35 hiz=1.3                       # yerden kalkmaya çalışır
+k1186 | h/bicak_cik | -.05,-2.8,.1 | -27 | kanal=efekt in=.48 out=.95 hiz=.6                      # bıçak toprakta gıcırdar
+k1213 | h/bicak_cik | -.05,-2.8,.3 | -14 | kanal=efekt in=.26 vur=.31 wet=3                     # "çat", bıçak çıkar
+k1192 | h/kosu | gk+0,0,-1 | -18 | kanal=efekt in=.95 out=1.28 vur=1.02 hiz=.95                   # topallar: bir sağlam
+k1200 | h/surun | gk+0,0,-1 | -21 | kanal=efekt in=1.0 out=1.45 hiz=1.3                         # bir sürüyen
+k1205 | h/kosu | gk+0,0,-1 | -18 | kanal=efekt in=1.6 out=1.95 vur=1.66
+k1213 | h/surun | gk+0,0,-1 | -22 | kanal=efekt in=1.0 out=1.45 hiz=1.3
+k1219 | h/kosu | gk+0,0,-1 | -18 | kanal=efekt in=.95 out=1.28 vur=1.02
+k1229 | h/kosu | gk+0,0,-1 | -17 | kanal=efekt in=1.95 out=2.25 vur=2.0
+k1236 | h/surun | gk+0,0,-1 | -20 | kanal=efekt in=1.0 out=1.45 hiz=1.3
+k1242 | h/kosu | gk+0,0,-.8 | -17 | kanal=efekt in=2.58 out=2.85 vur=2.62
+k1233 | h/adim | gb+0,0,-.9 | -21 | kanal=cali in=.5 out=.95 hiz=.8 lp=4500
+k1248 | h/adim | gb+0,0,-.9 | -20 | kanal=cali in=1.9 out=2.35 hiz=.8 lp=4500
+k1253 | h/dusus1 | gk+0,0,-.2 | -13 | kanal=efekt in=.1 vur=.195 wet=2                         # diz boşalır, düşer
+k1253 | e/govde_dusus | gk+0,0,-.2 | -18 | kanal=efekt vur=.098 lp=380
+k1260 | h/gomlek | gk | -23 | kanal=efekt in=2.1 out=3.0 hiz=1.2                              # sırtüstü döner
+# geri geri sürünme
+k1279 | h/surun | gk+0,.9,-.4 | -19 | kanal=efekt in=1.0 out=2.35 hiz=1.5
+k1299 | h/surun | gk+0,.9,-.4 | -18 | kanal=efekt in=1.0 out=2.35 hiz=1.45
+k1305 | h/bicak2 | gk+.2,.9,-.4 | -25 | kanal=efekt in=.33 out=.55 hiz=.8 hp=900                  # ot kopar
+k1323 | h/surun | gk+0,.9,-.4 | -18 | kanal=efekt in=.33 out=.58                               # topuk kayar
+k1284 | h/adim | gb+0,0,-.9 | -20 | kanal=cali in=.5 out=.95 hiz=.66 lp=4500
+k1304 | h/adim | gb+0,0,-.9 | -19 | kanal=cali in=1.9 out=2.35 hiz=.66 lp=4500
+k1325 | h/adim | gb+0,0,-.9 | -18 | kanal=cali in=.5 out=.95 hiz=.64 lp=4500
+k1345 | h/adim | gb+0,0,-.9 | -17 | kanal=cali in=1.9 out=2.35 hiz=.64 lp=4500
+k1356 | h/surun | gk+0,.5,-.3 | -23 | kanal=efekt in=1.3 out=2.3 hiz=1.1
+k1393 | h/gomlek | gb | -24 | kanal=efekt in=2.1 out=3.1                                    # kol kalkar
+# kalp: P24-P26 (sessizlikte susar), sonra ağır ağır döner
+53.25 | e/kalp_1 | kafa | -20 | kanal=kalp
+53.78 | e/kalp_2 | kafa | -20 | kanal=kalp
+54.30 | e/kalp_1 | kafa | -19 | kanal=kalp
+54.80 | e/kalp_2 | kafa | -19 | kanal=kalp
+55.28 | e/kalp_1 | kafa | -19 | kanal=kalp
+55.74 | e/kalp_2 | kafa | -19 | kanal=kalp
+56.20 | e/kalp_1 | kafa | -18 | kanal=kalp
+56.65 | e/kalp_2 | kafa | -18 | kanal=kalp
+57.08 | e/kalp_1 | kafa | -18 | kanal=kalp
+57.50 | e/kalp_2 | kafa | -18 | kanal=kalp
+57.90 | e/kalp_1 | kafa | -17 | kanal=kalp
+58.28 | e/kalp_2 | kafa | -17 | kanal=kalp
+58.64 | e/kalp_1 | kafa | -17 | kanal=kalp
+58.98 | e/kalp_2 | kafa | -16 | kanal=kalp
+61.2 | e/kalp_1 | kafa | -27 | kanal=kalp
+64.3 | e/kalp_2 | kafa | -28 | kanal=kalp
+65.3 | e/kalp_1 | kafa | -29 | kanal=kalp
+# goblin yıkılır
+k1473 | h/surun | gb | -31 | kanal=efekt in=1.0 out=1.5 hiz=1.3                              # parmağı oka değer
+k1494 | e/su_damlasi | gb+0,0,-.6 | -28 | kanal=efekt hiz=.62 lp=2500                           # kan damlar
+k1519 | h/adim | gb+0,0,-.9 | -22 | kanal=efekt in=.5 out=.95 hiz=.7 lp=4500                           # sendeler
+k1535 | h/bicak_cik | -.2,-6.1,.1 | -21 | kanal=efekt in=.29 vur=.31 hiz=1.25 wet=3               # bıçak düşer
+k1552 | h/devril | -.2,-5.8,.2 | -13.5 | kanal=efekt in=.25 vur=.42 hiz=.88 wet=4                # sırtüstü devrilir
+k1552 | e/govde_dusus | -.2,-5.8,.2 | -18 | kanal=efekt vur=.098 lp=300 hiz=.85
+k1558 | h/cali | -.2,-5.4,.2 | -31 | kanal=efekt in=2.9 out=3.6 hiz=.85                         # otlar kapanır
+k1585 | h/surun | gk+0,0,-.3 | -29 | kanal=efekt in=1.3 out=2.3                               # okçuya döner
+k1668 | h/gomlek | -5.5,-15.5,1.2 | -37 | kanal=efekt in=.55 out=2.4 wet=6                       # yay iner, pelerin
+
+# ================= MÜZİK (kendi bestem, uret.py) =================
+1.2 | m/m_bosluk | genis | -32 |
+18.9 | m/m_aylar | genis | -17.5 |
+k661 | m/m_gerilim | genis | -24 |
+44.0 | m/m_kovala | genis | -17 |
+65.62 | m/m_merak | genis | -19.5 |
