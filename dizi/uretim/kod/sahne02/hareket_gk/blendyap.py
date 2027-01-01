@@ -16,3 +16,6 @@ m.polygons.foreach_set('material_index',[int({0:0,9:0,10:0,1:1,4:1,5:1,6:1,2:2,7
 import uygula; z=uygula.uygula(r); uygula.denetle(r,z)
 import importlib
 K=json.load(open(S+'s2/senaryo/kameralar.json')); bpy.ops.wm.save_as_mainfile(filepath=H+'gk_hareket.blend',compress=True); print('TAMAM')
+
+f=lambda x,y:.06*np.sin(1.3*x+.4)*np.cos(1.1*y)+.03*np.sin(3.1*y+x)
+z2=uygula.uygula(r,zemin=f); print('ARAZI denemesi (kaydedilmedi)'); uygula.denetle(r,z2)

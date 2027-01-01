@@ -32,19 +32,37 @@ def agirlik(R):
         if i<len(R)-1: a,b=r[-1][0],R[i+1][0][0]; w*=1-sm((T-a)/(b-a))
         W.append(w)
     return W
+CARP=[(1095,1116),(1247,1262)]
+CW=np.zeros(NF)
+for _a,_b in CARP: CW=np.maximum(CW,sm((T-_a+4)/4)*sm((_b+4-T)/4))
+def puruz(a,s,carp=.45):
+    "gecis yumusatma: carpmada az, disarida s kare"
+    w=(1-CW)[:,None] if a.ndim>1 else 1-CW; return yum(a,s)*w+yum(a,carp)*(1-w)
+def puruzD(D,s):
+    q=Ro.from_matrix(D).as_quat()
+    for i in range(1,len(q)): q[i]*=-1 if q[i]@q[i-1]<0 else 1
+    return Ro.from_quat(puruz(q,s)).as_matrix()
+def yay(p,w0=15.,ze=.62,on=2):
+    "ardindan gelen hareket: hedefi sonumlu yay izler (az tasma, oturma), gecikme 'on' kare onden giderek kapanir"
+    h=1/96.; x=p[0].copy(); v=np.zeros(p.shape[1]); o=np.zeros_like(p); g=np.r_[p[on:],np.repeat(p[-1:],on,0)]
+    for i in range(len(p)):
+        for _ in range(4): v+=h*(w0*w0*(g[i]-x)-2*ze*w0*v); x=x+h*v
+        o[i]=x
+    return o
 def el(ks,K):
     R=kosular(ks,lambda k:(k[1],k[3] is None)); W=agirlik(R); sg=1 if K=='L' else -1; E=EL[K]; av=E['av']; par=[]
     for r in R:
-        sp=r[0][1]; M=np.array([sg,-1,1.]) if sp!='w' else np.ones(3); p=ip([(k[0],np.array(k[2])*M) for k in r]); q=None
-        if r[0][3] is not None: q=iq([(k[0],cerceve(np.array(k[3],float)*M,np.array(k[4],float)*M)@E['T'].T) for k in r])
+        sp=r[0][1]; M=np.array([sg,-1,1.]) if sp!='w' else np.ones(3); p=ip([(k[0],np.array(k[2])*M) for k in r]); p=yay(p) if sp=='c' else puruz(p,.8) if sp!='w' else p; q=None
+        if r[0][3] is not None: q=puruzD(iq([(k[0],cerceve(np.array(k[3],float)*M,np.array(k[4],float)*M)@E['T'].T) for k in r]),1.2)
         par.append((sp,p,q))
     def fn(c):
         tw=np.zeros((NF,3)); do=np.zeros(NF); D=None
         for (sp,p,q),w in zip(par,W):
-            S_={'w':np.repeat(np.eye(3)[None],NF,0),'c':c['Dg'],'h':c['Dk'],'p':c['D'][:,0]}[sp]; o={'w':0,'c':c['om'],'h':c['goz'],'p':c['X'][:,0]}[sp]; P=np.einsum('fab,fb->fa',S_,p)+o
+            S_={'w':np.repeat(np.eye(3)[None],NF,0),'c':c['Dg'],'h':c['Dk'],'p':c['D'][:,0],'u':c['D'][:,IX['LeftUpLeg']],'b':c['D'][:,IX['LeftLeg']]}[sp]; o={'w':0,'c':c['om'],'h':c['goz'],'p':c['X'][:,0],'u':c['X'][:,IX['LeftLeg']],'b':c['X'][:,IX['LeftLeg']]}[sp]; P=np.einsum('fab,fb->fa',S_,p)+o
             if q is not None: DD=S_@q; P=P-np.einsum('fab,b->fa',DD,av); D=DD if D is None else karis(D,DD,np.where(do+w>1e-6,w/(do+w+1e-9),0)); do=do+w
             tw+=w[:,None]*P
-        return tw,(D if D is not None else c['Dg']),np.clip(do,0,1)
+        v=np.linalg.norm(np.gradient(tw,axis=0),axis=1)*1000; w=yum(sm((v-10)/30),1.)*(1-CW*.6); tw=tw+(yum(tw,1.5)-tw)*w[:,None]; D=D if D is not None else c['Dg']; D=karis(D,puruzD(D,1.5),w)
+        return tw,D,np.clip(yum(do,1.),0,1)
     return fn
 AN=XR[IX['LeftFoot']]; 
 def ayak(ks,K,kay):
@@ -57,6 +75,8 @@ def ayak(ks,K,kay):
             h=iq([(k[0],yon(k[3][0])) for k in r]); pv=np.where(pi[:,None]>0,ball,heel); pp=p+np.einsum('fab,fb->fa',h,pv-ref)+np.einsum('fab,fb->fa',q,an-pv); qs=q@Rx(-np.maximum(pi,0)*kay); ps=p+np.einsum('fab,fb->fa',h,pv-ref)+np.einsum('fab,fb->fa',qs,an-pv)
         else: pp=p;qs=q;ps=p
         g=np.where(to+w>1e-6,w/(to+w+1e-9),0); D=q if D is None else karis(D,q,g); Ds=qs if Ds is None else karis(Ds,qs,g); to+=w; P+=w[:,None]*pp; Ps+=w[:,None]*ps; pt+=w*np.clip(pi,0,40)*.55
+    dz=np.linalg.norm(np.gradient(P,axis=0),axis=1)*1000+np.linalg.norm(np.gradient(D.reshape(NF,9),axis=0),axis=1)*40; w=yum(sm((dz-1.5)/8),1.)*(1-CW*.5)*(1-sm((T-1140)/4)*sm((1172-T)/4))  # yalniz havadaki ayak
+    P=P+(yum(P,1.15)-P)*w[:,None]; Ps=Ps+(yum(Ps,1.15)-Ps)*w[:,None]; D=karis(D,puruzD(D,1.3),w); Ds=karis(Ds,puruzD(Ds,1.3),w); pt=yum(pt,1.)
     return (P,D,pt),(Ds,Ps)
 class Yuru:
     "ayak anahtar listesi + adim yardimcisi"

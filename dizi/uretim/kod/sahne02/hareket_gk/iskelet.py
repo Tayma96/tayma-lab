@@ -18,8 +18,8 @@ L1={};L2={}
 for s in('Left','Right'):
     L1['A'+s[0]]=np.linalg.norm(XR[IX[s+'ForeArm']]-XR[IX[s+'Arm']]); L2['A'+s[0]]=np.linalg.norm(XR[IX[s+'Hand']]-XR[IX[s+'ForeArm']])
     L1['B'+s[0]]=np.linalg.norm(XR[IX[s+'Leg']]-XR[IX[s+'UpLeg']]); L2['B'+s[0]]=np.linalg.norm(XR[IX[s+'Foot']]-XR[IX[s+'Leg']])
-def iki(a,t,p,l1,l2):
-    u=t-a; d=np.linalg.norm(u,axis=-1); u=nr(u); dc=np.clip(d,abs(l1-l2)+.02,(l1+l2)*.9985); x=(dc**2+l1**2-l2**2)/(2*dc); h=np.sqrt(np.maximum(l1**2-x**2,0)); e=nr(p-(p*u).sum(-1,keepdims=True)*u); return a+u*x[:,None]+e*h[:,None], a+u*dc[:,None], e, d-dc
+def iki(a,t,p,l1,l2,yu=.94):
+    u=t-a; d=np.linalg.norm(u,axis=-1); u=nr(u); Lm=(l1+l2)*.9985; da=(l1+l2)*yu; dc=np.where(d>da,da+(Lm-da)*(1-np.exp(-np.maximum(d-da,0)/(Lm-da))),np.maximum(d,abs(l1-l2)+.02)); x=(dc**2+l1**2-l2**2)/(2*dc); h=np.sqrt(np.maximum(l1**2-x**2,0)); e=nr(p-(p*u).sum(-1,keepdims=True)*u); return a+u*x[:,None]+e*h[:,None], a+u*dc[:,None], e, d-dc
 # --- el verisi
 EL={}
 for s in('Left','Right'):
@@ -36,6 +36,14 @@ def hesapla(c):
     poz(I['Neck']); D[:,I['Neck']]=Dg@Ro.from_rotvec(rel*.45,degrees=True).as_matrix(); poz(I['Head']); D[:,I['Head']]=Dg@Ro.from_rotvec(rel,degrees=True).as_matrix()
     Dk=D[:,I['Head']]; goz=X[:,I['Head']]+np.einsum('fab,b->fa',Dk,GOZ-XR[I['Head']]); c['goz']=goz; c['uzama']={}
     for s in('Left','Right'):
+        k=s[0]; sg=1 if k=='L' else -1
+        ju,jl,jt,jo=[I[s+q] for q in('UpLeg','Leg','Foot','ToeBase')]; poz(ju); an,Da,par=c['ay'+k]; kp=c['diz'+k]*[sg,-1,1]; pole=np.einsum('fab,fb->fa',c['Dpel'],kp)
+        ax_=nr(an-X[:,ju]); best=[]; aci=np.arange(-90,91,12.)
+        for q in aci: kk=iki(X[:,ju],an,Ro.from_rotvec(ax_*q,degrees=True).apply(pole),L1['B'+k],L2['B'+k],.985)[0]; best.append((q/40)**2+np.maximum(0,.068-kk[:,2])*300)
+        best=np.stack(best,1); w_=np.exp(-4*(best-best.min(1,keepdims=True))); pole=Ro.from_rotvec(ax_*yum((w_*aci).sum(1)/w_.sum(1),1.6)[:,None],degrees=True).apply(pole)
+        kn,bi,e,uz=iki(X[:,ju],an,pole,L1['B'+k],L2['B'+k],.985); c['uzama']['B'+k]=uz; c['ayk'+k][1][:]+=bi-an; u=nr(kn-X[:,ju]); f=nr(bi-kn); h=np.cross(e,u); hx=np.array([1.,0,0]); ur=nr(XR[jl]-XR[ju]); fr=nr(XR[jt]-XR[jl])
+        D[:,ju]=cerceve(u,h)@cerceve(ur,hx).T; X[:,jl]=kn; D[:,jl]=cerceve(f,h)@cerceve(fr,hx).T; X[:,jt]=bi; D[:,jt]=Da; poz(jo); D[:,jo]=Da@Rx(-par)
+    for s in('Left','Right'):
         k=s[0]; sg=1 if k=='L' else -1; om=c['omuz'+k]  # kaldir, one
         js,ja,jf,jh=[I[s+q] for q in('Shoulder','Arm','ForeArm','Hand')]; poz(js)
         for tur in range(2):
@@ -46,12 +54,12 @@ def hesapla(c):
         kut=c['dirsek'+k]*[sg,-1,1]; pole=np.einsum('fab,fb->fa',Dg,kut); ur=nr(XR[jf]-XR[ja]); fr=nr(XR[jh]-XR[jf]); mid=XR[jh]-XR[ja]; er=-nr(mid*((XR[jf]-XR[ja])@mid)/(mid@mid)-(XR[jf]-XR[ja])); hr=np.cross(er,ur); Tr=cerceve(fr,hr).T; ax_=nr(tw-X[:,ja]); best=None; aci=np.arange(-65,66,10.)
         for q in aci:
             po=Ro.from_rotvec(ax_*q,degrees=True).apply(pole); el,bi,e,uz=iki(X[:,ja],tw,po,L1['A'+k],L2['A'+k]); f=nr(bi-el); Df=cerceve(f,np.cross(e,nr(el-X[:,ja])))@Tr; r_=Ro.from_matrix(np.swapaxes(Df,1,2)@Dh).magnitude()*57.3; cst=(dolu*r_/55)**2+(q/45)**2+np.maximum(0,.05-el[:,2])*400; best=(cst[:,None] if best is None else np.c_[best,cst])
-        w_=np.exp(-3*(best-best.min(1,keepdims=True))); qa=yum((w_*aci).sum(1)/w_.sum(1),2.); pole=Ro.from_rotvec(ax_*qa[:,None],degrees=True).apply(pole)
+        w_=np.exp(-3*(best-best.min(1,keepdims=True))); qa=yum((w_*aci).sum(1)/w_.sum(1),3.); pole=Ro.from_rotvec(ax_*qa[:,None],degrees=True).apply(pole)
         el,bi,e,uz=iki(X[:,ja],tw,pole,L1['A'+k],L2['A'+k]); c['uzama']['A'+k]=uz
         u=nr(el-X[:,ja]); f=nr(bi-el); h=np.cross(e,u); ur=nr(XR[jf]-XR[ja]); fr=nr(XR[jh]-XR[jf]); mid=XR[jh]-XR[ja]; er=-nr(mid*((XR[jf]-XR[ja])@mid)/(mid@mid)-(XR[jf]-XR[ja])); hr=np.cross(er,ur)
         D[:,ja]=cerceve(u,h)@cerceve(ur,hr).T; X[:,jf]=el; Df=cerceve(f,h)@cerceve(fr,hr).T; X[:,jh]=bi
         gev=Df; dh=gev@Ro.from_rotvec((Ro.from_matrix(np.swapaxes(gev,1,2)@Dh).as_rotvec())*dolu[:,None]).as_matrix()
-        rv=Ro.from_matrix(dh@np.swapaxes(Df,1,2)).as_quat(); tw_=2*np.arctan2((rv[:,:3]*f).sum(1),rv[:,3]); tw_=(tw_+np.pi)%(2*np.pi)-np.pi; c['bukum'+k]=np.degrees(tw_)
+        rv=Ro.from_matrix(dh@np.swapaxes(Df,1,2)).as_quat(); tw_=2*np.arctan2((rv[:,:3]*f).sum(1),rv[:,3]); tw_=(tw_+np.pi)%(2*np.pi)-np.pi; tw_=np.unwrap(np.where(dolu>.02,tw_,0)); tw_-=np.round(np.median(tw_)/(2*np.pi))*2*np.pi; d_=np.degrees(tw_); ds_=np.sign(d_)*np.where(np.abs(d_)>75,75+25*(1-np.exp(-(np.abs(d_)-75)/25)),np.abs(d_)); ds_=np.where(np.abs(d_)>75,ds_,d_); dh=Ro.from_rotvec(f*np.radians(ds_-d_)[:,None]).as_matrix()@dh; tw_=np.radians(ds_); c['bukum'+k]=ds_; c['ham'+k]=d_
         D[:,jf]=Ro.from_rotvec(f*(tw_*.5)[:,None]).as_matrix()@Df; D[:,jh]=dh; E=EL[k]; pk=c['parmak'+k]  # kivrim, acma, basparmak, isaret
         ax=np.cross(E['f'],E['n'])
         def zinc(js,ang,sp_,ax1):
@@ -67,12 +75,6 @@ def hesapla(c):
                 r=Ro.from_rotvec(ax*ang[z][:,None],degrees=True).as_matrix(); r=acm@r if z==0 else r; X[:,j]=X[:,pj]+np.einsum('fab,b->fa',D[:,pj],XR[j]-XR[pj]); D[:,j]=D[:,pj]@r; pj=j
         pj=jh; js=[I[f'{s}HandThumb{z}'] for z in(1,2,3)]; ang=[pk[:,2]*t for t in(18,28,40)]; ko_=kaldir(js,ang,None,ax); ang=[a_-ko_*t for a_,t in zip(ang,(.7,.45,.3))]
         for z,j in enumerate(js): X[:,j]=X[:,pj]+np.einsum('fab,b->fa',D[:,pj],XR[j]-XR[pj]); D[:,j]=D[:,pj]@Ro.from_rotvec(ax*ang[z][:,None],degrees=True).as_matrix(); pj=j
-        ju,jl,jt,jo=[I[s+q] for q in('UpLeg','Leg','Foot','ToeBase')]; poz(ju); an,Da,par=c['ay'+k]; kp=c['diz'+k]*[sg,-1,1]; pole=np.einsum('fab,fb->fa',c['Dpel'],kp)
-        ax_=nr(an-X[:,ju]); best=[]; aci=np.arange(-90,91,12.)
-        for q in aci: kk=iki(X[:,ju],an,Ro.from_rotvec(ax_*q,degrees=True).apply(pole),L1['B'+k],L2['B'+k])[0]; best.append((q/40)**2+np.maximum(0,.068-kk[:,2])*300)
-        best=np.stack(best,1); w_=np.exp(-4*(best-best.min(1,keepdims=True))); pole=Ro.from_rotvec(ax_*yum((w_*aci).sum(1)/w_.sum(1),1.6)[:,None],degrees=True).apply(pole)
-        kn,bi,e,uz=iki(X[:,ju],an,pole,L1['B'+k],L2['B'+k]); c['uzama']['B'+k]=uz; c['ayk'+k][1][:]+=bi-an; u=nr(kn-X[:,ju]); f=nr(bi-kn); h=np.cross(e,u); hx=np.array([1.,0,0]); ur=nr(XR[jl]-XR[ju]); fr=nr(XR[jt]-XR[jl])
-        D[:,ju]=cerceve(u,h)@cerceve(ur,hx).T; X[:,jl]=kn; D[:,jl]=cerceve(f,h)@cerceve(fr,hx).T; X[:,jt]=bi; D[:,jt]=Da; poz(jo); D[:,jo]=Da@Rx(-par)
     return D,X
 def yum(a,s):
     from scipy.ndimage import gaussian_filter1d

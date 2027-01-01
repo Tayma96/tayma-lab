@@ -50,3 +50,8 @@ Göktürk'ün bütün replikleri yeniden okundu (Bilal Uygur, perde işlemi yok)
 - Orman yankısı uydurma model, ölçülmüş yankı değil. Yutkunma için gerçek kayıt yok, boğuk kısa bir ses kondu.
 - Anlar çekim planına göre. Çizilen görüntüde kare kayarsa liste.txt'teki k### sayısı değiştirilir.
 - Kurma süresi: 55-61 sn (makinede 4 çekirdeğe 13 iş düşerken), işlemci 36-39 sn. Sonuç: -15,7 LUFS, gerçek tepe -2,0 dB (wav), 71,5833 sn.
+
+## Sistem sesi 2. tur (v2): ölçülenler (kaynak: bant.py, onizle.py, sistem_v2.py, v2_olc.py)
+- Eski adaylarda bant DARALMAMIŞTI (8 kHz üstü payı hamla 0,4 dB içinde aynı). Ölçülen farklar: 11/17 ms gecikmeli çift her 91 Hz'te 3,5 dB dalga yapıyor; yankı, kelime aralarını -49..-69 dB'den -30 dB'ye dolduruyor; aday 2'de perde aralığı 31 yarım tondan 10'a inmiş; ham sesler de alçak (105-200 Hz) ve yavaş (2,6-3,7 hece/sn). "Telefon" izleniminin nedeni bunlar olabilir, kulakla doğrulanmadı.
+- Yeni zincir: 80 Hz altı kesik, 190 Hz gövde, 3,8 kHz netlik, 9,5 kHz üstü hava, 2,2:1 sıkıştırma, s/ş/ç freni (16 kHz'e kadar), tek kanalda silinen ince geniş çift. 8 kHz üstü payı hamdan 0,7-4,8 dB yüksek.
+- ElevenLabs Scribe ön tahmini yanıltıyor: 2,7 gösterdi, 9 sn'lik dosya başına 48-49 kesti.
