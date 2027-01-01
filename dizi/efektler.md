@@ -22,3 +22,11 @@ Instagram reel Df4_dnEuxcr (vl.wolf, Unreal Engine 5 Niagara). Tasarımı kopyal
 
 ## Dizideki karşılığı
 Göktürk'ün Kut gücü altın ve turkuaz. Hilal yerine boz kurdun pençe izi, sütunlar yerine yerden yükselen balballar (taş dikitler), çatlaklar yerine yere yayılan Göktürk harfleri. Seviye 1'de sadece avuçta sönen bir kıvılcım, tam kombo ancak yüksek seviyede.
+
+## Three.js nerede kullanılır
+Kullanıcının kararı: görsel efekt gerekince bu araçlar unutulmaz. Kaynak: instagram.com/reel/Dhh4ITWtFWs, lisanslar npm'de 31 Aralık 2026'da okundu. Henüz denenmedi.
+- **three.quarks** (MIT): kıvılcım, patlama, parçacık; büyü ve seviye atlama.
+- **postprocessing** (Zlib): stat penceresinin ışıması ve parlaklık.
+- **@takram/three-clouds, @takram/three-atmosphere** (MIT): yeni dünyanın geniş gökyüzü ve bulutları için denenecek.
+- Efekt, arkası saydam ayrı katman olarak çizilir ve Blender görüntüsünün üstüne konur. Efektin yüze ve çevreye vurduğu ışık Blender'da, aynı zamanlamayla yapılır.
+- Yüz, ten, kumaş, mekân ve mum ışığı Blender'da kalır.
