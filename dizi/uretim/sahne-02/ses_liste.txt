@@ -9,7 +9,8 @@
 # çok kısa susma: çığlıktan önceki nefes (kare 1027-1033)
 !sus k1027 k1032 ruzgar goblin
 !kis muzik 6 kus 4 ortam 2 bocek 4 efekt 3 kalp 7 cali 3 goblin 4 nefes 2
-!seviye muzik 0 0 21.3 0 22 -9 23.5 -9 24.5 0 37.9 0 38.2 -4 41 -4 41.5 0 55.3 0 55.7 -4 57.7 -4 58 0 71.6 0
+!seviye goblin 0 0 49.2 0 49.35 -5 50.85 -5 51 0 51.3 0 51.4 -4 51.9 -4 52 0 71.6 0   # imdat'a yer aç
+!seviye muzik 0 0 21.3 0 22 -9 23.5 -9 24.5 0 37.9 0 38.2 -4 41 -4 41.5 0 49.1 0 49.35 -6 50.9 -6 51.1 -2 51.4 -6 51.9 -6 52.1 0 56.1 0 56.3 -4 57.3 -4 57.6 0 71.6 0
 # --- kanal eğrileri
 !seviye ortam 0 -40 .9 -14 2.2 0 23.7 0 24.2 -4 26.9 -5 27.3 -12 29.3 -6 42.7 -5 43 0 59.7 -4 63.5 -9 65.5 -6 70 -3 71.2 2 71.583 -30
 !seviye kus 0 -40 1.2 -12 2.5 0 5.6 0 6.2 -14 11 -3 17 0 17.3 -9 21 0 23.7 0 23.9 -40 71.6 -40
@@ -19,35 +20,41 @@
 !seviye ruzgar 0 -30 1.2 -6 4 0 17.2 0 17.6 4 21 4 21.5 0 26.9 0 27.15 -30 29.2 -30 30 -6 43 0 59.1 0 59.3 3 59.79 3 60.2 -4 63.5 0 66 2 70.5 7 71.3 9 71.583 -20
 
 # ================= REPLİKLER (an = wav başı, sozler.json ile aynı) =================
-2.043 | r/01_ben_masumum | gk | -18 |
-4.570 | r/02_ben_bir_sey_yapmadim | gk | -12.5 | wet=5
-7.640 | r/03_ahh_basim | gk | -15.5 |
-12.550 | r/04_neredeyim_lan_ben | gk | -17.5 |
-15.450 | r/05_memur_bey | gk | -12 | wet=7
+2.033 | r/01_ben_masumum | gk | -18 | 
+4.550 | r/02_ben_bir_sey_yapmadim | gk | -12.5 | wet=5
+7.360 | r/03_ahh_basim_ya | gk | -16 | 
+12.810 | r/04_neredeyim_lan_ben | gk | -16.5 | 
+15.460 | r/05_memur_bey | gk | -12 | wet=7
 22.104 | r/06_ic_oldum_mu_yoksa | kafa | -16.5 | kanal=ic hp=70
-26.080 | r/07_merhaba | gk | -17.5 |
-29.670 | r/08_ufaklik_iyi_misin | gk | -17 |
-31.670 | r/09_napiyosun_orda | gk | -17 |
-38.220 | r/10_hasiktir | gk | -17 |
-39.380 | r/11_hasiktir_bu_ne_lan | gk | -13.5 |
-55.590 | r/12_dur_dur_yapma | gk | -11.5 | wet=2
-67.510 | r/13_memur_bey | gk | -19 |
-# "bey" yankısı: aynı kayıt, 0,70 sn'den itibaren. 1. yankı 1,52 sn gecikme (yaklaşık 260 m), 2. yankı daha uzak ve koyu
-k424 | r/05_memur_bey | -60,90,10 | -22 | kanal=yanki in=.70 fi=.03 fo=.25 hp=330 lp=2600 wet=-2 en=.9
-18.50 | r/05_memur_bey | 110,150,10 | -27.5 | kanal=yanki in=.74 fi=.05 fo=.3 hp=400 lp=1900 wet=0 en=.9
-19.42 | r/05_memur_bey | -160,40,10 | -34 | kanal=yanki in=.78 fi=.08 fo=.35 hp=450 lp=1400 wet=2 en=.9
-k1668 | r/05_memur_bey | -90,-160,10 | -28 | kanal=yanki in=.72 fi=.06 fo=.3 hp=380 lp=2000 wet=2 en=.9   # son planda uzaktan dönen çocuk sesi
+26.080 | r/07_merhaba | gk | -17.5 | 
+29.670 | r/08_ufaklik_iyi_misin | gk | -17 | 
+31.670 | r/09_napiyosun_orda | gk | -16.5 | 
+38.230 | r/10_hasiktir | gk | -17 | 
+39.380 | r/11_hasiktir_bu_ne_lan | gk | -13.5 | 
+48.380 | r/11b_aah | gk | -12.5 | wet=4
+49.289 | r/11c_imdat | gk | -10.5 | wet=9
+51.335 | r/11d_imda_yarim | gk | -12.5 | wet=7
+56.310 | r/12_dur_yapma | gk | -12 | wet=2
+67.520 | r/13_memur_bey | gk | -18.5 | 
+# "bey" yankısı: aynı kayıt, 0,46 sn'den itibaren. 1. yankı 1,7 sn gecikme (yaklaşık 290 m), sonrakiler daha uzak ve koyu
+k424 | r/05_memur_bey | -60,90,10 | -22 | kanal=yanki in=.46 fi=.03 fo=.25 hp=330 lp=2600 wet=-2 en=.9
+18.50 | r/05_memur_bey | 110,150,10 | -27.5 | kanal=yanki in=.48 fi=.05 fo=.3 hp=400 lp=1900 wet=0 en=.9
+19.42 | r/05_memur_bey | -160,40,10 | -34 | kanal=yanki in=.50 fi=.08 fo=.35 hp=450 lp=1400 wet=2 en=.9
+k1668 | r/05_memur_bey | -90,-160,10 | -28 | kanal=yanki in=.48 fi=.06 fo=.3 hp=380 lp=2000 wet=2 en=.9   # son planda uzaktan dönen çocuk sesi
+# "İmdaaat" yankısı: ormandan 0,9 ve 1,9 sn sonra döner (ikinci "İmda-"nın altında kalır)
+50.25 | r/11c_imdat | 70,110,10 | -25 | kanal=yanki fi=.05 fo=.3 hp=350 lp=2400 wet=0 en=.9
+51.95 | r/11c_imdat | -120,80,10 | -26 | kanal=yanki in=.35 fi=.08 fo=.4 hp=420 lp=1700 wet=2 en=.9
 
 # ================= GÖKTÜRK NEFES / SÖZSÜZ =================
 1.56 | r/nefes_nefes_al1 | gk | -25 | kanal=nefes                         # keskin nefes, kare 39
 k93 | r/nefes_nefes_al2 | gk | -27 | kanal=nefes hiz=.85
 4.22 | r/nefes_irkilme | gk | -20 | kanal=nefes
 5.95 | r/nefes_soluk_panik | gk | -22 | kanal=nefes out=.62
-6.58 | r/nefes_inilti_basi | gk | -19 | kanal=nefes                       # ağrı vurur, kare 159-166
-k231 | r/nefes_nefes_son | gk | -26 | kanal=nefes
+6.52 | r/nefes_inilti_basi | gk | -19 | kanal=nefes                       # ağrı vurur, kare 159-166
+k233 | r/nefes_nefes_son | gk | -26 | kanal=nefes
 k241 | r/nefes_hickirik2 | gk | -25 | kanal=nefes                         # el yere değer, küçük "hı"
 k282 | r/nefes_irkilme | gk | -24 | kanal=nefes hiz=1.06
-13.42 | r/nefes_ara_nefes | gk | -29 | kanal=nefes out=.2
+14.05 | r/nefes_ara_nefes | gk | -29 | kanal=nefes out=.2
 k369 | r/nefes_nefes_al1 | gk | -22 | kanal=nefes hiz=.92 out=.38
 21.0 | r/nefes_nefes_son | gk | -29 | kanal=nefes hiz=.8
 k571 | r/nefes_hickirik3 | gk | -27 | kanal=nefes                         # nefes kesilir
@@ -58,10 +65,9 @@ k1057 | r/nefes_irkilme | gk | -17 | kanal=nefes
 44.5 | r/nefes_soluk_hizli | gk | -19 | kanal=nefes hiz=1.05 out=1.3
 k1102 | r/nefes_hickirik1 | gk | -14 | kanal=nefes hiz=.95                # düşüş "hıhh"
 46.75 | r/nefes_soluk_panik | gk | -21 | kanal=nefes
-48.42 | r/nefes_aci | gk | -10 | kanal=ses wet=4                          # bacağı kesilir
-49.12 | r/nefes_aci_icnefes | gk | -19 | kanal=nefes
-49.75 | r/nefes_soluk_hizli | gk | -19 | kanal=nefes
-51.35 | r/nefes_soluk_panik | gk | -18 | kanal=nefes hiz=1.05
+49.10 | r/nefes_aci_icnefes | gk | -18 | kanal=nefes out=.24   # imdat için hava çeker
+50.95 | r/nefes_soluk_hizli | gk | -19 | kanal=nefes out=.38
+52.3 | r/nefes_soluk_panik | gk | -18 | kanal=nefes hiz=1.05
 k1249 | r/nefes_hickirik1 | gk | -15 | kanal=nefes hiz=.9
 53.3 | r/nefes_soluk_hizli | kafa | -18 | kanal=nefes hiz=1.06 wet=-8      # P24 kendi gözünden: yakın nefes
 54.72 | r/nefes_soluk_panik | kafa | -18 | kanal=nefes out=.8 wet=-8

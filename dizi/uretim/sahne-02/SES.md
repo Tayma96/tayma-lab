@@ -1,3 +1,31 @@
+# 2. TUR: YÜZ AJANI İÇİN DEĞİŞEN KARELER
+Göktürk'ün bütün replikleri yeniden okundu (Bilal Uygur, perde işlemi yok). Eski ağız anahtarları geçersiz, yalnız iç ses (06) aynı. Kare = t*24+1. Kelime kelime: sozler.json.
+
+| replik | söz | kare | plan (başı-sonu) |
+|---|---|---|---|
+| 01_ben_masumum | Ben masumum | 51-79 | P01-P02 |
+| 02_ben_bir_sey_yapmadim | Ben bir şey yapmadım | 111-141 | P02-P02 |
+| 03_ahh_basim_ya | Ahh başım ya | 179-231 | P03-P04 |
+| 04_neredeyim_lan_ben | Neredeyim lan ben | 309-332 | P06-P06 |
+| 05_memur_bey | Memur bey | 373-398 | P07-P07 |
+| 06_ic_oldum_mu_yoksa | Öldüm mü yoksa | 533-563 | P09-P09 | (değişmedi, dudak yok)
+| 07_merhaba | Merhaba | 628-649 | P11-P11 |
+| 08_ufaklik_iyi_misin | Ufaklık iyi misin | 714-741 | P13-P13 |
+| 09_napiyosun_orda | Napıyosun orda | 762-785 | P13-P13 |
+| 10_hasiktir | Hasiktir | 919-942 | P16-P16 |
+| 11_hasiktir_bu_ne_lan | Hasiktir bu ne lan | 947-978 | P16-P16 |
+| 11b_aah | Aah | 1163-1179 | P21-P21 |
+| 11c_imdat | İmdaaaat | 1185-1222 | P22-P22 |
+| 11d_imda_yarim | İmda | 1234-1246 | P23-P23 |
+| 12_dur_yapma | Dur yapma | 1353-1376 | P25-P25 |
+| 13_memur_bey | Memur bey | 1622-1643 | P29-P29 |
+
+- **Yeni:** 11c İmdaaaat (P22, ağız tam açık, hava çekişi kare 1179-1185) ve 11d yarım "İmda-" (P23, düşünce kesilir, kare 1249 soluğu). "Aah" artık replik olarak listede.
+- **Kalktı:** P24'teki ilk "Dur". Artık tek cümle: "Dur yapma!" P25'te, ağız görünür.
+- Cümle içi en uzun sessizlik `bosluk.py` ile replik replik ölçüldü: hepsi 120 ms altında.
+- Scribe: 01, 03, 04, 07, 08, 09, 10, 13 doğru. D kaydı (02, 05, 11, 11b, 11c, 11d, 12) yazıya dökülmedi: benzer içerikli B dosyası daha önce ElevenLabs süzgecine takılmıştı, yeniden denenmedi.
+- Aşağıdaki 1. tur notlarında Göktürk'ün sesi, replik denetimi ve süre/ölçüm satırları eskidir.
+
 # Sahne 2 sesi, not
 **Kulakla dinlenmedi.** Yalnız ölçüm ve spektrum var. Oyunculuk, goblinin korkunçluğu, çocuk sesinin doğallığı için bir insanın dinlemesi gerekir.
 
