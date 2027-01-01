@@ -9,10 +9,10 @@ Konuşma tarzı: az, kesik, gündelik. Tehlike anında espri yapmaz, süslü sö
 
 ### 30 yaşında akıl, 17 yaşında beden
 - Herkes ona toy bir delikanlı gibi davranır. Bildiğini söyleyince kimse ciddiye almaz.
-- Boyu, gücü ve sesi yetmez. Bir goblin onun kadardır.
+- Boyu, gücü ve sesi yetmez. İlk başta bir goblini bile yenemez.
 - İkinci şans: her şeye bu yaşta yeniden başlar ve bu kez yarım bırakmaz.
-- Sezonlarla birlikte büyür: 12, 15, 18. Gelişimi hem statlarda hem bedeninde görünür.
-- **Sınır:** Bedeni çocuk olduğu sürece romantik hikâye yoktur. Çocuklarla ilişkisi ağabeylik ve dostluktur. Çocukken aldığı yaralar kanlı ve ayrıntılı gösterilmez.
+- 17 yaşında başlar, sezonlarla birlikte büyür. Gelişimi hem statlarda hem bedeninde görünür.
+- **Sınır:** 18 yaşını doldurana kadar romantik hikâye yoktur. Çocuklarla ilişkisi ağabeylik ve dostluktur. Çocukken aldığı yaralar kanlı ve ayrıntılı gösterilmez.
 
 ## Sınıf: Öğrenci
 Her büyüyü ve her yeteneği öğrenebilir, ama hiçbirini hazır almaz. Diğer sınıflar ilk gün güçle doğar. Bilinen hiçbir Öğrenci 5. seviyeyi geçememiştir. İlk 5 seviyede herkes, kendisi de, sınıfı işe yaramaz sanır.
