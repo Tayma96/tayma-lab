@@ -185,4 +185,4 @@ Açılmayanlar: animationmentor.com ve mocaponline.com otomatik okumayı reddett
 - Işık huzmesi için bütün resmi dışa yayma, kıvılcımlar noktalı çizgi olur. Yalnız merkezdeki ışığı yay. [Ç]
 - Beyaz patlama: tek yavaş sönme resmi fazla uzun beyaz tuttu. Hızlı bir sönme ile zayıf, yavaş ikinci sönme birlikte iyi oldu. [Ç]
 - Kor gibi yanan harfler, ısı eşit dağılınca yapıştırma durdu. Gövde koyu kırmızı, kenar kırık, ısı düzensiz olmalı. [Ç]
-
+- cmubvh deposunun zip dosyaları doğrudan bağlantıyla 403 verdi, seyrek `git clone` çalıştı. CMU 77_18 ile 139_18, 77_19 ile 139_19 ölçümde aynı hareket çıktı. [Ö]
