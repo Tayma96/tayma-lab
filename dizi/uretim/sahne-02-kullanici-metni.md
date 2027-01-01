@@ -1,0 +1,10 @@
+# Bölüm 1, sahne 2: uyanış ve goblin (kullanıcının metni, 1 Ocak 2027, aynen)
+
+Göktürk gözlerini açar afallamış başı ağrıyor başını tutuyor. "Ben masumum" diye mırıldanırken"Ben bir şey yapmadım." Diye hakırarak doğruluyor. Başını tutup sersemlemiş şekilde"ahhh başımm." Deyip bir anda toprağı ve otları hissediyor irkiliyor. Nerdeyim lan ben? Diyor. Memur beyy! Diye bağırıyor. (Kimse yok mu der gibi). "Öldüm mü yoksa?" Diye kendi kendine düşünürken çalıdan ses geliyor.
+İrkilip o yöne doğru bakıyor, çalının arkasında kısa boylu goblin vardır göktürk anlamaz ne olduğunu hiç görmedi çünkü, "merhaba?" Diye seslenir. Göblinin yaklaştığı hissediliyordur sesten, silüeti görünür, "ufaklık iyi misin? Napıyosun orda?"
+Goblin daha öfkeli halde çalılardan çıkar.
+Göktürk şok olmuştur görünce "hasiktir. Hasiktir.. bu ne lan" diye geri geri korkarak yavaşça adım atar.
+Goblin saldırmak için haykırarak üzerine doğru koşar. Göktürk hızla geri dönüp kaçmak isterken düşer goblin zıplayıp bıcağını göktürkün bacağına saplamaya çalışır ama sıyrılık sadece bir kesik olur göktürkün bacağında ufaktan ve bi yandan arkasına gobline bakarak sendeleyerek yerden kalkıp koşmaya çalışır göktürk. Bacağındaki ince kesikte canını yakmış olmalıki tekrar düşer, göktürkün gözünden geri geri sürünürken goblin bıcağını kaldırıp tam göktürke sağlayacakken goblinin göğsüne hızla bir ok saplanır.
+Goblin bi an afallar ağzından kan gelir az birşey sonra 2. Okta saplanır.
+
+Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıları vs hepsini didik didik düşünüp senaryoyu kaliteli hale getirsin." Sonra ses yönetmeni ajanı, ardından sahneyi yapan ajanlar. Colab'da hak varsa orada, yoksa burada. Hedef saat 13:30.
