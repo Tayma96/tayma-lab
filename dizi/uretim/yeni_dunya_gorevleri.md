@@ -31,3 +31,7 @@ Kaynak: npm `img2threejs` 0.3.0 README (Apache-2.0). Araç kurulmadı, çünkü 
 1. **Önce ayrıntı listesi:** referansa bakıp eşyayı tanıtan küçük ayrıntılar yazılır (pah, çivi, çizik, pas, leke, parlaklık). Her ayrıntının modelde veya kaplamada bir karşılığı olmadan çizime geçilmez.
 2. **Sırayla yap:** kaba şekil, ana parçalar, biçim, malzeme, yüzey, ışık. Her adımda referansla karşılaştır.
 3. **Görünmeyen yüzü uydurduğunu yaz:** tek fotoğraf arka tarafı göstermez, ikinci açı ara.
+
+### Genç Göktürk için aday araç: Galatea
+Kaynak: instagram.com/reel/DhlHwQqq3GN (lethimcook.yeg). Yalnız videonun ve açıklamasının söylediği, kod okunmadı: üç portreden (ön, yarım yan, yan) gerçekçi 3D kafa; MIT; ilk kafa yapay zekâ modeli ve ekran kartı istemez; saç, yakın plan ten ve göz için yaklaşık 17 GB'lık NVIDIA kart önerir (bizim ücretsiz T4 yaklaşık 15 GB). Çizilmiş portrelerle de çalıştığı söyleniyor.
+Denenmeden önce bakılacak: gerçek lisans, yüz ifadesi ve konuşma için iskelet veriyor mu, portreler kimin. Gerçek bir kişinin yüzü kopyalanmaz.
