@@ -24,3 +24,4 @@ Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıla
 - Hareket: "Plastik gibi hareketler takoz gibi aksiyonlar istemiyorum, misal bir ninja dövüşü çok akıcı olmalı"
 - Okçu: "Bu kadın aşırı ateşli ve çok güzel olmalı. Soğuk kanlı bir kadın. Riglere çok özen göster detaylı olsun hareketleri çünkü kadın atik çevik bir okçu"
 - **Sahnenin devamı:** "3-4 farklı goblin daha yap. Okcu vurduktan sonra okcu uyarcak göktürkü goblinler tek gezmez ölmek istemiyosan gel buraya diye, o esnada arkadan 3-4 farklı goblin daha gelicek. Okçu ateş açarken yadan karizmatik, bir kılıç ustası yeteneğine sahip bir adam daha gelecek güzel modelle onuda"
+- Göktürk'ün yaşı: "17 yasında yaptım haberin olsun 14 olmasın". Kılıç ustası hakkında: "Tüm karakterleri birbirine benzetiyo gibi. Kılıç ustasına benzedi buda"

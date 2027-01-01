@@ -1,7 +1,7 @@
 # Bölüm 1, Sahne 2: Uyanış
 
 **DIŞ. ORMAN KENARI, ÇAYIR. ŞAFAK.**
-Süre: 72 saniye. Göktürk bu sahnede 12-15 yaşında görünür. Aklı hâlâ 30 yaşında.
+Süre: 72 saniye. Göktürk bu sahnede 17 yaşında görünür (kullanıcının 1 Ocak 2027 kararı, aşağıdaki "çocuk" sözleri 17 yaşında bir genç olarak okunur). Aklı hâlâ 30 yaşında.
 
 Dev ağaçların dibinde çiçekli, ıslak bir çayır. Alçak güneş gövdelerin arasından sızıyor. Sis yere yakın akıyor. Arkada yosunlu, eski bir taş kapı.
 

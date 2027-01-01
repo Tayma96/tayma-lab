@@ -9,7 +9,7 @@ Skiller: goblin `blender-sculpting`, `blender-character-rigging`, `blender-facia
 |---|---|
 | Goblin ve silahlar | Goblin gövdesi (boyu çocuk Göktürk kadar), yüz, deri, dişler, yırtık kumaş; paslı bıçak, sopa, taşlı gürz, sapan, kemikten eşyalar |
 | Doğa | Çayır, dev ağaçlı orman, yol, dere, kaya kovuğu, sis, iki ay; rüzgârla hareket eden ot, yaprak, dal |
-| Genç Göktürk | 12-15 yaş, sıfırdan, gerçekten yakışıklı yüz; doğal saç; kocaman gömlek, kıvrık pantolon; yüz ifadeleri |
+| Genç Göktürk | 17 yaş, sıfırdan, gerçekten yakışıklı yüz; doğal saç; kocaman gömlek, kıvrık pantolon; yüz ifadeleri |
 | Köy | Ahşap iskeletli evler, ahır, kuyu, değirmen, çit, fener, tezgâh; yosunlu taş kapı; tekrar kullanılabilir parçalar |
 | Stat penceresi | Ana pencere, yetenek, seviye, görev ve uyarı, sınıf; JSON'dan üreten betik, açılış animasyonu |
 
@@ -24,7 +24,7 @@ Ortak kurallar:
 - Kullanıcı uyurken (1 Ocak 2027 gecesi) onay beklenmez: "Gösterme, ben uyuyor olacağım. Sen hepsini ben uyurken hazır et ajanlarla birlikte". Tasarımlar hazır edilir, yönetmen kontrol eder, sonuç sabah topluca gösterilir.
 - Çizim bütçesi: aynı parça birçok bölümde kullanılacak, bellek sınırı 12 GB (ücretsiz ekran kartı makinesi).
 
-Kullanıcının istediği diğer iş: genç Göktürk (12-15 yaş), gerçekten yakışıklı. 30 yaşındaki yüzüne sadık kalmak gerekmiyor, yüz sıfırdan tasarlanır.
+Kullanıcının istediği diğer iş: genç Göktürk (17 yaş), gerçekten yakışıklı. 30 yaşındaki yüzüne sadık kalmak gerekmiyor, yüz sıfırdan tasarlanır.
 Açılış filmi 1 Ocak 2027'de teslim edildi (62,4 sn). Geçişin son 4 saniyesi (bozkır ve dikili taş) ve geçişteki Orhun harfleri eski tasarım: yeni dünya hazır olunca çayır ve yosunlu taş kapıyla yeniden çizilir.
 Kullanıcı cevap vermeden uyudu, yönetmenin geçici kararı: özgün büyü işaretleri. Soru açık: stat penceresindeki ve sınıf gücündeki Orhun harfleri de değişsin mi? (`stat-sistemi.md`, `efektler.md`, `hikaye.md` evrim tablosu)
 

@@ -3,12 +3,12 @@
 Tür: isekai / LitRPG, eski Türk mitolojisi. Bölüm başı 13 dakika, Türkçe diyalog, YouTube.
 
 ## Kahraman
-**Göktürk**, kendi dünyasında 30 yaşında, yalnız, her şeyi yarım bırakmış bir adam. Yeni dünyada **12 yaşında bir çocuğun bedeninde** uyanır, aklı ve anıları 30 yaşında kalır. Anime kahramanı değil, **gerçek bir insan**: korkar, inkâr eder, merak eder, paniğe kapılır. Kendi dünyasında kimse onu öldürmeye çalışmadı. Saldırıya uğrayınca eline ne geçerse savurur ve kaçar. Cesaret bölümler içinde yavaş yavaş gelir.
+**Göktürk**, kendi dünyasında 30 yaşında, yalnız, her şeyi yarım bırakmış bir adam. Yeni dünyada **17 yaşında bir gencin bedeninde** uyanır, aklı ve anıları 30 yaşında kalır. Anime kahramanı değil, **gerçek bir insan**: korkar, inkâr eder, merak eder, paniğe kapılır. Kendi dünyasında kimse onu öldürmeye çalışmadı. Saldırıya uğrayınca eline ne geçerse savurur ve kaçar. Cesaret bölümler içinde yavaş yavaş gelir.
 
 Konuşma tarzı: az, kesik, gündelik. Tehlike anında espri yapmaz, süslü söz söylemez.
 
-### 30 yaşında akıl, 12 yaşında beden
-- Herkes ona çocuk gibi davranır. Bildiğini söyleyince kimse ciddiye almaz.
+### 30 yaşında akıl, 17 yaşında beden
+- Herkes ona toy bir delikanlı gibi davranır. Bildiğini söyleyince kimse ciddiye almaz.
 - Boyu, gücü ve sesi yetmez. Bir goblin onun kadardır.
 - İkinci şans: her şeye bu yaşta yeniden başlar ve bu kez yarım bırakmaz.
 - Sezonlarla birlikte büyür: 12, 15, 18. Gelişimi hem statlarda hem bedeninde görünür.
