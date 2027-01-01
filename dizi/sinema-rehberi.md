@@ -205,3 +205,7 @@ Aşağıdakiler arama özetlerinden okundu, hiçbiri bizim sahnede denenmedi. Me
 - **Meshy denemesi (1 Ocak 2027, kendi sonucumuz):** Karakter resminden üretilen modeller (goblin, okçu) film kalitesinde çıktı. Yalnız yazıdan üretilenler daha zayıf: insan yüzü çizgi film gibi, ince goblin ve zırhlı goblin fazla insansı. İnsan karakterde mutlaka karakter sayfası ver. [Ç]
 - Bükülmüş duruştaki modelin önden ve arkadan çizimi `pose_mode: t-pose` ile çoklu görselden yeniden üretilince aynı karakter kolları açık çıktı, 30 kredi. Ağzı kapandı. [Ç]
 - Tam boy resimde kafa küçük kalınca (yaklaşık 50 piksel) yüz bulanık, gözler saçın altında kayboldu, kıyafet iyi çıktı. Yüz için ayrı ve büyük kafa resmi gerekiyor. [Ç]
+- Göktürk (17) ve kılıç ustası için bulanık yüz sorununun çözümü: aynı karakter sayfasından beden ve kafa ayrı üretildi (30 + 30 kredi), kafa bedene Blender'da takılır. Ayrı üretilen kafada göz, kaş ve deri yakın planda net çıktı. Varsayılan ayar 30.000 üçgen verir, saç için yetmez. [Ç]
+- Meshy iskeleti (mixamo adları, parmaklı, 60 kemik, 5 kredi) 200.000 üçgenli goblinde bel, diz ve omuz bükülünce belirgin bozulma göstermedi (dört deneme pozu). [Ç]
+- Anahtar kareler arasında yalnız PCHIP kullanmak robotça durur, her anahtarda hız sıfıra yaklaşır. 1,3-1,6 karelik yumuşatma ve yay izleme, 15 derece/kare² üstü ivmeleri 165'ten 12'ye indirdi. [Ç]
+- Kol veya bacak tam uzadığında eklem bir karede sıçrar. Uzanmayı yüzde 94'ten sonra yumuşakça sınırlamak bunu çözer. [Ç]
