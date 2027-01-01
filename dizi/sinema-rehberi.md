@@ -187,3 +187,5 @@ Açılmayanlar: animationmentor.com ve mocaponline.com otomatik okumayı reddett
 - Kor gibi yanan harfler, ısı eşit dağılınca yapıştırma durdu. Gövde koyu kırmızı, kenar kırık, ısı düzensiz olmalı. [Ç]
 - cmubvh deposunun zip dosyaları doğrudan bağlantıyla 403 verdi, seyrek `git clone` çalıştı. CMU 77_18 ile 139_18, 77_19 ile 139_19 ölçümde aynı hareket çıktı. [Ö]
 - ElevenLabs'te konuşma düğümü doğrudan yazıya dökme düğümüne bağlanınca istem metni etiketleriyle aynen dönüyor, söyleyiş denetimi sayılmaz. Ses dosya olarak eklenmeli. [Ç, sahne 2 ses çalışması]
+- Yerden başa giden elde ara poz olmadan bilek bir karede 126 derece dönüyordu. Ön kol dik, avuç içe bakan ara poz konunca kare başına en çok 42 derece oldu (sahne 2 hareket çalışması, 24 seçenek denendi). [Ö]
+- El yerdeyken parmak kıvrımı parmağı toprağa sokuyor, kıvrım yere göre açılmalı. [Ç]
