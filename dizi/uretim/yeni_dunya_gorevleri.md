@@ -21,3 +21,7 @@ Ortak kurallar:
 
 Kullanıcının istediği diğer iş: genç Göktürk (12-15 yaş), gerçekten yakışıklı. 30 yaşındaki yüzüne sadık kalmak gerekmiyor, yüz sıfırdan tasarlanır.
 Kullanıcıya sorulacak: stat penceresindeki ve sınıf gücündeki Orhun harfleri de değişsin mi? (`stat-sistemi.md`, `efektler.md`, `hikaye.md` evrim tablosu)
+
+## Çalışma yöntemi: karşılaştır ve düzelt
+Kaynak: instagram.com/p/DhnU05pH5Zy (Dream Loop tanıtımı, kod incelenmedi). Her tasarımda: gerçek referansa bak, çiz, resmi referansla yan yana koy, farkları yaz, düzelt, yeniden çiz. En az iki tur.
+Aynı gönderideki Hunyuan3D 2.1 (tek resimden 3D model) ayrıntısız eşyalar için işe yarayabilir. Lisansı ve ekran kartı ihtiyacı okunmadan kullanılmaz.
