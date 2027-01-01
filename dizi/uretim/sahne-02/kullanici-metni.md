@@ -17,3 +17,4 @@ Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıla
 - Genç Göktürk: "saçlarınıda beğenmedim, yakışıklı olmamış", "çok cansız duruyor ya"
 - Goblin: "Bu goblinin animasyonları da çok önemli, hareketler yürüyüş koşma hepsi"
 - Goblin: "Goblinin duruşunuda ayarla kambur vs mı yapcan napcan, dimdik iş adamı gibi durmasın"
+- Sistem sesi: "Telefon kaydındaki seslere benziyor, profesyonel kayıtla yapılmış gibi değil. Birde huzurlu bu sesler, sistem sesi huzurlu olmamalı. Dopamin vermeli mutlu etmeli, sakinleştirmemeli yükseltmeli"
