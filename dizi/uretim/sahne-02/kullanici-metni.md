@@ -15,3 +15,4 @@ Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıla
 - "Göktürk en son canavar bacağını çizince bıcakla kalpkıp sendeleyerek koşarken imdaaat diye haykırsın öleceğini sanıp"
 - Sistem penceresi: "Oyun gibi değilde eski türk efektleri gibi. Ben litrpg karizmatik sistem penceresi istiyorum." Güç, Dayanıklılık, Çeviklik, Zeka, Şans, Algı; seviye, exp, can ve mana barı; yetenekler sekmesi; ElevenLabs ile sistem sesi. "Solo levelingdeki gibi yapcaz işte bir nevi ama daha iyisini."
 - Genç Göktürk: "saçlarınıda beğenmedim, yakışıklı olmamış", "çok cansız duruyor ya"
+- Goblin: "Bu goblinin animasyonları da çok önemli, hareketler yürüyüş koşma hepsi"
