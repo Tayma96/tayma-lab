@@ -26,3 +26,4 @@ Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıla
 - **Sahnenin devamı:** "3-4 farklı goblin daha yap. Okcu vurduktan sonra okcu uyarcak göktürkü goblinler tek gezmez ölmek istemiyosan gel buraya diye, o esnada arkadan 3-4 farklı goblin daha gelicek. Okçu ateş açarken yadan karizmatik, bir kılıç ustası yeteneğine sahip bir adam daha gelecek güzel modelle onuda"
 - Göktürk'ün yaşı: "17 yasında yaptım haberin olsun 14 olmasın". Kılıç ustası hakkında: "Tüm karakterleri birbirine benzetiyo gibi. Kılıç ustasına benzedi buda"
 - Kapsam: "ok vurulma sahnesine kadar yapın sonra senaryoyu ben yazıcam". Sahne 2 okun gobline vurmasıyla biter (kare 0-1717). Devamının senaryosunu kullanıcı yazar, ajan yazmaz.
+- Fizik: "Göktürkün kıyafetleri, saçları vs yeni karakterle yaptığında da fizik sahibi olsun, rüzgara karşı koşacak vs yerde sürünecek derken"
