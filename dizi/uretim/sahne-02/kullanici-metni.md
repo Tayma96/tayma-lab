@@ -20,3 +20,7 @@ Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıla
 - Sistem sesi: "Telefon kaydındaki seslere benziyor, profesyonel kayıtla yapılmış gibi değil. Birde huzurlu bu sesler, sistem sesi huzurlu olmamalı. Dopamin vermeli mutlu etmeli, sakinleştirmemeli yükseltmeli"
 - Sistem sesi seçimi: "Aday 1 kadın iyi, heyecanlı şekilde duygulu okumasın. Sistem gibi okusun." (ElevenLabs, Aylin)
 - Pencere: "Pencere görünüşü iyi, göktürk özellikler deyince açılsın. Sistem göktürk diye hitap etmesin. Yalnızca belirli kalıplar kullansın. Seviye atladın, yeni görev aktif, görev başarısız, görev başarılı gibi."
+- Goblin iskeleti: "kollar niye çok saçma duruyor?"; kambur: "Bu seferde aşırı kambur olmuş gövdesi bacaklarına değiyor resmen"
+- Hareket: "Plastik gibi hareketler takoz gibi aksiyonlar istemiyorum, misal bir ninja dövüşü çok akıcı olmalı"
+- Okçu: "Bu kadın aşırı ateşli ve çok güzel olmalı. Soğuk kanlı bir kadın. Riglere çok özen göster detaylı olsun hareketleri çünkü kadın atik çevik bir okçu"
+- **Sahnenin devamı:** "3-4 farklı goblin daha yap. Okcu vurduktan sonra okcu uyarcak göktürkü goblinler tek gezmez ölmek istemiyosan gel buraya diye, o esnada arkadan 3-4 farklı goblin daha gelicek. Okçu ateş açarken yadan karizmatik, bir kılıç ustası yeteneğine sahip bir adam daha gelecek güzel modelle onuda"
