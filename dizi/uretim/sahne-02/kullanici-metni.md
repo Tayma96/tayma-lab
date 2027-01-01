@@ -16,3 +16,4 @@ Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıla
 - Sistem penceresi: "Oyun gibi değilde eski türk efektleri gibi. Ben litrpg karizmatik sistem penceresi istiyorum." Güç, Dayanıklılık, Çeviklik, Zeka, Şans, Algı; seviye, exp, can ve mana barı; yetenekler sekmesi; ElevenLabs ile sistem sesi. "Solo levelingdeki gibi yapcaz işte bir nevi ama daha iyisini."
 - Genç Göktürk: "saçlarınıda beğenmedim, yakışıklı olmamış", "çok cansız duruyor ya"
 - Goblin: "Bu goblinin animasyonları da çok önemli, hareketler yürüyüş koşma hepsi"
+- Goblin: "Goblinin duruşunuda ayarla kambur vs mı yapcan napcan, dimdik iş adamı gibi durmasın"
