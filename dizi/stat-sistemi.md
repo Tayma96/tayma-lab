@@ -1,5 +1,12 @@
 # Stat pencereleri ve karakter gelişimi
 
+## Onaylanan kurallar (kullanıcı, 1 Ocak 2027; aşağıdaki eski metinle çelişirse bu geçer)
+- **Görünüş:** koyu cam, buz mavisi ve mor ışıklı oyun penceresi, tehlikede kırmızı. Kullanıcı onayladı. Kod: `uretim/kod/sahne02/sistem_penceresi/`. Altın çerçeveli, vitraylı ilk tasarım kalktı.
+- **İçerik:** isim, sınıf, seviye, EXP, can ve mana barı; Güç, Dayanıklılık, Çeviklik, Zeka, Şans, Algı; ayrı Yetenekler sekmesi.
+- **Açılış:** Göktürk "Özellikler" deyince açılır.
+- **Ses:** ElevenLabs, Aylin. Duygusuz, net, kararlı. Coşkuyu müzik verir.
+- **Sistem isim söylemez ve sohbet etmez.** Yalnız sabit kalıplar: "Seviye atladın.", "Yeni görev aktif.", "Görev başarılı.", "Görev başarısız." Öneri (onay bekliyor): "Yeni yetenek açıldı."
+
 Pencere dizinin ana kancasıdır: seyirci "bir sonraki sayı ne olacak?" diye izler.
 
 ## Statlar
