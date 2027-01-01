@@ -3,17 +3,20 @@
 Başlama şartı (kullanıcı): **açılış sahnesi bitip teslim edildikten sonra** alt ajanlarla başlanır.
 Her ajan önce `CLAUDE.md`, `dizi/sinema-rehberi.md`, `dizi/hikaye.md`, `dizi/bolum-01.md` okur. Ajan kuyrukta beklemez, boş durmaz.
 
+Skiller: goblin `blender-sculpting`, `blender-character-rigging`, `blender-facial-shapekeys`; genç Göktürk `blender-natural-hair`, `blender-clothing`, `blender-facial-shapekeys`; doğa `blender-environment-kits`, `blender-weather-fx`; köy `blender-hardsurface-modeling`, `blender-pbr-materials`; herkes `animation-clip-check`, `film-frame-qa`, `blender-asset-qa`.
+
 | Ajan | İş |
 |---|---|
 | Goblin ve silahlar | Goblin gövdesi (boyu çocuk Göktürk kadar), yüz, deri, dişler, yırtık kumaş; paslı bıçak, sopa, taşlı gürz, sapan, kemikten eşyalar |
 | Doğa | Çayır, dev ağaçlı orman, yol, dere, kaya kovuğu, sis, iki ay; rüzgârla hareket eden ot, yaprak, dal |
+| Genç Göktürk | 12-15 yaş, sıfırdan, gerçekten yakışıklı yüz; doğal saç; kocaman gömlek, kıvrık pantolon; yüz ifadeleri |
 | Köy | Ahşap iskeletli evler, ahır, kuyu, değirmen, çit, fener, tezgâh; yosunlu taş kapı; tekrar kullanılabilir parçalar |
 
 Ortak kurallar:
 - Referans, internetteki gerçek fotoğraf ve müze görsellerinden bakılarak alınır. Referans görsel depoya konmaz, kaynağı yazılır. Yapay zekâ görseli ve hazır bir animenin tasarımı kopyalanmaz.
 - Görüntü gerçekçi 3D. Ölçüler metre, gerçek boyutta. Karakterin elleriyle tuttuğu eşya iç içe geçmez.
 - Yalnız ücretsiz ve ticari kullanıma açık kaplama veya model. Lisansı yazılır.
-- Her tasarım önce **tek resimle** kullanıcıya gösterilir, onaydan sonra hareketlendirilir.
+- Kullanıcı uyurken (1 Ocak 2027 gecesi) onay beklenmez: "Gösterme, ben uyuyor olacağım. Sen hepsini ben uyurken hazır et ajanlarla birlikte". Tasarımlar hazır edilir, yönetmen kontrol eder, sonuç sabah topluca gösterilir.
 - Çizim bütçesi: aynı parça birçok bölümde kullanılacak, bellek sınırı 12 GB (ücretsiz ekran kartı makinesi).
 
 Kullanıcının istediği diğer iş: genç Göktürk (12-15 yaş), gerçekten yakışıklı. 30 yaşındaki yüzüne sadık kalmak gerekmiyor, yüz sıfırdan tasarlanır.
