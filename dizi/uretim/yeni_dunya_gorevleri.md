@@ -32,6 +32,9 @@ Kaynak: npm `img2threejs` 0.3.0 README (Apache-2.0). Araç kurulmadı, çünkü 
 2. **Sırayla yap:** kaba şekil, ana parçalar, biçim, malzeme, yüzey, ışık. Her adımda referansla karşılaştır.
 3. **Görünmeyen yüzü uydurduğunu yaz:** tek fotoğraf arka tarafı göstermez, ikinci açı ara.
 
-### Genç Göktürk için aday araç: Galatea
-Kaynak: instagram.com/reel/DhlHwQqq3GN (lethimcook.yeg). Yalnız videonun ve açıklamasının söylediği, kod okunmadı: üç portreden (ön, yarım yan, yan) gerçekçi 3D kafa; MIT; ilk kafa yapay zekâ modeli ve ekran kartı istemez; saç, yakın plan ten ve göz için yaklaşık 17 GB'lık NVIDIA kart önerir (bizim ücretsiz T4 yaklaşık 15 GB). Çizilmiş portrelerle de çalıştığı söyleniyor.
-Denenmeden önce bakılacak: gerçek lisans, yüz ifadesi ve konuşma için iskelet veriyor mu, portreler kimin. Gerçek bir kişinin yüzü kopyalanmaz.
+### Galatea: incelendi, yüz için kullanılmayacak
+Kaynak: github.com/Unified-Source/Galatea, MIT (README, heads.md, hair-and-skin.md, rig.md, setup.md okundu; çalıştırılmadı). Linux'ta denenmemiş.
+- `heads.md`: diş ve dil yok, göz kırpma ve gülümseme yok, gövde yok. Göktürk konuşup ağlayacağı için uymuyor. Yüz Humanoit ile tasarlanır.
+- **Alınan ten bilgisi:** ten iki kez parlar, biri geniş, biri alın, burun ve çenede yağdan gelen dar parlama. Gözenekler bu parlamayı böler. Işık tende en derine kırmızı, sonra yeşil, sonra mavi girer. İnce kırışıklık boya değil kabartma olmalı.
+- **Işık denemesi:** yüz en az beş ışıkta denenir (yumuşak, Rembrandt, pencere, akşam güneşi, iki arka ışık). Tek ışıkta iyi duran ten boyanmıştır.
+- **Yedek:** düz veya plastik duran eşyaya kabartma ve pürüz veren `surface` adımı ve iki ayaklı yaratık iskeleti (`rig`), goblin ve eşyalarda takılırsak denenir.
