@@ -18,3 +18,4 @@ Kullanıcının istekleri: senarist ajanı, "Doğaçlama serbest. Kamera açıla
 - Goblin: "Bu goblinin animasyonları da çok önemli, hareketler yürüyüş koşma hepsi"
 - Goblin: "Goblinin duruşunuda ayarla kambur vs mı yapcan napcan, dimdik iş adamı gibi durmasın"
 - Sistem sesi: "Telefon kaydındaki seslere benziyor, profesyonel kayıtla yapılmış gibi değil. Birde huzurlu bu sesler, sistem sesi huzurlu olmamalı. Dopamin vermeli mutlu etmeli, sakinleştirmemeli yükseltmeli"
+- Sistem sesi seçimi: "Aday 1 kadın iyi, heyecanlı şekilde duygulu okumasın. Sistem gibi okusun." (ElevenLabs, Aylin)
