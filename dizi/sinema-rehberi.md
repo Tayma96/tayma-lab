@@ -190,3 +190,15 @@ Açılmayanlar: animationmentor.com ve mocaponline.com otomatik okumayı reddett
 - Yerden başa giden elde ara poz olmadan bilek bir karede 126 derece dönüyordu. Ön kol dik, avuç içe bakan ara poz konunca kare başına en çok 42 derece oldu (sahne 2 hareket çalışması, 24 seçenek denendi). [Ö]
 - El yerdeyken parmak kıvrımı parmağı toprağa sokuyor, kıvrım yere göre açılmalı. [Ç]
 - Saç: saç derisi ayrı bir parça olur, kılavuz tutamlar elle tek tek yerleştirilip taranır, alt teller onları izler. Alın çizgisi ayrı bir kısa ve ince tel katmanıdır. Uçta hafif dağılma (roughness endpoint 0,012). [instagram.com/reel/DgfORJUI3SK, plozzzen; karakteri stilize, yöntem gerçekçi saçta bizde henüz denenmedi]
+
+## Karakter, yüz ve dövüş araçları (1 Ocak 2027 araştırması)
+
+Aşağıdakiler arama özetlerinden okundu, hiçbiri bizim sahnede denenmedi. Meshy sayfaları doğrudan açılamadı.
+
+- **Meshy, lisans ve ücret:** Ücretsiz planın modelleri CC BY 4.0 (ad vermek şart); Meshy'nin başka bir sayfası ücretsiz planı "ticari olmayan" diye gösteriyor, çelişkili. Pro aylık 20 dolar, 1.000 kredi, artan kredi devretmiyor. [meshy.ai/pricing, docs.meshy.ai/en/webapp/pricing, meshy.ai/anniversary-2026]
+- **Meshy, model:** Resimden model dokulu 30 kredi (API sayfası), başka sayfada 25+10. Çoklu görsel girişi 2-4 resim alıyor. PBR doku, A duruşu seçeneği, FBX ve GLB var. [meshy.ai/api, docs.meshy.ai/en/api/models, docs.meshy.ai/en/api/v2/image-to-3d]
+- **Meshy, eksikleri:** Kendi blogu ve VTuber rehberi yüz iskeleti ve yüz ifadesi üretmediğini söylüyor (bir tanıtım sayfası tersini yazıyor). Tek parça eller parmak kemiği almayabilir. Saç telleri birbirine yapışıyor. [meshy.ai/blog/makehuman-alternatives, meshy.ai/tutorials/how-to-make-a-vtuber-3d-model, voxelmatters.com]
+- **MHFRT (ücretli Blender eklentisi):** MetaHuman yüz iskeletini başka bir başa taşıyor: göz, burun ve ağız çevresine eğri çizilir, kafes başa sarılır, iskelet kurulur, parçalar atanır, 52 ARKit ifadesi üretilir. [instagram.com/reel/Dbfx5LfJs0m, souhail_ninia]
+- **Yüz videosundan ifade:** MediaPipe Face Landmarker videodan 52 ifade değeri veriyor; ARKit ile birebir aynı olmayabilir. [developers.google.com/edge/mediapipe, huggingface.co/py-feat/mp_blendshapes]
+- **Kimodo (NVIDIA):** Yazıdan ve ara pozlardan hareket üretiyor, 700 saatlik gerçek hareket kaydıyla eğitilmiş. SOMA modelleri NVIDIA Open Model lisanslı (ticari kullanım açık), SMPL-X modeli değil. Yazı çözücü işlemcide çalışınca 3 GB'tan az ekran kartı belleği yetiyor; ana bellek ihtiyacı yazmıyor. [github.com/nv-tlabs/kimodo]
+- **Dövüş kayıtları:** Rokoko'nun 13 ücretsiz dövüş hareketi ticari işte kullanılabiliyor. Bandai Namco kümesi ticari kullanıma kapalı. [rokoko.com/resources/rokoko-mocap-13-free-fight-animations, cgchannel.com]
