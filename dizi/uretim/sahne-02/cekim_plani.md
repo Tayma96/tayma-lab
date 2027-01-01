@@ -750,3 +750,10 @@ Okçu (-5,5; -15,5), yay hizası 1,35 m. Goblinin göğsü (-0,1; -6,45; 1,0). U
 Betikle ölçüldü: toplam süre, oyunculuk karelerinde boşluk veya taşma, repliklerin çakışması, kameranın bedene 30 cm'den yakın olması, çalının içine girmesi, iki karakterli planlarda Göktürk'ün solda kalması. Sonuç: hata yok. Kare taslağına bakılarak düzeltilenler: P02'de baş kesiliyordu, P20'de bıçak resmin dışındaydı, P23'te goblin erken görünüyordu, P27'de baş kesiliyordu, P30'da omuz görünmediği için plan öznel bakışa çevrildi. P02'de tam tepeden bağırırken yüz görünmeyecekti, kamera önüne iner hâle getirildi.
 
 Denenmeyenler: dalların güneşi kesip kesmediği, yüzün aydınlığı, otun yüksekliği, kumaş, çizim süreleri. İlk iş her planın ilk, orta ve son karesini 480x240 çizip bakmak.
+
+## Yönetmen düzeltmesi (kullanıcı notu, 1 Ocak 2027)
+"Dümdüz arazide 2 çalı olması goblininde o çalıda olması" saçma durur. Kare taslağındaki iki çalı yalnız yer göstericidir. Gerçek sahnede:
+- Göktürk, orman kenarındaki küçük bir açıklıkta uyanır. Orman çalı yönünde en az üç katman: önde eğrelti ve 8-12 farklı çalı, ortada genç ağaç, kök, devrik kütük, kaya, arkada dev gövdeler ve karanlık.
+- Arazi düz değil: hafif tümsek, çukur, kök kabartısı, taş.
+- Goblinin 55 cm'lik geçidi bu sık çalılığın içinde belli olmayan bir aralıktır. P10'da hışırtı önce başka bir çalıdan gelir, sonra yer değiştirir: izleyici nereden çıkacağını bilmez.
+- Açıklığın öbür yanlarında da tek tük çalı, ağaç ve kaya vardır, kimse boş ovada durmaz.
