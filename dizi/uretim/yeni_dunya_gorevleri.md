@@ -25,3 +25,9 @@ Kullanıcıya sorulacak: stat penceresindeki ve sınıf gücündeki Orhun harfle
 ## Çalışma yöntemi: karşılaştır ve düzelt
 Kaynak: instagram.com/p/DhnU05pH5Zy (Dream Loop tanıtımı, kod incelenmedi). Her tasarımda: gerçek referansa bak, çiz, resmi referansla yan yana koy, farkları yaz, düzelt, yeniden çiz. En az iki tur.
 Aynı gönderideki Hunyuan3D 2.1 (tek resimden 3D model) ayrıntısız eşyalar için işe yarayabilir. Lisansı ve ekran kartı ihtiyacı okunmadan kullanılmaz.
+
+### img2threejs'ten alınan yöntem
+Kaynak: npm `img2threejs` 0.3.0 README (Apache-2.0). Araç kurulmadı, çünkü çıktısı Three.js kodu ve biz aynı işi doğrudan Blender'da yapıyoruz. Yöntemi kullanılır:
+1. **Önce ayrıntı listesi:** referansa bakıp eşyayı tanıtan küçük ayrıntılar yazılır (pah, çivi, çizik, pas, leke, parlaklık). Her ayrıntının modelde veya kaplamada bir karşılığı olmadan çizime geçilmez.
+2. **Sırayla yap:** kaba şekil, ana parçalar, biçim, malzeme, yüzey, ışık. Her adımda referansla karşılaştır.
+3. **Görünmeyen yüzü uydurduğunu yaz:** tek fotoğraf arka tarafı göstermez, ikinci açı ara.
