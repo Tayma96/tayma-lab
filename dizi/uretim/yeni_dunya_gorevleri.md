@@ -38,3 +38,7 @@ Kaynak: github.com/Unified-Source/Galatea, MIT (README, heads.md, hair-and-skin.
 - **Alınan ten bilgisi:** ten iki kez parlar, biri geniş, biri alın, burun ve çenede yağdan gelen dar parlama. Gözenekler bu parlamayı böler. Işık tende en derine kırmızı, sonra yeşil, sonra mavi girer. İnce kırışıklık boya değil kabartma olmalı.
 - **Işık denemesi:** yüz en az beş ışıkta denenir (yumuşak, Rembrandt, pencere, akşam güneşi, iki arka ışık). Tek ışıkta iyi duran ten boyanmıştır.
 - **Yedek:** düz veya plastik duran eşyaya kabartma ve pürüz veren `surface` adımı ve iki ayaklı yaratık iskeleti (`rig`), goblin ve eşyalarda takılırsak denenir.
+
+### Telefon videosundan oyunculuk (fikir, denenmedi)
+Kaynak: instagram.com/reel/DhQxJyKzkBC (priyanshwhy; yalnız kapak ve açıklama okundu) ve cgchannel.com/2026/06/get-the-free-metahuman-animator-markerless-mocap-plugin. MetaHuman Animator telefon videosundan yüz ve gövde hareketi çıkarıyor, eklenti ücretsiz. Unreal 5.8, Windows ve DirectX 12 kart istiyor, bizde çalışmaz.
+Denenecek karşılığı: aynı işi Linux'ta yapan açık kaynak yüz takibi (örneğin MediaPipe yüz ifadesi değerleri) ve Humanoit yüzüne aktarma. Kullanıcı isterse iPhone ile kendi oynadığı videoyu gönderir. Kullanıcının videosu depoya ve başka yere konmaz.
