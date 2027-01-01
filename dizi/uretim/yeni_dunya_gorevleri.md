@@ -14,6 +14,9 @@ Skiller: goblin `blender-sculpting`, `blender-character-rigging`, `blender-facia
 | Stat penceresi | Ana pencere, yetenek, seviye, görev ve uyarı, sınıf; JSON'dan üreten betik, açılış animasyonu |
 
 Ortak kurallar:
+- **Çağ:** Orta Çağ sonu Avrupa havası (1400-1500'ler), elektrik ve ateşli silah yok. Kullanıcı onayladı: "Çağ iyi."
+- **Titizlik:** "Ajanlar daha titiz ve detaycı çalışsın. Görsel şölen istiyorum." En az üç tur: bütün, yakın plan, ışık. Her parçada uzak, orta ve yakın ölçekte ayrıntı.
+- **Sıra:** tasarımlar hazır olunca 1. bölümün senaryosu kullanıcıyla birlikte yazılır, sahne çekimi ondan sonra.
 - **Durağan olmasın, konuşma belli olsun** (kullanıcı, 1 Ocak 2027): ses kapalıyken bile karakterin konuştuğu görülür (`kod/konusma/konus2.py`), çevrede ve karakterde her an bir hareket vardır. Yeni sahnede genç Göktürk oynar, 30 yaşındaki hâli kullanılmaz.
 - Referans, internetteki gerçek fotoğraf ve müze görsellerinden bakılarak alınır. Referans görsel depoya konmaz, kaynağı yazılır. Yapay zekâ görseli ve hazır bir animenin tasarımı kopyalanmaz.
 - Görüntü gerçekçi 3D. Ölçüler metre, gerçek boyutta. Karakterin elleriyle tuttuğu eşya iç içe geçmez.
