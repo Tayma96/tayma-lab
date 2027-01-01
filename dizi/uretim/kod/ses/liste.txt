@@ -7,7 +7,7 @@
 !bolum K 36.4167 118
 !bolum R 41.5417
 !bolum T 51.5417
-!sure T+12.0
+!sure 62.375
 !yer agiz 0,-0.12,1.20
 !yer dolap -1.5,0.9,1.35
 !yer masa 0.05,-0.62,0.76
@@ -136,6 +136,6 @@ T161 | efekt/ice_cekilme.wav | genis | -17 | in=3.42 out=3.965 fi=.25 fo=.004 ka
 T175 | efekt/beyaz_patlama.wav | genis | -12 | kanal=ustte fo=2.5
 T176 | efekt/sok_halkasi.wav | genis | -17 | kanal=ustte
 T183 | efekt/cinlama.wav | genis | -36 | in=1.5 out=4.0 fi=.3 fo=1.6 kanal=ustte
-T190 | efekt/ruzgar_bozkir.wav | genis | -28 | dongu=4.08 fi=2 fo=1.5 kanal=ustte
-T222 | efekt/tarla_kusu.wav | genis | -33 | out=2.75 fo=.7 pan=.4 kanal=ustte
+T190 | efekt/ruzgar_bozkir.wav | genis | -28 | dongu=2.95 fi=1.5 fo=1.1 kanal=ustte
+T222 | efekt/tarla_kusu.wav | genis | -33 | out=1.6 fo=.7 pan=.4 kanal=ustte
 T232 | efekt/su_damlasi.wav | kafa | -36 | pan=-.4 kanal=ustte

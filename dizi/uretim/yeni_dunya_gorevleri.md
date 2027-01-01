@@ -20,7 +20,8 @@ Ortak kurallar:
 - Çizim bütçesi: aynı parça birçok bölümde kullanılacak, bellek sınırı 12 GB (ücretsiz ekran kartı makinesi).
 
 Kullanıcının istediği diğer iş: genç Göktürk (12-15 yaş), gerçekten yakışıklı. 30 yaşındaki yüzüne sadık kalmak gerekmiyor, yüz sıfırdan tasarlanır.
-Kullanıcıya sorulacak: stat penceresindeki ve sınıf gücündeki Orhun harfleri de değişsin mi? (`stat-sistemi.md`, `efektler.md`, `hikaye.md` evrim tablosu)
+Açılış filmi 1 Ocak 2027'de teslim edildi (62,4 sn). Geçişin son 4 saniyesi (bozkır ve dikili taş) ve geçişteki Orhun harfleri eski tasarım: yeni dünya hazır olunca çayır ve yosunlu taş kapıyla yeniden çizilir.
+Kullanıcı cevap vermeden uyudu, yönetmenin geçici kararı: özgün büyü işaretleri. Soru açık: stat penceresindeki ve sınıf gücündeki Orhun harfleri de değişsin mi? (`stat-sistemi.md`, `efektler.md`, `hikaye.md` evrim tablosu)
 
 ## Çalışma yöntemi: karşılaştır ve düzelt
 Kaynak: instagram.com/p/DhnU05pH5Zy (Dream Loop tanıtımı, kod incelenmedi). Her tasarımda: gerçek referansa bak, çiz, resmi referansla yan yana koy, farkları yaz, düzelt, yeniden çiz. En az iki tur.
