@@ -45,3 +45,13 @@ Kaynak: github.com/Unified-Source/Galatea, MIT (README, heads.md, hair-and-skin.
 ### Telefon videosundan oyunculuk (fikir, denenmedi)
 Kaynak: instagram.com/reel/DhQxJyKzkBC (priyanshwhy; yalnız kapak ve açıklama okundu) ve cgchannel.com/2026/06/get-the-free-metahuman-animator-markerless-mocap-plugin. MetaHuman Animator telefon videosundan yüz ve gövde hareketi çıkarıyor, eklenti ücretsiz. Unreal 5.8, Windows ve DirectX 12 kart istiyor, bizde çalışmaz.
 Denenecek karşılığı: aynı işi Linux'ta yapan açık kaynak yüz takibi (örneğin MediaPipe yüz ifadesi değerleri) ve Humanoit yüzüne aktarma. Kullanıcı isterse iPhone ile kendi oynadığı videoyu gönderir. Kullanıcının videosu depoya ve başka yere konmaz.
+
+### Ten, göz ve el için deneme listesi
+Kaynak: instagram.com/reel/Dhm6htBIPbZ (ai.farm.club; 24 kare ve açıklama metni incelendi, sesi dinlenmedi). Kendi motorları "Dokkaebi" ile yapılmış, indirilebilir bağlantı görülmedi. Açıklamaya göre yüz ve el hazır model, kodla yapılan ten, hareket, ışık ve kumaş. Videodaki kod satırlarının gerçek kod olup olmadığı bilinmiyor, kopyalanmaz. Aynı işler Blender'da denenir:
+- Arkadan ışıkta kulak kızıl ve yarı saydam görünür. Dudak ve burun kenarında da ışık tenin içine girer.
+- Göz bebeği ışıkta küçülür, karanlıkta büyür. İriste lif ve halka vardır.
+- Elde parmak izi ve eklem çizgisi kabartma, damarlar parmak ucuna doğru incelir.
+- Parmak bir şeye basınca et ezilir, iç içe geçmez.
+- Ten rengi tek boya değil, melanin miktarıyla değişir.
+- Pelerin omuzdan bağlı, rüzgârda vücuda çarparak dalgalanır.
+- Açıklamada adı geçen hareket kaynağı: ACCAD, Ohio State University, CC BY 3.0 (bizce lisans sayfası henüz okunmadı, kullanılırsa adı yazılır).
